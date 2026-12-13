@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0521",
+  "content_id": "10d3fc77-3adf-5e01-a45a-9fa4fb3ebcb1",
+  "description": "",
+  "details": {
+    "body": "\n<p>Example 1</p>\n\n<p>Painter A is taken on by a company which has a contract to decorate the interior of an office block which is undergoing an extensive programme of refurbishment. The worker has been taken on as a painter and his contract with the company is to provide painting services as directed. During the first week the worker paints rooms on the ground floor of the building. The company switches Painter A to another site during the second week where it has another contract. In the third week Painter A is told to return to the original office building where decorating work can now start on the second floor. In this case the engager has control over what the worker does at any particular time. This is a pointer towards employment.</p>\n\n<p>Example 2</p>\n\n<p>Painter B is taken on by the same company with the contract to decorate the office block. He contracts with the company to paint all of the offices on the third floor. The work is to be completed within 3 weeks. It is up to Painter B to decide what work he is going to do in order to fulfil this contract and the company cannot tell him to stop and paint another part of the building instead. In this case there is no control over what is to be done which points to self-employment.</p>\n\n<p>Example 3</p>\n\n<p>Painter C is the third worker to be taken on to paint the office block. He contracts with the company to paint all of the offices on the fourth floor. The work is to be completed within 3 weeks. 2 weeks into the job the company asks him to paint part of the fifth floor, which Painter C agrees to do but for extra money.</p>\n\n<p>Because the original contract was specifically to paint the fourth floor, the company did not have the right to instruct Painter C to carry out this additional work. Instead, Painter C has voluntarily agreed to undertake the additional work for an additional fee under a new and separate contract. The original contract to paint the fourth floor is still effective and he must complete that work within the agreed time scale. Again, the company has no control over what is to be done and the contractual arrangements point towards self-employment.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0521"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:59+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0521",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0521",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0521",
+        "content_id": "10d3fc77-3adf-5e01-a45a-9fa4fb3ebcb1",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: control over what is done -  examples",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0521",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "25287-1638808540.241-10.13.1.43-2918",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: control over what is done -  examples",
+  "updated_at": "2026-09-30T09:56:45+01:00",
+  "withdrawn_notice": {}
+}

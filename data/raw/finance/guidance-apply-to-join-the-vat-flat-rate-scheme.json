@@ -1,0 +1,373 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/guidance/apply-to-join-the-vat-flat-rate-scheme",
+  "content_id": "a4772cb5-3ce5-4212-ab7d-b3d7c1f7aa9a",
+  "description": "Use form VAT600FRS if you're already registered for VAT and want to join the Flat Rate Scheme.",
+  "details": {
+    "attachments": [],
+    "body": "<div class=\"govspeak\"><h2 id=\"who-should-apply\">Who should apply</h2>\n\n<p>You must be registered for VAT and <a href=\"https://www.gov.uk/vat-flat-rate-scheme/eligibility\">eligible to join the Flat Rate Scheme</a>.</p>\n\n<p>If you are not registered for VAT, you can <a href=\"https://www.gov.uk/register-for-vat\">register for VAT</a> and apply for the Flat Rate Scheme at the same time. You do not need to complete this form if you already applied for the scheme when you registered for VAT.</p>\n\n<h2 id=\"what-youll-need\">What you\u2019ll need</h2>\n\n<p>To apply for the Flat Rate Scheme you\u2019ll need your:</p>\n\n<ul>\n  <li>business name \u2014 this is your normal business name, which should be the name on your VAT Certificate of Registration</li>\n  <li>business address \u2014 this is your main place of business</li>\n  <li>phone number \u2014 we\u2019ll only use this if we need to contact you about your application</li>\n  <li>VAT registration number \u2014 if you have not received this, enter your VAT registration application reference number (if known)</li>\n  <li>main business activity \u2014 decide which <a href=\"https://www.gov.uk/vat-flat-rate-scheme/how-much-you-pay\">type of business</a> most accurately describes your business (use the business type that generates the highest turnover if your business covers more than one sector)</li>\n  <li>flat rate percentage \u2014 use the full flat rate for your <a href=\"https://www.gov.uk/vat-flat-rate-scheme/how-much-you-pay\">type of business</a> even if you\u2019re entitled to the 1% reduction</li>\n  <li>start date \u2014 this will normally be from the beginning of the VAT period after we receive your application (if you want to start using the scheme from another date, enter the date and reason why)</li>\n</ul>\n\n<h2 id=\"how-to-apply\">How to apply</h2>\n\n<p>You\u2019ll need to sign in with your Government Gateway user ID and password (if you do not have a user ID, you can create one when you first try to sign in).</p>\n\n<p><a class=\"gem-c-button govuk-button govuk-button--start\" role=\"button\" data-module=\"govuk-button\" data-ga4-attributes='{\"event_name\":\"navigation\",\"type\":\"start button\"}' draggable=\"false\" href=\"https://www.tax.service.gov.uk/submissions/new-form/apply-to-join-vat-flat-rate-scheme\"><span> Apply to join </span><svg class=\"govuk-button__start-icon govuk-!-display-none-print\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.5\" height=\"19\" viewbox=\"0 0 33 40\" focusable=\"false\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M0 0h13l20 20-20 20H0l20-20z\"></path></svg></a></p>\n\n<h3 id=\"if-you-cannot-use-the-online-service\">If you cannot use the online service</h3>\n\n<ol class=\"steps\">\n  <li>\n    <p>Get all of your information together before you start. You will fill this form in online and you cannot save your progress.</p>\n  </li>\n  <li>\n    <p>Fill in <a rel=\"external\" href=\"https://public-online.hmrc.gov.uk/lc/content/xfaforms/profiles/forms.html?contentRoot=repository:///Applications/Vat_iForms/1.0/VAT600FRS&amp;template=VAT600FRS.xdp\">form VAT600FRS</a>.</p>\n  </li>\n  <li>\n    <p>Print and post it to HMRC using the postal address shown on the form, or email it to <a href=\"mailto:frsapplications.vrs@hmrc.gov.uk\">frsapplications.vrs@hmrc.gov.uk</a>.</p>\n  </li>\n</ol>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>This file may not be suitable if you use assistive technology (such as a screen reader). If you need a more accessible format, email <a href=\"mailto:different.format@hmrc.gov.uk\">different.format@hmrc.gov.uk</a> and tell us what format you need. It will help if you tell us what assistive technology you use. Read the <a href=\"https://www.gov.uk/guidance/accessibility-statement-for-hmrc-interactive-forms\">accessibility statement for HMRC forms</a>.</p>\n</div>\n\n<h2 id=\"after-youve-applied\">After you\u2019ve applied</h2>\n\n<p>HMRC will notify you in writing if your application is successful. The letter will tell you the date you can start to use the scheme. This will normally be from the start of the VAT period following receipt of your application.</p>\n\n<p>If you request an earlier or later start date, HMRC will consider all the facts including the timing of your application and your compliance record.</p>\n\n<p>HMRC will not normally allow you to go back and use the scheme for periods for which you have already calculated your VAT liability.</p>\n\n<h3 id=\"if-you-do-not-receive-a-reply\">If you do not receive a reply</h3>\n\n<p>If you do not hear from HMRC within 30 calendar days, <a href=\"https://www.gov.uk/government/organisations/hm-revenue-customs/contact/vat-annual-accounting-scheme\">contact HMRC</a>.</p>\n</div>",
+    "change_history": [
+      {
+        "note": "Added translation",
+        "public_timestamp": "2014-09-07T23:00:00Z"
+      }
+    ],
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "first_public_at": "2014-09-08T00:00:00.000+01:00",
+    "headers": [
+      {
+        "id": "who-should-apply",
+        "level": 2,
+        "text": "Who should apply"
+      },
+      {
+        "id": "what-youll-need",
+        "level": 2,
+        "text": "What you\u2019ll need"
+      },
+      {
+        "headers": [
+          {
+            "id": "if-you-cannot-use-the-online-service",
+            "level": 3,
+            "text": "If you cannot use the online service"
+          }
+        ],
+        "id": "how-to-apply",
+        "level": 2,
+        "text": "How to apply"
+      },
+      {
+        "headers": [
+          {
+            "id": "if-you-do-not-receive-a-reply",
+            "level": 3,
+            "text": "If you do not receive a reply"
+          }
+        ],
+        "id": "after-youve-applied",
+        "level": 2,
+        "text": "After you\u2019ve applied"
+      }
+    ],
+    "political": false,
+    "related_mainstream_content": [
+      "22bd32dd-ffd8-421d-a9ef-62ba13e1cd4f",
+      "4ca07301-3e27-41ad-bf99-ac36bdbf4a1c"
+    ],
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "detailed_guide",
+  "first_published_at": "2014-09-08T00:00:00+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/guidance/apply-to-join-the-vat-flat-rate-scheme.cy",
+        "api_url": "https://www.gov.uk/api/content/guidance/apply-to-join-the-vat-flat-rate-scheme.cy",
+        "base_path": "/guidance/apply-to-join-the-vat-flat-rate-scheme.cy",
+        "content_id": "a4772cb5-3ce5-4212-ab7d-b3d7c1f7aa9a",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "cy",
+        "public_updated_at": "2014-09-07T23:00:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Gwneud cais i ymuno \u00e2\u2019r Cynllun Cyfradd Unffurf TAW",
+        "web_url": "https://www.gov.uk/guidance/apply-to-join-the-vat-flat-rate-scheme.cy",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/apply-to-join-the-vat-flat-rate-scheme",
+        "api_url": "https://www.gov.uk/api/content/guidance/apply-to-join-the-vat-flat-rate-scheme",
+        "base_path": "/guidance/apply-to-join-the-vat-flat-rate-scheme",
+        "content_id": "a4772cb5-3ce5-4212-ab7d-b3d7c1f7aa9a",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2014-09-07T23:00:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Apply to join the VAT Flat Rate Scheme",
+        "web_url": "https://www.gov.uk/guidance/apply-to-join-the-vat-flat-rate-scheme",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/vat-forms",
+        "api_url": "https://www.gov.uk/api/content/government/collections/vat-forms",
+        "base_path": "/government/collections/vat-forms",
+        "content_id": "601d1b5b-7631-11e4-a3cb-005056011aef",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/guidance/apply-to-join-the-vat-flat-rate-scheme",
+              "api_url": "https://www.gov.uk/api/content/guidance/apply-to-join-the-vat-flat-rate-scheme",
+              "base_path": "/guidance/apply-to-join-the-vat-flat-rate-scheme",
+              "content_id": "a4772cb5-3ce5-4212-ab7d-b3d7c1f7aa9a",
+              "document_type": "detailed_guide",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2014-09-07T23:00:00Z",
+              "schema_name": "detailed_guide",
+              "title": "Apply to join the VAT Flat Rate Scheme",
+              "web_url": "https://www.gov.uk/guidance/apply-to-join-the-vat-flat-rate-scheme",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2007-01-01T00:00:00Z",
+        "schema_name": "document_collection",
+        "title": "VAT forms",
+        "web_url": "https://www.gov.uk/government/collections/vat-forms",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "api_url": "https://www.gov.uk/api/content/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "base_path": "/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "content_id": "591c83aa-3b74-437d-a342-612bddd97572",
+        "details": {
+          "current": false,
+          "ended_on": "2015-05-08T00:00:00+00:00",
+          "started_on": "2010-05-12T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2010 to 2015 Conservative and Liberal Democrat coalition government",
+        "web_url": "https://www.gov.uk/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "related_guides": [
+      {
+        "api_path": "/api/content/guidance/flat-rate-scheme-for-small-businesses-vat-notice-733--2",
+        "api_url": "https://www.gov.uk/api/content/guidance/flat-rate-scheme-for-small-businesses-vat-notice-733--2",
+        "base_path": "/guidance/flat-rate-scheme-for-small-businesses-vat-notice-733--2",
+        "content_id": "dceb6d61-f7aa-4a8f-b0aa-1c14f97486fa",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-12-18T09:29:07Z",
+        "schema_name": "detailed_guide",
+        "title": "Flat Rate Scheme for small businesses (VAT Notice 733)",
+        "web_url": "https://www.gov.uk/guidance/flat-rate-scheme-for-small-businesses-vat-notice-733--2",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/apply-to-join-the-vat-annual-accounting-scheme",
+        "api_url": "https://www.gov.uk/api/content/guidance/apply-to-join-the-vat-annual-accounting-scheme",
+        "base_path": "/guidance/apply-to-join-the-vat-annual-accounting-scheme",
+        "content_id": "608f0724-d0da-4015-9989-74d816bca7c3",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-11-22T00:00:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Apply to join the VAT Annual Accounting Scheme",
+        "web_url": "https://www.gov.uk/guidance/apply-to-join-the-vat-annual-accounting-scheme",
+        "withdrawn": false
+      }
+    ],
+    "related_mainstream_content": [
+      {
+        "api_path": "/api/content/vat-flat-rate-scheme",
+        "api_url": "https://www.gov.uk/api/content/vat-flat-rate-scheme",
+        "base_path": "/vat-flat-rate-scheme",
+        "content_id": "22bd32dd-ffd8-421d-a9ef-62ba13e1cd4f",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-11-11T15:16:30Z",
+        "schema_name": "guide",
+        "title": "VAT Flat Rate Scheme ",
+        "web_url": "https://www.gov.uk/vat-flat-rate-scheme",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/vat-annual-accounting-scheme",
+        "api_url": "https://www.gov.uk/api/content/vat-annual-accounting-scheme",
+        "base_path": "/vat-annual-accounting-scheme",
+        "content_id": "4ca07301-3e27-41ad-bf99-ac36bdbf4a1c",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2015-02-24T12:44:51Z",
+        "schema_name": "guide",
+        "title": "VAT Annual Accounting Scheme",
+        "web_url": "https://www.gov.uk/vat-annual-accounting-scheme",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/vat",
+        "api_url": "https://www.gov.uk/api/content/money/vat",
+        "base_path": "/money/vat",
+        "content_id": "e04c9a5c-88e8-46e5-91d9-add405e098fb",
+        "details": {
+          "internal_name": "VAT [T] (level 3, money)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/business-tax",
+              "api_url": "https://www.gov.uk/api/content/money/business-tax",
+              "base_path": "/money/business-tax",
+              "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+              "details": {
+                "internal_name": "Business tax [T] (level 2, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:49Z",
+              "schema_name": "taxon",
+              "title": "Business tax",
+              "web_url": "https://www.gov.uk/money/business-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "VAT",
+        "web_url": "https://www.gov.uk/money/vat",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2014-09-08T00:00:00+01:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1768912559.672-10.13.20.71-3107",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "detailed_guide",
+  "title": "Apply to join the VAT Flat Rate Scheme",
+  "updated_at": "2026-12-02T11:14:50+00:00",
+  "withdrawn_notice": {}
+}

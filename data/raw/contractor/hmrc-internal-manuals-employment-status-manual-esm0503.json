@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0503",
+  "content_id": "ba000ac3-c091-5fd6-8c78-a0233769048d",
+  "description": "",
+  "details": {
+    "body": "\n<p>It is important to try and get an insight into the nature of the engager\u2019s business and the way that business operates. The kind of information you need in order to build up a picture of the business includes:</p>\n\n<ul>\n  <li>the organisational and management structure of the business</li>\n  <li>whether you are dealing with a retailer, wholesaler, manufacturer or a firm within the service industry sector</li>\n  <li>the number of employees there are in the business</li>\n  <li>whether any work is sub-contracted out</li>\n  <li>whether there are employees who undertake similar tasks to sub-contract workers?</li>\n  <li>whether the business is office-based or factory-based or whether work is carried out at a number of sites or at the premises of clients</li>\n  <li>whether there are any homeworkers.</li>\n</ul>\n\n<p>The amount of information you require will depend upon the number of engagements the worker has and whether these are with the same engager or a number of different engagers. You are only trying to set the scene so that you can see the part the worker plays in the engager\u2019s business. Much of the information may already be held, for example within the Corporation Tax file, the Employers file, the End of Year Return, and there should have been some initial research undertaken before the review commenced.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0503"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:20+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0503",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0503",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0503",
+        "content_id": "ba000ac3-c091-5fd6-8c78-a0233769048d",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-24T09:43:02Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: engager\u2019s business",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0503",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-24T09:43:02+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "19265-1645695794.988-10.13.2.245-2020",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: engager\u2019s business",
+  "updated_at": "2026-09-30T10:17:24+01:00",
+  "withdrawn_notice": {}
+}

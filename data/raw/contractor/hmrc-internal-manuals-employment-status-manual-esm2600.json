@@ -1,0 +1,149 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2600",
+  "content_id": "5807824c-c274-5137-b724-3289d3d18379",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2605",
+            "description": "",
+            "section_id": "ESM2605",
+            "title": "General"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2610",
+            "description": "",
+            "section_id": "ESM2610",
+            "title": "Statute Law"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2615",
+            "description": "",
+            "section_id": "ESM2615",
+            "title": "Common law"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2620",
+            "description": "",
+            "section_id": "ESM2620",
+            "title": "Contracts of Training"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2630",
+            "description": "",
+            "section_id": "ESM2630",
+            "title": "Tax and NICs consequences"
+          }
+        ],
+        "title": ""
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM2600"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:25:10+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm2600",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm2600",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2600",
+        "content_id": "5807824c-c274-5137-b724-3289d3d18379",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-12-11T00:00:00Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Contracts of Training and Apprenticeship: Contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm2600",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2025-12-11T00:00:00+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1765466042.891-10.13.20.121-1263",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Contracts of Training and Apprenticeship: Contents",
+  "updated_at": "2026-09-30T10:03:19+01:00",
+  "withdrawn_notice": {}
+}

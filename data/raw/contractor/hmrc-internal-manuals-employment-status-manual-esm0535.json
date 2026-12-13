@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0535",
+  "content_id": "81712fa9-e032-5afd-812c-20ebc0a4c792",
+  "description": "",
+  "details": {
+    "body": "<p>The right, as opposed to the obligation, to provide a substitute is a pointer towards self-employment and if it is unqualified it is probable that the courts would consider it to be a strong pointer to self-employment or determinative of self-employment by itself.</p>\n\n<p>However, a right to send a substitute must be genuine for it to be taken into account at all in deciding employment status. Where the true agreement between the parties is that the worker must undertake the work personally but a written contractual term allowing substitution exists the written clause will be ignored as a \u2018sham\u2019. Lord Justice Gibson made this clear in the case of Express and Echo Publications Ltd v Tanton (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7210\">ESM7210</a>) where he said</p>\n\n<blockquote>\n  <p>\u2019Of course it is important that the Industrial Tribunal should be alert in this area of the law to look at the reality of any obligations. If the obligation is a sham it will want to say so.\u2019</p>\n</blockquote>\n\n<p>This applies equally to Tribunals determining employment status. You should adopt a similar approach and be alert to the possibility that a written contractual term may be a sham. Likewise, where there is an oral contract you need to be alert to the possibility that an alleged right of substitution may not be genuine.</p>\n\n<p>More detailed guidance on \u2018sham\u2019 in the employment status context is provided at ESM0508 to ESM0512. Those instructions explain that Tribunals and Courts will accept a written contractual clause unless they have evidence that it does not represent the true agreement between the parties. This means that if we are to dispute such a clause the onus is on us to demonstrate that it is a sham (or has been varied by an agreement subsequent to the contract being signed).</p>\n\n<p>As explained above it is the right of substitution that is important. The fact that substitution has not actually occurred during a contract is not necessarily relevant. Workers with such a right are of course entirely free to carry out the work themselves if they wish. We may want to consider claims that there is a right of substitution critically if substitution does not occur over a long period of time. However, we should not automatically assume, in such cases, that this means that there is no real right of substitution.</p>\n\n<p>A house builder might want a bricklayer to lay all the bricks on a particular plot and agree to pay the worker engaged a specific sum to carry out the work - with payment being made only on satisfactory completion of the task. In such a situation the engager may have little interest in who carries out the work (payment will only be made for satisfactory work). A contract, which allowed for substitution in such a case, would not be surprising. On the other hand, the same builder may want to ensure the bricklaying (for example, for show homes or a specific one off project) is to an extremely high standard and may want to hire a particular bricklayer whose skills are known to carry out the work.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0535"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:30+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0535",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0535",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0535",
+        "content_id": "81712fa9-e032-5afd-812c-20ebc0a4c792",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: is the right of substitution genuine",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0535",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "4752-1638808621.362-10.13.3.253-3826",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: is the right of substitution genuine",
+  "updated_at": "2026-09-30T10:11:20+01:00",
+  "withdrawn_notice": {}
+}

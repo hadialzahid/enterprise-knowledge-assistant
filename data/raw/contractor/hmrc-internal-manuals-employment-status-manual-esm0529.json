@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0529",
+  "content_id": "b4fd96a5-b9c2-5e63-81d2-389005196d3d",
+  "description": "",
+  "details": {
+    "body": "<p>The degree of control an engager can exercise over the performance of a  task may be set out in detail in a contract.  Alternatively the contract may only contain  the broad outline or clauses, allowing the engager to give  directions as the work is performed. If the right of control is not clearly  stated, it may be possible to imply such a right into the contract (for example, the  worker may be part of a team or gang which is under the control of a manager).</p>\n<p class=\"MsoNormal\"><span>The Supreme Court in\nPGMOL found it is not necessary for an engager to have a contractual right to\nretain control over, or intervene in, every aspect of the performance of all\naspects of an engagement for a sufficient framework of control to be present. An\nemployers right of intervention can be implied rather than an express term in\nthe contract&nbsp;</span></p>\n\n<p class=\"MsoNormal\"><span>The Supreme Court in\nPGMOL found that the combination of contractual obligations imposed on referees\nas to their general conduct, such as the Code of Conduct, and their behaviour\nduring a game, such as the merit table, matchday procedures, and assessment\nsystems, gave PGMOL a sufficient framework of control.&nbsp;&nbsp;&nbsp;</span></p>\n\n<p class=\"MsoNormal\"><span>Where it is not\npractical or appropriate for an engager to step in during the performance of a\nservice it does not negate the existence of a sufficient right of engager\ncontrol. The Supreme Court in PGMOL found that control can be exercised by both\npositive and negative means. The consequential sanctions for actions which are\nknown to workers prior to carrying out an engagement could influence the\nbehaviour of those workers both before, during and after an engagement&nbsp;</span></p>\n\n<p class=\"MsoNormal\"><span>The fact that control is\nimposed by an engager or statute because of the regulatory environment for the\nwork does not diminish the relevance of that control.&nbsp;</span></p>\n\n<p class=\"MsoNormal\"><span>The fact that regulatory\ncontrols apply to all workers (employed and self-employed) does not mean that\nthey should be ignored when considering control. [Christa Ackroyd Media Limited\nv The Commissioners for Her Majesty\u2019s Revenue and Customs [2019] UKUT 326 (TCC)\nat para. 59 and Uber BV v Aslam [2021] UKSC 5 at para. 102.]&nbsp;</span></p>\n<p>In the case of Ready Mixed Concrete (South East) Ltd v Minister of Pensions and  National Insurance [1968] 2QB 497, Mr Justice MacKenna said at p.516 in relation to the  right of control:</p>\n<p>\"To find where the right resides one must look first to the express terms of the  contract, and if they deal fully with the matter one may look no further.  If the  contract does not expressly provide which party shall have the right, the question  must be answered in the ordinary way by implication.\"</p>\n<p>In the later case of Narich Pty Ltd v The Commissioner of Pay-roll Tax [1984]  ICR286, counsel for Narich argued that the greater the detail in which the way the  person engaged to do his work is prescribed by the contract, the less scope there is  for direction and control during and in the course of performance of the work.  The  Privy Council rejected this argument saying:</p>\n<p>\"In their Lordships' view this argument has a paradoxical quality about it.  It matters  not by what means the engager is contractually entitled to direct and control the way the worker does the work.  What matters is that, by one means or  another, the engager is, as a matter of law arising from the terms of the contract  concerned, entitled to do so.\"</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0529"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:16+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0529",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0529",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0529",
+        "content_id": "b4fd96a5-b9c2-5e63-81d2-389005196d3d",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: control exercisable by various means",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0529",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1738850497.386-10.13.20.9-4547",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: control exercisable by various means",
+  "updated_at": "2026-09-30T10:16:54+01:00",
+  "withdrawn_notice": {}
+}

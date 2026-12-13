@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0532",
+  "content_id": "199ee804-c480-57c3-a323-4235741617c8",
+  "description": "",
+  "details": {
+    "body": "<p>Express and Echo Publications Ltd v Tanton</p>\n\n<p>In Express and Echo Publications Ltd v Ernest Tanton (see ESM7210), it was found as a fact by the employment tribunal that the following clause in an unsigned \u2018agreement\u2019 genuinely reflected the true agreement between the parties:</p>\n\n<blockquote>\n  <p>\u2018In the event that the contractor is unable or unwilling to perform the services personally he shall arrange at his own expense entirely for another suitable person to perform the services.\u2019</p>\n</blockquote>\n\n<p>Mr Tanton therefore had an obligation to provide and pay for a suitable substitute should he be unable or unwilling to provide the services personally. This is hardly surprising given the emphasis here was not on the skills of the individual but on getting done the job of delivering evening newspapers.</p>\n\n<p>Such a provision led the judge to the conclusion that Mr Tanton was not required to perform any services personally himself provided that he could find a suitable substitute. It was wholly inconsistent with a contract of service. The first condition for a contract of service as laid down by MacKenna J in the Ready Mixed Concrete case was therefore not satisfied.</p>\n\n<p>This case shows that, where a worker does not have to perform the work personally but is under an obligation to provide and pay for a substitute to carry out the work, such a provision may be inconsistent with employment. This may well be the case where the emphasis is on the job and not on the individual\u2019s skills.</p>\n\n<p>Narich Pty Ltd v Commissioner of Pay-Roll Tax</p>\n\n<p>By way of contrast the case of Narich Pty Ltd v Commissioner of Pay-Roll Tax [1984] ICR 286 was an Australian appeal to the Judicial Committee of the Privy Council. It concerned lecturers for Weight Watchers classes. Their contracts indicated that the lecturer had herself, or by a substitute approved by Narich, to lecture classes. Again there was an obligation to provide and pay for a substitute, but presumably because the substitute had to be approved by Narich, the Privy Council did not consider that this clause was one which negated the requirement for personal service. In fact the Court found they were employees as lecturers were \u2018tied hand and foot\u2019 as to how they had to deliver the lectures.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0532"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:23+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0532",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0532",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0532",
+        "content_id": "199ee804-c480-57c3-a323-4235741617c8",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: an obligation to provide a  substitute",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0532",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "27760-1638808603.312-10.13.3.253-3053",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: an obligation to provide a  substitute",
+  "updated_at": "2026-09-30T09:59:24+01:00",
+  "withdrawn_notice": {}
+}

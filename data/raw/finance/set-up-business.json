@@ -1,0 +1,748 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/set-up-business",
+  "content_id": "8ab43580-bfd2-4100-9e50-fcc0bcd2fcaf",
+  "description": "Choosing a legal structure when you're starting a business: the differences between being a sole trader and a limited company, including legal risk, registration and taxes. ",
+  "details": {
+    "body": "<p>Most businesses register as a sole trader or limited company, but there are other ways to set up a business.</p>\n\n<p>The business structure you choose can affect the way you pay tax and your legal responsibilities.</p>\n\n<p>You can move from one business structure to another. It\u2019s usually easier to move from being a sole trader to a limited company.</p>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>This guide is also available\u00a0<a href=\"/sefydlu-busnes\">in Welsh (Cymraeg)</a></p>\n</div>\n\n<h2 id=\"sole-traders\">Sole traders</h2>\n\n<p>A sole trader is the simplest business structure to set up and keep records for.</p>\n\n<p>Sole traders make all the business decisions and keep all the profits after paying tax.</p>\n\n<p>You can find out more about <a href=\"/set-up-sole-trader\">setting up as a sole trader</a>.</p>\n\n<h2 id=\"limited-companies\">Limited companies</h2>\n\n<p>A limited company is legally separate from the people who own it, and is run by one or more directors. There are a number of responsibilities and things to consider when running a limited company.</p>\n\n<p>You can find out more about <a href=\"/limited-company-formation\">setting up a limited company</a>.</p>\n\n<h2 id=\"compare-the-differences-between-a-sole-trader-and-a-limited-company\">Compare the differences between a sole trader and a limited company</h2>\n\n<p>This table shows the main differences between being a sole trader and a limited company.</p>\n\n<table>\n  <thead>\n    <tr>\n      <td></td>\n      <th scope=\"col\">Sole trader</th>\n      <th scope=\"col\">Limited company</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th scope=\"row\">Legal risks or \u2018liability\u2019</th>\n      <td>You are personally responsible for all of the debts of the business. This is called \u2018unlimited liability\u2019. If something goes wrong, you may need additional <a rel=\"external\" href=\"https://www.abi.org.uk/products-and-issues/choosing-the-right-insurance/business-insurance/\">business insurance</a>.</td>\n      <td>Company owners are responsible for the debts of the business only up to the value of their financial investment. This is called \u2018limited liability\u2019. A limited company may give you protection if things go wrong, but you may need additional <a rel=\"external\" href=\"https://www.abi.org.uk/products-and-issues/choosing-the-right-insurance/business-insurance/\">business insurance</a>.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Finances</th>\n      <td>You keep all the profits after paying tax.</td>\n      <td>Directors need to follow rules when <a href=\"/running-a-limited-company/taking-money-out-of-a-limited-company\">taking money out of a limited company</a> (for example, paying yourself a salary, dividends or a directors\u2019 loan).</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Keeping records and accounts</th>\n      <td>When you start trading you must <a href=\"/self-employed-records\">keep records</a>.</td>\n      <td>Directors need to follow the rules when <a href=\"/running-a-limited-company\">running a limited company</a> and must file <a href=\"/prepare-file-annual-accounts-for-limited-company\">accounts and tax returns for the company</a>.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Name</th>\n      <td>You can choose a trading name or use your own name.</td>\n      <td>There are rules to follow when <a href=\"/limited-company-formation/choose-company-name\">choosing a name for a business</a>.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Registering</th>\n      <td>You can start trading straight away without registering. However, you must register for Self Assessment as a <a href=\"/become-sole-trader\">sole trader</a> if you earn more than \u00a31,000 in a tax year (from 6 April to 5 April). You can choose to register earlier.</td>\n      <td>Company owners need to register the company before they start trading. You\u2019ll register when <a href=\"/limited-company-formation\">setting up as a limited company</a>. You may want to register even if you plan to <a href=\"/dormant-company\">leave your company dormant</a>.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Income Tax</th>\n      <td>You may need to pay <a href=\"/income-tax\">Income Tax</a> on your profits. You pay this through your <a href=\"/self-assessment-tax-returns\">Self Assessment tax returns</a>.</td>\n      <td>Directors may need to pay Income Tax depending on how they <a href=\"/running-a-limited-company/taking-money-out-of-a-limited-company\">take money out of a limited company</a> (for example, paying themselves a salary, dividends or a directors\u2019 loan).</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">National Insurance</th>\n      <td>You may need to pay <a href=\"/national-insurance\">National Insurance contributions</a> depending on your profits. You can choose to pay these to qualify for certain benefits and the State Pension.</td>\n      <td>Directors may need to pay National Insurance contributions depending on how they <a href=\"/running-a-limited-company/taking-money-out-of-a-limited-company\">take money out of a limited company</a> (for example, paying themselves a salary, dividends or a directors\u2019 loan).</td>\n    </tr>\n    <tr>\n      <th scope=\"row\"><abbr title=\"Value Added Tax\">VAT</abbr>\n</th>\n      <td>You need to <a href=\"/register-for-vat\">register for <abbr title=\"Value Added Tax\">VAT</abbr></a> if you meet the requirements.</td>\n      <td>The company needs to <a href=\"/register-for-vat\">register for <abbr title=\"Value Added Tax\">VAT</abbr></a> if it meets the requirements.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Corporation Tax</th>\n      <td>Sole traders do not pay Corporation Tax.</td>\n      <td>The company will need to pay <a href=\"/corporation-tax\">Corporation Tax</a> on any profits.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Tax relief</th>\n      <td>There are <a href=\"/government/collections/allowances-expenses-and-reliefs-when-you-run-a-business#sole-trader\">tax reliefs for sole traders</a>.</td>\n      <td>There are <a href=\"/government/collections/allowances-expenses-and-reliefs-when-you-run-a-business#limited-company\">tax reliefs for limited companies</a>.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Employment status</th>\n      <td>You will be classed as \u2018self-employed\u2019.</td>\n      <td>\n<a href=\"/employment-status/director\">Company directors</a> may be employees of the company or <a href=\"/employment-status/office-holder\">office holders</a>.</td>\n    </tr>\n    <tr>\n      <th scope=\"row\">Taking on employees</th>\n      <td>You can have employees.</td>\n      <td>The company can have employees.</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2 id=\"other-ways-to-set-up-a-business\">Other ways to set up a business</h2>\n\n<p>Check if you should set up as one of the following instead:</p>\n\n<ul>\n  <li><a href=\"/set-up-business-partnership\">a business partnership</a></li>\n  <li><a href=\"/set-up-a-social-enterprise\">a social enterprise</a></li>\n  <li><a href=\"/register-as-an-overseas-company\">an overseas company</a></li>\n  <li><a href=\"/unincorporated-associations\">an unincorporated association</a></li>\n</ul>\n\n<h2 id=\"get-help-and-support\">Get help and support</h2>\n\n<p>You can <a href=\"/business-help\">get help with setting up your business</a>.</p>\n\n",
+    "external_related_links": []
+  },
+  "document_type": "answer",
+  "first_published_at": "2016-07-17T22:13:24+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/set-up-business",
+        "api_url": "https://www.gov.uk/api/content/set-up-business",
+        "base_path": "/set-up-business",
+        "content_id": "8ab43580-bfd2-4100-9e50-fcc0bcd2fcaf",
+        "document_type": "answer",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-08-11T16:31:29Z",
+        "schema_name": "answer",
+        "title": "Set up a business",
+        "web_url": "https://www.gov.uk/set-up-business",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/help-setting-up-and-running-a-small-business",
+        "api_url": "https://www.gov.uk/api/content/government/collections/help-setting-up-and-running-a-small-business",
+        "base_path": "/government/collections/help-setting-up-and-running-a-small-business",
+        "content_id": "3f90a409-c323-48c0-8386-d13a808c8ba6",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/set-up-business",
+              "api_url": "https://www.gov.uk/api/content/set-up-business",
+              "base_path": "/set-up-business",
+              "content_id": "8ab43580-bfd2-4100-9e50-fcc0bcd2fcaf",
+              "document_type": "answer",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2016-08-11T16:31:29Z",
+              "schema_name": "answer",
+              "title": "Set up a business",
+              "web_url": "https://www.gov.uk/set-up-business",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-06-06T13:34:50Z",
+        "schema_name": "document_collection",
+        "title": "Help setting up and running a small business",
+        "web_url": "https://www.gov.uk/government/collections/help-setting-up-and-running-a-small-business",
+        "withdrawn": false
+      }
+    ],
+    "mainstream_browse_pages": [
+      {
+        "api_path": "/api/content/browse/business/start-your-business",
+        "api_url": "https://www.gov.uk/api/content/browse/business/start-your-business",
+        "base_path": "/browse/business/start-your-business",
+        "content_id": "47848ca4-8507-4639-a200-0615f6a51751",
+        "description": "Plan, set up and register a business",
+        "document_type": "mainstream_browse_page",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-03-16T14:52:55Z",
+        "schema_name": "mainstream_browse_page",
+        "title": "Start your business",
+        "web_url": "https://www.gov.uk/browse/business/start-your-business",
+        "withdrawn": false
+      }
+    ],
+    "ordered_related_items": [
+      {
+        "api_path": "/api/content/working-for-yourself",
+        "api_url": "https://www.gov.uk/api/content/working-for-yourself",
+        "base_path": "/working-for-yourself",
+        "content_id": "ce48b548-36d8-4f11-ad9b-b9149ae6c538",
+        "document_type": "answer",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2014-12-17T16:18:52Z",
+        "schema_name": "answer",
+        "title": "Working for yourself",
+        "web_url": "https://www.gov.uk/working-for-yourself",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/tax-help",
+        "api_url": "https://www.gov.uk/api/content/tax-help",
+        "base_path": "/tax-help",
+        "content_id": "91fef6f6-3a59-42ab-a14d-42c4e5eee1a1",
+        "document_type": "answer",
+        "links": {
+          "mainstream_browse_pages": [
+            {
+              "api_path": "/api/content/browse/tax/income-tax",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/income-tax",
+              "base_path": "/browse/tax/income-tax",
+              "content_id": "fa069a4b-be51-45dd-a579-d357864986c1",
+              "description": "Includes rates and allowances, tax codes and refunds",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2022-12-21T09:00:16Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Income Tax",
+              "web_url": "https://www.gov.uk/browse/tax/income-tax",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/self-assessment",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/self-assessment",
+              "base_path": "/browse/tax/self-assessment",
+              "content_id": "fecdc8c8-4006-4f8e-95d5-fe40ca49c7a8",
+              "description": "Includes filing, deadlines, pay and tax records",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-08-05T16:48:00Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Self Assessment",
+              "web_url": "https://www.gov.uk/browse/tax/self-assessment",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+              "base_path": "/browse/tax/dealing-with-hmrc",
+              "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+              "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-11-01T10:37:01Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Dealing with HMRC",
+              "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-11-03T10:54:30Z",
+        "schema_name": "answer",
+        "title": "Get help with tax",
+        "web_url": "https://www.gov.uk/tax-help",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/intellectual-property-an-overview",
+        "api_url": "https://www.gov.uk/api/content/intellectual-property-an-overview",
+        "base_path": "/intellectual-property-an-overview",
+        "content_id": "92729a2a-3d7e-4005-a644-531c8426858b",
+        "document_type": "guide",
+        "links": {
+          "mainstream_browse_pages": [
+            {
+              "api_path": "/api/content/browse/business/business-innovation-protection-cyber-security",
+              "api_url": "https://www.gov.uk/api/content/browse/business/business-innovation-protection-cyber-security",
+              "base_path": "/browse/business/business-innovation-protection-cyber-security",
+              "content_id": "3e987c22-086d-4053-8bc1-79494c9e1c75",
+              "description": "Get research and development (R&D) funding, protect your intellectual property, and comply with data protection rules ",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/business",
+                    "api_url": "https://www.gov.uk/api/content/browse/business",
+                    "base_path": "/browse/business",
+                    "content_id": "2e47e500-8d91-4747-b6d8-cf6524d570f1",
+                    "description": "Tools and guidance for businesses",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:21:27Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Business and self-employed",
+                    "web_url": "https://www.gov.uk/browse/business",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-09-15T12:34:51Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Business innovation, protection and cyber security",
+              "web_url": "https://www.gov.uk/browse/business/business-innovation-protection-cyber-security",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2014-12-30T13:46:03Z",
+        "schema_name": "guide",
+        "title": "Intellectual property and your work",
+        "web_url": "https://www.gov.uk/intellectual-property-an-overview",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D1480",
+        "api_path": "/api/content/government/organisations/department-for-business-innovation-science-and-trade",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/department-for-business-innovation-science-and-trade",
+        "base_path": "/government/organisations/department-for-business-innovation-science-and-trade",
+        "content_id": "d62ba2be-4ae5-4a9c-ac19-7c1dd197deea",
+        "details": {
+          "acronym": "BIST",
+          "brand": "department-for-business-innovation-science-trade",
+          "default_news_image": null,
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Department for<br/>Business, Innovation,<br/>Science and Trade"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Department for Business, Innovation, Science and Trade",
+        "web_url": "https://www.gov.uk/government/organisations/department-for-business-innovation-science-and-trade",
+        "withdrawn": false
+      },
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "parent": [
+      {
+        "api_path": "/api/content/browse/business/start-your-business",
+        "api_url": "https://www.gov.uk/api/content/browse/business/start-your-business",
+        "base_path": "/browse/business/start-your-business",
+        "content_id": "47848ca4-8507-4639-a200-0615f6a51751",
+        "description": "Plan, set up and register a business",
+        "document_type": "mainstream_browse_page",
+        "links": {
+          "parent": [
+            {
+              "api_path": "/api/content/browse/business",
+              "api_url": "https://www.gov.uk/api/content/browse/business",
+              "base_path": "/browse/business",
+              "content_id": "2e47e500-8d91-4747-b6d8-cf6524d570f1",
+              "description": "Tools and guidance for businesses",
+              "document_type": "mainstream_browse_page",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2021-04-27T12:21:27Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Business and self-employed",
+              "web_url": "https://www.gov.uk/browse/business",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-03-16T14:52:55Z",
+        "schema_name": "mainstream_browse_page",
+        "title": "Start your business",
+        "web_url": "https://www.gov.uk/browse/business/start-your-business",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "OT1056",
+        "api_path": "/api/content/government/organisations/government-digital-service",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/government-digital-service",
+        "base_path": "/government/organisations/government-digital-service",
+        "content_id": "af07d5a5-df63-4ddc-9383-6a666845ebe9",
+        "details": {
+          "acronym": "GDS",
+          "brand": "government-digital-service",
+          "default_news_image": null,
+          "logo": {
+            "crest": "gds",
+            "formatted_title": "Government<br/>Digital Service"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Government Digital Service",
+        "web_url": "https://www.gov.uk/government/organisations/government-digital-service",
+        "withdrawn": false
+      }
+    ],
+    "related_to_step_navs": [
+      {
+        "api_path": "/api/content/set-up-limited-company",
+        "api_url": "https://www.gov.uk/api/content/set-up-limited-company",
+        "base_path": "/set-up-limited-company",
+        "content_id": "37e4c035-b25c-4289-b85c-c6d36d11a763",
+        "details": {
+          "step_by_step_nav": {
+            "steps": [
+              {
+                "contents": [
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation",
+                        "text": "Check what a private limited company is"
+                      }
+                    ],
+                    "type": "list"
+                  },
+                  {
+                    "text": "How you set up your business depends on what sort of work you do. It can also affect the way you pay tax and get funding.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "text": "Most businesses register as a limited company or a sole trader.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/set-up-business",
+                        "text": "Find out about the different ways to set up a business"
+                      }
+                    ],
+                    "type": "list"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "https://www.business.gov.uk",
+                        "text": "Find local advice and free support for your business on business.gov.uk"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Check if setting up a limited company is right for you"
+              },
+              {
+                "contents": [
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation/limited-company-types",
+                        "text": "Check whether you'll be limited by shares or guarantee"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Choose your limited company type"
+              },
+              {
+                "contents": [
+                  {
+                    "text": "You must appoint a director but you do not have to appoint a company secretary.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/running-a-limited-company",
+                        "text": "Find out what directors are responsible for"
+                      },
+                      {
+                        "href": "/limited-company-formation/appoint-directors-and-company-secretaries",
+                        "text": "Check who can be a director or company secretary"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Choose directors and a company secretary"
+              },
+              {
+                "contents": [
+                  {
+                    "text": "You need at least one shareholder, who can be a director.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation/shareholders",
+                        "text": "Check how to choose shareholders for a company limited by shares"
+                      },
+                      {
+                        "href": "/tax-on-dividends",
+                        "text": "Find out how dividends from shares are taxed"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Decide who the shareholders are"
+              },
+              {
+                "contents": [
+                  {
+                    "text": "You need at least one guarantor who can be a director.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation/guarantors",
+                        "text": "Check how to choose guarantors for a company limited by guarantee"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "logic": "or",
+                "title": "Decide who your guarantors are"
+              },
+              {
+                "contents": [
+                  {
+                    "text": "You need to identify people with significant control (PSC) - for example, anyone with more than 25% of the shares or voting rights.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/guidance/people-with-significant-control-pscs",
+                        "text": "Find out what counts as a PSC"
+                      }
+                    ],
+                    "type": "list"
+                  },
+                  {
+                    "text": "You'll confirm these when you register your company with Companies House.",
+                    "type": "paragraph"
+                  }
+                ],
+                "logic": "and",
+                "title": "Identify people with significant control (PSC) over your company"
+              },
+              {
+                "contents": [
+                  {
+                    "text": "You need to prepare documents agreeing how to run your company. These documents include the :",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "text": "'memorandum of association'"
+                      },
+                      {
+                        "text": "'articles of association'"
+                      },
+                      {
+                        "text": "'statement of capital'"
+                      },
+                      {
+                        "text": "'statement of guarantee' "
+                      }
+                    ],
+                    "style": "choice",
+                    "type": "list"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation/documents",
+                        "text": "Find out how to create these documents"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Prepare documents agreeing how to run your company"
+              },
+              {
+                "contents": [
+                  {
+                    "contents": [
+                      {
+                        "href": "/running-a-limited-company/company-and-accounting-records",
+                        "text": "Check the company and accounting records you must keep"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Check what records you'll need to keep"
+              },
+              {
+                "contents": [
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation/choose-company-name",
+                        "text": "Check the rules for company names"
+                      },
+                      {
+                        "href": "https://find-and-update.company-information.service.gov.uk/company-name-availability",
+                        "text": "Check if the name you want is available"
+                      },
+                      {
+                        "href": "/search-for-trademark",
+                        "text": "Check existing trade marks"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Choose a name"
+              },
+              {
+                "contents": [
+                  {
+                    "text": "You'll need to register an official address and choose a SIC code - this identifies what your company does.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation/company-address",
+                        "text": "Check the rules for registered office addresses and email addresses"
+                      },
+                      {
+                        "href": "/government/publications/standard-industrial-classification-of-economic-activities-sic",
+                        "text": "Check what your SIC code is"
+                      },
+                      {
+                        "href": "/limited-company-formation/register-your-company",
+                        "text": "Register your company with Companies House"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Register your company with Companies House"
+              },
+              {
+                "contents": [
+                  {
+                    "text": "There are some things you may need to do once you've registered a limited company.",
+                    "type": "paragraph"
+                  },
+                  {
+                    "contents": [
+                      {
+                        "href": "/limited-company-formation/add-corporation-tax-services-to-business-tax-account",
+                        "text": "Add Corporation Tax services to your business tax account"
+                      },
+                      {
+                        "href": "/next-steps-for-your-business",
+                        "text": "Check the next steps for your limited company"
+                      }
+                    ],
+                    "type": "list"
+                  }
+                ],
+                "title": "Find out what to do after you've registered"
+              }
+            ],
+            "title": "Set up a limited company: step by step"
+          }
+        },
+        "document_type": "step_by_step_nav",
+        "links": {
+          "pages_related_to_step_nav": [
+            {
+              "api_path": "/api/content/set-up-business",
+              "api_url": "https://www.gov.uk/api/content/set-up-business",
+              "base_path": "/set-up-business",
+              "content_id": "8ab43580-bfd2-4100-9e50-fcc0bcd2fcaf",
+              "document_type": "answer",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2016-08-11T16:31:29Z",
+              "schema_name": "answer",
+              "title": "Set up a business",
+              "web_url": "https://www.gov.uk/set-up-business",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-04-10T16:01:01Z",
+        "schema_name": "step_by_step_nav",
+        "title": "Set up a limited company: step by step",
+        "web_url": "https://www.gov.uk/set-up-limited-company",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/world/trade-and-invest",
+        "api_url": "https://www.gov.uk/api/content/world/trade-and-invest",
+        "base_path": "/world/trade-and-invest",
+        "content_id": "172c9d39-445f-4501-b0b2-1d527cc7cabc",
+        "description": "Includes investing and setting up a business in the UK and doing business abroad.",
+        "details": {
+          "internal_name": "Trade and invest (GENERIC)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/world/all",
+              "api_url": "https://www.gov.uk/api/content/world/all",
+              "base_path": "/world/all",
+              "content_id": "91b8ef20-74e7-4552-880c-50e6d73c2ff9",
+              "description": "Help and services in a country",
+              "details": {
+                "internal_name": "Help and services around the world",
+                "notes_for_editors": "",
+                "url_override": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {},
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2021-07-09T10:08:54Z",
+              "schema_name": "taxon",
+              "title": "Help and services around the world",
+              "web_url": "https://www.gov.uk/world/all",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2017-11-14T09:48:58Z",
+        "schema_name": "taxon",
+        "title": "Trade and invest",
+        "web_url": "https://www.gov.uk/world/trade-and-invest",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-08-11T17:31:29+01:00",
+  "publishing_app": "publisher",
+  "publishing_request_id": "21-1775835887.890-10.13.22.123-2927",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "answer",
+  "title": "Set up a business",
+  "updated_at": "2026-11-18T08:34:00+00:00",
+  "withdrawn_notice": {}
+}

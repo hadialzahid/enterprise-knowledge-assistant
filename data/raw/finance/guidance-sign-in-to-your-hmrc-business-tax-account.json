@@ -1,0 +1,322 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/guidance/sign-in-to-your-hmrc-business-tax-account",
+  "content_id": "760e248c-5a74-40d8-b553-a1ef43aaa674",
+  "description": "If you manage one or more business taxes online, sign in to your business tax account to view your tax position and manage all your taxes from one place.",
+  "details": {
+    "attachments": [],
+    "body": "<div class=\"govspeak\"><p>You can use your business tax account once you have registered for a business tax online.</p>\n\n<h2 id=\"who-can-use-a-business-tax-account\">Who can use a business tax account</h2>\n\n<p>Individuals, sole traders, partnerships and limited companies can use a business tax account to check their tax position for over 40 taxes including:</p>\n\n<ul>\n  <li>Self Assessment</li>\n  <li><abbr title=\"Value Added Tax\">VAT</abbr></li>\n  <li><abbr title=\"Pay As You Earn\">PAYE</abbr></li>\n  <li>Corporation Tax</li>\n</ul>\n\n<p>If you already manage your business tax online, you can sign in to your business tax account.</p>\n\n<h2 id=\"using-your-account\">Using your account</h2>\n\n<p>You can <a href=\"https://www.gov.uk/government/publications/use-hmrcs-business-tax-account\">use your HMRC business tax account</a> to:</p>\n\n<ul>\n  <li>check your tax position for taxes that you have registered for</li>\n  <li>make returns and payments</li>\n  <li>add or remove a tax, duty or scheme</li>\n  <li>give a <a href=\"https://www.gov.uk/guidance/manage-team-members-using-your-hmrc-business-tax-account\">team member access to a tax duty or scheme</a>\n</li>\n  <li>check secure messages from HMRC</li>\n  <li>add, view or change a tax agent</li>\n  <li>get help with your taxes</li>\n  <li>update your contact details</li>\n  <li>sign up for paperless notifications</li>\n  <li>change your sign in details and security preferences</li>\n</ul>\n\n<p><a class=\"gem-c-button govuk-button govuk-button--start\" role=\"button\" data-module=\"govuk-button\" data-ga4-attributes='{\"event_name\":\"navigation\",\"type\":\"start button\"}' draggable=\"false\" href=\"https://www.tax.service.gov.uk/business-account?utm_source=gov_link&amp;utm_medium=BTA_link_20&amp;utm_campaign=BTA_20\"><span> Start now </span><svg class=\"govuk-button__start-icon govuk-!-display-none-print\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.5\" height=\"19\" viewbox=\"0 0 33 40\" focusable=\"false\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M0 0h13l20 20-20 20H0l20-20z\"></path></svg></a></p>\n\n<h2 id=\"before-you-start\">Before you start</h2>\n\n<p>You\u2019ll need the sign in details you used when you first registered a business tax.</p>\n\n<h2 id=\"services-you-can-use-from-the-business-tax-account\">Services you can use from the business tax account</h2>\n\n<p>You can use the business tax account for:</p>\n\n<ul>\n  <li>Advance Tariff Rulings</li>\n  <li>Advance Valuation Rulings\u00a0</li>\n  <li>Alcohol and Tobacco Warehousing Declarations\u00a0(<abbr title=\"Alcohol and Tobacco Warehousing Declarations\">ATWD</abbr>)</li>\n  <li>Alcohol Duty</li>\n  <li>Alcohol Wholesaler Registration Scheme\u00a0(<abbr title=\"Alcohol Wholesaler Registration Scheme\u00a0\">AWRS</abbr>)</li>\n  <li>Annual Tax on Enveloped Dwellings\u00a0(<abbr title=\"Annual Tax on Enveloped Dwellings\">ATED</abbr>)</li>\n  <li>Automatic Exchange of Information (<abbr title=\"Automatic Exchange of Information\">AEOI</abbr>)\u00a0</li>\n  <li>Charities\u00a0</li>\n  <li>Construction Industry Scheme\u00a0(<abbr title=\"Construction Industry Scheme\">CIS</abbr>)</li>\n  <li>Corporation Tax\u00a0</li>\n  <li>Customs Declaration Service (<abbr title=\"Customs Declaration Service\">CDS</abbr>)</li>\n  <li>Duty Deferment Electronic Statements\u00a0(<abbr title=\"Duty Deferment Electronic Statements\">DDES</abbr>)</li>\n  <li>Economic Crime Levy (<abbr title=\"Economic Crime Levy\">ECL</abbr>)</li>\n  <li>Employment Related Securities (<abbr title=\"Employment Related Securities\">ERS</abbr>)</li>\n  <li>Excise Movement and Control System\u00a0(<abbr title=\"Excise Movement and Control System\u00a0\">EMCS</abbr>)</li>\n  <li>Fulfilment House Due Diligence Scheme\u00a0</li>\n  <li>Gambling Tax Service\u00a0(<abbr title=\"Gambling Tax Service\u00a0\">GTS</abbr>)</li>\n  <li>Import Control System</li>\n  <li>Intrastat Supplementary Declaration</li>\n  <li>Machine Games Duty\u00a0(<abbr title=\"Machine Games Duty\">MGD</abbr>)</li>\n  <li>Making Tax Digital for Income Tax\u00a0</li>\n  <li>Making Tax Digital for <abbr title=\"Value Added Tax\">VAT</abbr>\u00a0</li>\n  <li>Money Laundering Supervision</li>\n  <li>New Computerised Transit System\u00a0(<abbr title=\"New Computerised Transit System\u00a0\">NCTS</abbr>)</li>\n  <li>New Export Scheme\u00a0(<abbr title=\"New Export Scheme\u00a0\">NES</abbr>)</li>\n  <li>One Stop Shop (<abbr title=\"One Stop Shop\">OSS</abbr>)</li>\n  <li>\n<abbr title=\"Pay As You Earn\">PAYE</abbr> for employers\u00a0</li>\n  <li>Pension Schemes for administrators</li>\n  <li>Pension Schemes for practitioners</li>\n  <li>Pensions Online Digital Service\u00a0</li>\n  <li>Pensions Online Digital Service pensions practitioner\u00a0</li>\n  <li>Personal tax\u00a0account\u00a0</li>\n  <li>Pillar 2</li>\n  <li>Plastic Packaging Tax\u00a0</li>\n  <li>Rebated Oils Enquiry Service\u00a0</li>\n  <li>Self Assessment\u00a0</li>\n  <li>Self Assessment for partnerships and trusts\u00a0</li>\n  <li>Senior Accounting Officer (<abbr title=\"Senior Accounting Officer\">SAO</abbr>)</li>\n  <li>Shared Workspace\u00a0</li>\n  <li>Soft Drinks Industry Levy\u00a0</li>\n  <li>Stamp Duty Land Tax online for organisations\u00a0</li>\n  <li>Submit an employment intermediary report\u00a0</li>\n  <li>Tied Oils Enquiry Service\u00a0</li>\n  <li>Vaping Products Duty (<abbr title=\"Vaping Products Duty\">VPD</abbr>)</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> EC Sales List (<abbr title=\"VAT EC Sales List\">ECSL</abbr>)\u00a0</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> <abbr title=\"VAT European Union\">EU</abbr> Refunds\u00a0</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> Government Information and National Health Trusts (<abbr title=\"VAT Government Information and National Health Trusts\">GIANT</abbr>)</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> Import One Stop Shop (<abbr title=\"Import One Stop Shop\">IOSS</abbr>)</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> Mini One Stop Shop \u2014 businesses outside the <abbr title=\"VAT European Union\">EU</abbr> (<abbr title=\"VAT Mini One Stop Shop\">VAT MOSS</abbr> Non Union)\u00a0</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> Mini One Stop Shop \u2014 businesses within the <abbr title=\"VAT European Union\">EU</abbr> (<abbr title=\"VAT Mini One Stop Shop\">VAT MOSS</abbr> Union)\u00a0</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> Notification of Vehicle Arrivals (<abbr title=\"VAT Notification of Vehicle Arrivals\">NOVA</abbr>)\u00a0</li>\n</ul>\n\n<h2 id=\"more-information\">More information</h2>\n\n<p><a rel=\"external\" href=\"http://www.business.gov.uk\">Find local advice and free support for your business on business.gov.uk</a>.</p>\n\n</div>",
+    "change_history": [
+      {
+        "note": "Senior Accounting Officer (SAO) has been added to the list of services you can use from the business tax account.",
+        "public_timestamp": "2026-11-03T13:43:47Z"
+      },
+      {
+        "note": "Vaping Products Duty (VPD) has been added to the list of services you can use from the business tax account.",
+        "public_timestamp": "2026-04-10T12:07:35Z"
+      },
+      {
+        "note": "Link added to a new government website where you can find support for businesses.",
+        "public_timestamp": "2025-06-13T11:09:29Z"
+      },
+      {
+        "note": "Customs Declaration Service (CDS)  has been added to the list of services you can use from the business tax account.",
+        "public_timestamp": "2025-04-03T13:02:25Z"
+      },
+      {
+        "note": "Alcohol Duty, Pillar 2 and VAT Import One Stop Shop (IOSS) have been added to the list of services you can use from the business tax account.",
+        "public_timestamp": "2024-11-28T11:47:52Z"
+      },
+      {
+        "note": "Economic Crime Levy (ECL), Employment Related Securities (ERS) and Intrastat Supplementary Declaration have been added to the list of services you can use from the business tax account. The electronic Binding Tariff Information\u00a0(eBTI) service has been removed from the list as it is no longer available.",
+        "public_timestamp": "2024-10-28T12:08:32Z"
+      },
+      {
+        "note": "The VAT Reverse Charge Sales List has been removed from the list of services you can use from your business tax account, as this service has been decommissioned.",
+        "public_timestamp": "2024-02-08T15:44:09Z"
+      },
+      {
+        "note": "Added 'Advance Valuation Rulings' to the list of services you can use from the business tax account.",
+        "public_timestamp": "2023-10-30T11:20:15Z"
+      },
+      {
+        "note": "The list of services you can use from the business tax account has been updated.",
+        "public_timestamp": "2023-07-20T12:41:08Z"
+      },
+      {
+        "note": "You can now access the OSS Union scheme through your HMRC business tax account.",
+        "public_timestamp": "2023-04-24T08:00:05Z"
+      },
+      {
+        "note": "Watch a video about how to add a service through your Business Tax Account has been added.",
+        "public_timestamp": "2021-05-21T09:44:24Z"
+      },
+      {
+        "note": "Added translation",
+        "public_timestamp": "2020-09-27T23:00:00Z"
+      }
+    ],
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "first_public_at": "2020-09-28T00:00:00.000+01:00",
+    "headers": [
+      {
+        "id": "who-can-use-a-business-tax-account",
+        "level": 2,
+        "text": "Who can use a business tax account"
+      },
+      {
+        "id": "using-your-account",
+        "level": 2,
+        "text": "Using your account"
+      },
+      {
+        "id": "before-you-start",
+        "level": 2,
+        "text": "Before you start"
+      },
+      {
+        "id": "services-you-can-use-from-the-business-tax-account",
+        "level": 2,
+        "text": "Services you can use from the business tax account"
+      },
+      {
+        "id": "more-information",
+        "level": 2,
+        "text": "More information"
+      }
+    ],
+    "political": false,
+    "related_mainstream_content": [],
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "detailed_guide",
+  "first_published_at": "2020-09-28T00:00:00+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/guidance/sign-in-to-your-hmrc-business-tax-account.cy",
+        "api_url": "https://www.gov.uk/api/content/guidance/sign-in-to-your-hmrc-business-tax-account.cy",
+        "base_path": "/guidance/sign-in-to-your-hmrc-business-tax-account.cy",
+        "content_id": "760e248c-5a74-40d8-b553-a1ef43aaa674",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "cy",
+        "public_updated_at": "2026-11-03T13:43:47Z",
+        "schema_name": "detailed_guide",
+        "title": "Mewngofnodi i\u2019ch cyfrif treth busnes CThEF",
+        "web_url": "https://www.gov.uk/guidance/sign-in-to-your-hmrc-business-tax-account.cy",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/sign-in-to-your-hmrc-business-tax-account",
+        "api_url": "https://www.gov.uk/api/content/guidance/sign-in-to-your-hmrc-business-tax-account",
+        "base_path": "/guidance/sign-in-to-your-hmrc-business-tax-account",
+        "content_id": "760e248c-5a74-40d8-b553-a1ef43aaa674",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-11-03T13:43:47Z",
+        "schema_name": "detailed_guide",
+        "title": "Sign in to your HMRC business tax account",
+        "web_url": "https://www.gov.uk/guidance/sign-in-to-your-hmrc-business-tax-account",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2019-to-2022-johnson-conservative-government",
+        "api_url": "https://www.gov.uk/api/content/government/2019-to-2022-johnson-conservative-government",
+        "base_path": "/government/2019-to-2022-johnson-conservative-government",
+        "content_id": "4ed901ec-c8ce-42d5-a2aa-6d7f462480df",
+        "details": {
+          "current": false,
+          "ended_on": "2022-09-06T00:00:00+00:00",
+          "started_on": "2019-07-24T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2019 to 2022 Johnson Conservative government",
+        "web_url": "https://www.gov.uk/government/2019-to-2022-johnson-conservative-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/business-tax",
+        "api_url": "https://www.gov.uk/api/content/money/business-tax",
+        "base_path": "/money/business-tax",
+        "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+        "details": {
+          "internal_name": "Business tax [T] (level 2, money)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money",
+              "api_url": "https://www.gov.uk/api/content/money",
+              "base_path": "/money",
+              "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+              "description": "",
+              "details": {
+                "internal_name": "Money",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": true
+              },
+              "document_type": "taxon",
+              "links": {
+                "root_taxon": [
+                  {
+                    "api_path": "/api/content/",
+                    "api_url": "https://www.gov.uk/api/content/",
+                    "base_path": "/",
+                    "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                    "document_type": "homepage",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-02-18T13:00:23Z",
+                    "schema_name": "homepage",
+                    "title": "GOV.UK homepage",
+                    "web_url": "https://www.gov.uk/",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-16T20:35:25Z",
+              "schema_name": "taxon",
+              "title": "Money",
+              "web_url": "https://www.gov.uk/money",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:49Z",
+        "schema_name": "taxon",
+        "title": "Business tax",
+        "web_url": "https://www.gov.uk/money/business-tax",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2026-11-03T13:43:47+00:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1793784715.451-10.13.21.250-2753",
+  "publishing_scheduled_at": "2023-04-24T09:00:00+01:00",
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": 5,
+  "schema_name": "detailed_guide",
+  "title": "Sign in to your HMRC business tax account",
+  "updated_at": "2026-11-04T09:31:56+00:00",
+  "withdrawn_notice": {}
+}

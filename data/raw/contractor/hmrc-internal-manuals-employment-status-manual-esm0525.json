@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0525",
+  "content_id": "1657ff15-1119-50e1-a112-dd4b9dcf5bd5",
+  "description": "",
+  "details": {
+    "body": "\n<p>Example 1</p>\n\n<p>Worker A is engaged as a computer programmer for a bank. His contracts requires him to attend the office for 37 hours per week. Those hours have to be worked between 8am and 6pm, Monday to Friday. There is one tea break in the morning of 30 minutes and one in the afternoon, both of 30 minutes, and lunch breaks last no more than one hour. If Worker A wants to leave the office he has to obtain permission from his manager and leave requests must be made 2 weeks in advance of holidays being taken. This extensive control over when the work will be carried out is a pointer towards employment.</p>\n\n<p>Example 2</p>\n\n<p>Worker B contracts to provide an article for a magazine. One of the conditions is that the article will be completed and submitted to the magazine by 31 October. Apart from this condition, Worker B is free to work on this article as she sees fit. This lack of control over when the work will be carried out is a pointer towards self- employment.</p>\n\n<p>Example 3</p>\n\n<p>Worker C is engaged as a kitchen fitter, installing kitchens into private homes. The householders buy kitchen units and appliances from retailers who then arrange installation. Worker C has a contract with one retailer for installing kitchens that stipulates the work can only be carried out between 8am and 6pm Monday to Friday, unless agreed with the retailer. Although there is limited control over when Worker C can carry out the work, within this broad framework she is free to work as she pleases. On its own, this tells us little about whether Worker C is employed or self- employed and you would need to consider other factors before being able to make a judgement about status.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0525"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:08+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0525",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0525",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0525",
+        "content_id": "1657ff15-1119-50e1-a112-dd4b9dcf5bd5",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: control over when the work  is done - examples",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0525",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "4754-1638808562.332-10.13.1.43-2469",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: control over when the work  is done - examples",
+  "updated_at": "2026-09-30T09:58:26+01:00",
+  "withdrawn_notice": {}
+}

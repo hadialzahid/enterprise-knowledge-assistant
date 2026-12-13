@@ -1,0 +1,328 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3500",
+  "content_id": "db2fd639-2fb4-5130-8d9b-ed631931829c",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3505",
+            "description": "",
+            "section_id": "ESM3505",
+            "title": "Managed Service Companies: Introduction and background"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3510",
+            "description": "",
+            "section_id": "ESM3510",
+            "title": "Managed Service Companies: meaning of Managed Service Companies (MSC)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3515",
+            "description": "",
+            "section_id": "ESM3515",
+            "title": "Managed Service Companies: MSC Providers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3520",
+            "description": "",
+            "section_id": "ESM3520",
+            "title": "Managed Service Companies: MSC Provider involved with the company"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3525",
+            "description": "",
+            "section_id": "ESM3525",
+            "title": "Managed Service Companies: Meaning of Associate"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3530",
+            "description": "",
+            "section_id": "ESM3530",
+            "title": "Managed Service Companies: Worker treated as receiving Earnings from Employment"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3535",
+            "description": "",
+            "section_id": "ESM3535",
+            "title": "Managed Service Companies: Calculating the Deemed Employment Payment (DEP)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3540",
+            "description": "",
+            "section_id": "ESM3540",
+            "title": "Managed Service Companies: How to calculate the deemed payment: step by step guide"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3545",
+            "description": "",
+            "section_id": "ESM3545",
+            "title": "Managed Service Companies: Calculating the Employer\u2019s Class 1 NICs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3550",
+            "description": "",
+            "section_id": "ESM3550",
+            "title": "Managed Service Companies: Step by Step Guide for working out the DEP and Employer\u2019s Class 1 NICs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3555",
+            "description": "",
+            "section_id": "ESM3555",
+            "title": "Managed Service Companies: Deduction for Deemed Employment Payment (DEP) - IT Trading and Other Income and Corporation Tax"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3560",
+            "description": "",
+            "section_id": "ESM3560",
+            "title": "Managed Service Companies: Application of the Income Tax and NICs rules: The Deemed Employment Payment (DEP)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3565",
+            "description": "",
+            "section_id": "ESM3565",
+            "title": "Managed Service Companies: Application of the tax rules \u2013 MSC Offshore"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3570",
+            "description": "",
+            "section_id": "ESM3570",
+            "title": "Managed Service Companies: Application of the tax rules: travel expenses"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3575",
+            "description": "",
+            "section_id": "ESM3575",
+            "title": "Managed Service Companies: Application of the NICs rules \u2013 partnership annual earnings periods"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3580",
+            "description": "",
+            "section_id": "ESM3580",
+            "title": "Managed Service Companies: Avoidance of Double Taxation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3585",
+            "description": "",
+            "section_id": "ESM3585",
+            "title": "Managed Service Companies: Claims for relief in respect of dividends"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3590",
+            "description": "",
+            "section_id": "ESM3590",
+            "title": "Managed Service Companies: VAT"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3595",
+            "description": "",
+            "section_id": "ESM3595",
+            "title": "Managed Service Companies: Offshore MSCs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3600",
+            "description": "",
+            "section_id": "ESM3600",
+            "title": "Managed Service Companies: Workers paid through"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3605",
+            "description": "",
+            "section_id": "ESM3605",
+            "title": "Managed Service Companies: MSC Legislation and IR35"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3610",
+            "description": "",
+            "section_id": "ESM3610",
+            "title": "Managed Service Companies: MSC Legislation and Employment Businesses and Agencies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3615",
+            "description": "",
+            "section_id": "ESM3615",
+            "title": "Managed Service Companies: MSC Transfer of Debt Provisions - Legislation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3620",
+            "description": "",
+            "section_id": "ESM3620",
+            "title": "Managed Service Companies: The MSC Debt"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3625",
+            "description": "",
+            "section_id": "ESM3625",
+            "title": "Managed Service Companies: Transferring the Debt"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3630",
+            "description": "",
+            "section_id": "ESM3630",
+            "title": "Managed Service Companies: Roles and Responsibilities"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3635",
+            "description": "",
+            "section_id": "ESM3635",
+            "title": "Managed Service Companies: The Process"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3640",
+            "description": "",
+            "section_id": "ESM3640",
+            "title": "Managed Service Companies: Appeals"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3645",
+            "description": "",
+            "section_id": "ESM3645",
+            "title": "Managed Service Companies: Nature of the Debt following the issue of a Transfer Notice"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3655",
+            "description": "",
+            "section_id": "ESM3655",
+            "title": "Managed Service Companies: Appendix A: Transfer of Income Tax (PAYE) and Class 1 National Insurance Contributions of Managed Service Companies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3660",
+            "description": "",
+            "section_id": "ESM3660",
+            "title": "Managed Service Companies: Appendix B: Transfer of Income Tax (PAYE) and Class 1 National Insurance Contributions (NICs) of Managed Service Companies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3665",
+            "description": "",
+            "section_id": "ESM3665",
+            "title": "Managed Service Companies: Appendix C: Transfer of Income Tax (PAYE) and Class 1 National Insurance Contributions of Managed Service Companies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3670",
+            "description": "",
+            "section_id": "ESM3670",
+            "title": "Managed Service Companies: Appendix C Supplement: Transfer of Income Tax (PAYE) and Class 1 National Insurance Contributions of Managed Service Companies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3675",
+            "description": "",
+            "section_id": "ESM3675",
+            "title": "Managed Service Companies: Appendix D: Wording of a Formal Section 8 Decision where the MSC Legislation Applies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3680",
+            "description": "",
+            "section_id": "ESM3680",
+            "title": "Managed Service Companies: Text Flow Chart: Transfer of Income Tax (PAYE) and Class 1 National Insurance Contributions of Managed Service Companies"
+          }
+        ]
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM3500"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:29:45+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm3500",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm3500",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm3500",
+        "content_id": "db2fd639-2fb4-5130-8d9b-ed631931829c",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:45:57Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Managed Service Companies (MSC): contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm3500",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:45:57+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "7347-1638809273.025-10.13.1.43-5336",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Managed Service Companies (MSC): contents",
+  "updated_at": "2026-09-30T10:31:35+01:00",
+  "withdrawn_notice": {}
+}

@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0507",
+  "content_id": "0c31ce0f-62f6-599c-a336-4d983ffc7474",
+  "description": "",
+  "details": {
+    "body": "<h2 id=\"establishing-the-terms-of-a-contract\">Establishing the terms of a contract</h2>\n\n<p>Where there is a comprehensive written contract (that is, a contract which contains all the terms of the agreement between the parties) the Courts will decide employment status based on the written contractual terms - viewed in the factual matrix that existed when the contract was made. They will not normally refer to evidence other than that of the written contract (for example, they will not refer what the parties did in practice).</p>\n\n<p>In the case of Narich Pty Ltd v The Commissioners of Payroll Tax: Privy Council (see E<a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7090\">SM7090</a>), it was held that</p>\n\n<blockquote>\n  <p>\u2018\u2026where there is a written contract\u2026a Court is confined, in determining [status], to a consideration of the terms, express or implied, of that contract in the light of the circumstances surrounding the making of it; and it is not entitled to consider also the manner in which the parties subsequently acted in pursuance of such contract.\u2019</p>\n</blockquote>\n\n<p>Exceptions to this are where:</p>\n\n<blockquote>\n  <ul>\n    <li>the contract is not comprehensive (other terms and conditions then have to be established from other evidence)</li>\n    <li>one or more of the written terms have been varied by agreement</li>\n    <li>one or more of the written terms are a sham.</li>\n  </ul>\n</blockquote>\n\n<p>What the true terms of an agreement are is ultimately a question of fact. If a written contract appears to be comprehensive it should not normally be challenged except where it is apparent that the parties might not have acted in accordance with it. Clear evidence of that may show the contract is not complete, has been varied or is a sham. The guidance at <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0509\">ESM0509</a> to <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0512\">ESM0512</a> will help you decide whether a written contract is genuine.</p>\n\n<p>Written contracts are therefore extremely important. If Tribunal proceedings become necessary it is essential that you ask the Tribunal to identify - and find as a fact - all instances of where the true agreement between the parties differs from the written contractual terms.</p>\n\n<h3 id=\"factlaw\">Fact/Law</h3>\n\n<p>Where there is a comprehensive written contract the Courts regard the status issue as one of law because it depends on the construction of a written document. They will therefore, in an appeal, re-examine the whole question and decide status afresh. In contrast, where there is no comprehensive written contract the Courts regard employment status as a question of fact, or a mixed question of fact and law, and will not disturb a Tribunal decision based on fact unless they think it is perverse.</p>\n\n<p>This principle was considered in the case of Edwards v Bairstow and Harrison (36TC207).</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0507"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:29+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0507",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0507",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0507",
+        "content_id": "0c31ce0f-62f6-599c-a336-4d983ffc7474",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-24T15:44:14Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: importance of a written contract",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0507",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-24T15:44:14+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "7760-1645717466.301-10.13.3.253-3601",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: importance of a written contract",
+  "updated_at": "2026-09-30T09:55:23+01:00",
+  "withdrawn_notice": {}
+}

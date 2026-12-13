@@ -1,0 +1,335 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11000",
+  "content_id": "14edfdd1-bba8-5516-96fe-eae65deab2f7",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11005",
+            "description": "",
+            "section_id": "ESM11005",
+            "title": "Introduction"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11006",
+            "description": "",
+            "section_id": "ESM11006",
+            "title": "Who can use CEST?"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11010",
+            "description": "",
+            "section_id": "ESM11010",
+            "title": "Results from CEST"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11015",
+            "description": "",
+            "section_id": "ESM11015",
+            "title": "Using CEST"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11020",
+            "description": "",
+            "section_id": "ESM11020",
+            "title": "Glossary of terms"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11025",
+            "description": "",
+            "section_id": "ESM11025",
+            "title": "About you and the work "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11030",
+            "description": "",
+            "section_id": "ESM11030",
+            "title": "About the worker and the work"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11035",
+            "description": "",
+            "section_id": "ESM11035",
+            "title": "Office Holders "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11036",
+            "description": "",
+            "section_id": "ESM11036",
+            "title": "Mutuality of Obligation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11040",
+            "description": "",
+            "section_id": "ESM11040",
+            "title": "Personal Service"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11045",
+            "description": "",
+            "section_id": "ESM11045",
+            "title": "Personal Service - Hirer\u2019s right to reject a substitute"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11050",
+            "description": "",
+            "section_id": "ESM11050",
+            "title": "Personal Service -Does the worker pay the substitute?"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11055",
+            "description": "",
+            "section_id": "ESM11055",
+            "title": "Personal Service - Hiring and paying helpers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11060",
+            "description": "",
+            "section_id": "ESM11060",
+            "title": "Control"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11065",
+            "description": "",
+            "section_id": "ESM11065",
+            "title": "Control - What the worker does"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11070",
+            "description": "",
+            "section_id": "ESM11070",
+            "title": "Control- How the worker carries out the work"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11075",
+            "description": "",
+            "section_id": "ESM11075",
+            "title": "Control - When the work is done"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11080",
+            "description": "",
+            "section_id": "ESM11080",
+            "title": "Control- Where the worker carries out the work"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11085",
+            "description": "",
+            "section_id": "ESM11085",
+            "title": "Financial risk"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11090",
+            "description": "",
+            "section_id": "ESM11090",
+            "title": "Financial Risk -Equipment Costs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11095",
+            "description": "",
+            "section_id": "ESM11095",
+            "title": "Financial risk - Vehicle Costs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11100",
+            "description": "",
+            "section_id": "ESM11100",
+            "title": "Financial Risk - Material Costs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11105",
+            "description": "",
+            "section_id": "ESM11105",
+            "title": "Financial risk \u2013 Other costs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11110",
+            "description": "",
+            "section_id": "ESM11110",
+            "title": "Financial Risk-Payment"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11115",
+            "description": "",
+            "section_id": "ESM11115",
+            "title": "Financial risk \u2013 Putting work right"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11120",
+            "description": "",
+            "section_id": "ESM11120",
+            "title": "Part and Parcel"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11125",
+            "description": "",
+            "section_id": "ESM11125",
+            "title": "Part and Parcel \u2013 Corporate benefits"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11130",
+            "description": "",
+            "section_id": "ESM11130",
+            "title": "Part and Parcel-Management Responsibilities"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11135",
+            "description": "",
+            "section_id": "ESM11135",
+            "title": "Part and parcel \u2013 Introduction to customers and suppliers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11140",
+            "description": "",
+            "section_id": "ESM11140",
+            "title": "Business on own account"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11145",
+            "description": "",
+            "section_id": "ESM11145",
+            "title": "Worker\u2019s contracts - Exclusive services"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11150",
+            "description": "",
+            "section_id": "ESM11150",
+            "title": "Ownership Rights"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11155",
+            "description": "",
+            "section_id": "ESM11155",
+            "title": "Worker\u2019s contracts - Series of contracts"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11160",
+            "description": "",
+            "section_id": "ESM11160",
+            "title": "Working time available"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11165",
+            "description": "",
+            "section_id": "ESM11165",
+            "title": "Worker\u2019s contracts - Work of a similar nature in the last 12 months"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11170",
+            "description": "",
+            "section_id": "ESM11170",
+            "title": "CEST Output"
+          }
+        ],
+        "title": ""
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM11000"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2019-11-21T14:33:58+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm11000",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm11000",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm11000",
+        "content_id": "14edfdd1-bba8-5516-96fe-eae65deab2f7",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2023-01-09T09:55:07Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Check Employment Status For Tax: Contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11000",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2023-01-09T09:55:07+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1746018793.247-10.13.20.108-3927",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Check Employment Status For Tax: Contents",
+  "updated_at": "2026-09-30T09:58:02+01:00",
+  "withdrawn_notice": {}
+}

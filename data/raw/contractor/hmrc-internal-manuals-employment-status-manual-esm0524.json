@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0524",
+  "content_id": "43255e4b-849e-558d-8ec8-8ddacbe0972d",
+  "description": "",
+  "details": {
+    "body": "<p>One element of control is the right to control when the worker carries out the work.</p>\n\n<p>Most employees are required to work hours prescribed by their employer. Details of these hours and when they will be worked will normally be set out in the contract of employment or other documentation. The documents may also indicate flexitime and time off etc arrangements</p>\n\n<p>There will be occasions when an employer exerts little control over when the employee carries out his or her duties. For example, skilled or senior employees may be left unsupervised to complete projects or duties as they see fit. Additionally, the lack of a requirement to work specific hours usually has only marginal importance.</p>\n\n<p>This was the case in Robin Hamilton v The Secretary of State for Social Services (an unreported decision) when skilled production workers who were not required to work specified hours were found to be employees. In his judgement Hodgson J said</p>\n\n<blockquote>\n  <p>\u2018So far as control is concerned, it does not seem to me that the mere fact that the men, being paid by the hour, were not required to work any specific number of hours per day or that they could take a rest when they wanted to is of more than marginal importance as a pointer towards the arrangements being contract for services.\u2019</p>\n</blockquote>\n\n<p>Usually, self-employed workers are not subject to extensive control over when the work is carried out. There may be an agreed deadline by which the specific work, or stages in the work, should be completed. However, within this deadline, the worker will usually have freedom to do the work at times to suit himself or herself. On the other hand, workers engaged under contracts for services may be subject to considerable restrictions where commercial pressures dictate. For example, if working on large sites where access is limited to normal working hours, the worker is not going to be able to work as and when he or she pleases. In such circumstances the limitations put on when the work can be carried out tells us nothing about the status of the individual and other factors will have to be considered.</p>\n\n<p>Part-time, casual, temporary and short-term workers may control when they work to a greater extent than full-time workers do. In Market Investigations the employer had</p>\n\n<blockquote>\n  <p>\u2018\u2026.. no right to instruct Mrs Irving as to when she should do the work. The only requirement imposed on her was that the work should be completed within a specified period.\u2019</p>\n</blockquote>\n\n<p>[Market Investigations Ltd v The Minister of Social Security (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7040\">ESM7040</a>).]</p>\n\n<p>Nevertheless the judge held that the control exercised by the company in other ways was quite sufficient to establish a contract of employment. The judge said that</p>\n\n<blockquote>\n  <p>\u2018\u2026.. the fact that Mrs Irving had a limited discretion as to when she should do the work was not in my view inconsistent with the existence of a contract of service.\u2019</p>\n</blockquote>\n\n<p>See example <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0525\">ESM0525</a></p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0524"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:05+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0524",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0524",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0524",
+        "content_id": "43255e4b-849e-558d-8ec8-8ddacbe0972d",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-24T15:33:43Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: control over when the work is done",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0524",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-24T15:33:43+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "7760-1645716834.446-10.13.1.43-3828",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: control over when the work is done",
+  "updated_at": "2026-09-30T10:00:22+01:00",
+  "withdrawn_notice": {}
+}

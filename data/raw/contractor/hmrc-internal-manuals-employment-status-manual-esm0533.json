@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0533",
+  "content_id": "070e6d23-51ab-5cd4-bce9-f650b91bc6dc",
+  "description": "",
+  "details": {
+    "body": "<p>Where a substitution provision is not as strong as that in the Tanton case (see ESM0532), it will probably lead to the conclusion that there is a requirement for personal service.</p>\n\n<p>Usetech Ltd v Young (76TC811)</p>\n\n<p>Mr Justice Park reviewed most of the case law on the subject of substitution at paragraphs 48 to 54 of his judgment in the case of Usetech Ltd v Young.</p>\n\n<p>At paragraph 51 he refers to the case of Byrne Brothers (Formwork) Ltd v Baird [2002] IRLR 96, which contains some useful observations by the Employment Appeal Tribunal on this issue. The case concerned building workers who were engaged under contracts which plainly set out not to be contracts of employment. The agreements in that case included the following clause:</p>\n\n<blockquote>\n  <p>\u2019Where the subcontractor is unable to provide the services, the subcontractor may provide an alternative worker to undertake the services but only having first obtained the express approval of the contractor.\u2019</p>\n</blockquote>\n\n<p>The EAT concluded that the building workers did have to provide their services personally as \u2018the clause falls far short of giving the subcontractor a blanket licence to supply the contractual services through a substitute.\u2019</p>\n\n<p>In reaching their conclusion they indicated that the substitution provision in that case \u2018only makes sense against the background of an understanding that, subject to its provisions, the services are to be provided by the subcontractor personally.\u2019</p>\n\n<p>In such cases MacKenna J\u2019s first condition in the Ready Mixed Concrete case (see ESM0513) will be satisfied but the substitution provision will in most instances be regarded as a pointer to self-employment. In other words it is a factor to be weighed with others in deciding whether MacKenna J\u2019s third condition is met.</p>\n\n<p>At paragraph 53 in his conclusion, he says:</p>\n\n<blockquote>\n  <p>\u201cThe presence of a substitution clause is an indicium which points towards self-employment, and if the clause is as far-reaching as the one in Tanton it may be determinative by itself.\u201d</p>\n</blockquote>\n\n<p>Generally speaking then a right to send a substitute is only an indicator of self-employment and not determinative by itself. However, where the worker has a wholly unqualified right to provide a substitute, the courts may well consider that to be a strong indicator of self-employment or determinative by itself.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0533"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:25+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0533",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0533",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0533",
+        "content_id": "070e6d23-51ab-5cd4-bce9-f650b91bc6dc",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: right of substitution",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0533",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "27760-1638808609.321-10.13.3.253-3115",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: right of substitution",
+  "updated_at": "2026-09-30T09:53:46+01:00",
+  "withdrawn_notice": {}
+}

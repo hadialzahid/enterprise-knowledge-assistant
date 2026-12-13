@@ -1,0 +1,778 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8000",
+  "content_id": "203fc203-e722-5a3f-9579-399623a5a029",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8001",
+            "description": "",
+            "section_id": "ESM8001",
+            "title": " Introduction: overview of the legislation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8005",
+            "description": "",
+            "section_id": "ESM8005",
+            "title": "Introduction: advice for HMRC staff and the referral process"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8010",
+            "description": "",
+            "section_id": "ESM8010",
+            "title": "Introduction: advice for external customers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8015",
+            "description": "",
+            "section_id": "ESM8015",
+            "title": "Introduction: summary of the intermediaries legislation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8020",
+            "description": "",
+            "section_id": "ESM8020",
+            "title": "Introduction: key terms for intermediaries legislation (Chapter 8 ITEPA 2003)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8025",
+            "description": "",
+            "section_id": "ESM8025",
+            "title": "Introduction: the position for payments covered by Chapter 8 ITEPA 2003"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8030",
+            "description": "",
+            "section_id": "ESM8030",
+            "title": "Introduction: how to work out when the legislation applies - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8035",
+            "description": "",
+            "section_id": "ESM8035",
+            "title": " Introduction: meaning of \"the client\""
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8040",
+            "description": "",
+            "section_id": "ESM8040",
+            "title": "Conditions of liability: Introduction"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8045",
+            "description": "",
+            "section_id": "ESM8045",
+            "title": "Conditions of liability: where the intermediary is a company"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8050",
+            "description": "",
+            "section_id": "ESM8050",
+            "title": "Conditions of liability: exception where the client is an associated company of the intermediary"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8055",
+            "description": "",
+            "section_id": "ESM8055",
+            "title": "Conditions of liability: where the intermediary is a partnership"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8060",
+            "description": "",
+            "section_id": "ESM8060",
+            "title": "Conditions of liability: where the intermediary is an individual"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8080",
+            "description": "",
+            "section_id": "ESM8080",
+            "title": "Basic principles: when the legislation at Chapter 8 ITEPA 2003 applies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8085",
+            "description": "",
+            "section_id": "ESM8085",
+            "title": "Basic principles: what happens when there is a payment from a relevant engagement"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8090",
+            "description": "",
+            "section_id": "ESM8090",
+            "title": "Basic principles: what happens when there is a payment from a relevant engagement - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8095",
+            "description": "",
+            "section_id": "ESM8095",
+            "title": "Basic principles: conditions of liability: where the intermediary is a company and the worker does not have a material interest - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8100",
+            "description": "",
+            "section_id": "ESM8100",
+            "title": "Basic principles: conditions of liability: where the intermediary is a company and the worker does not have a material interest - example "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8105",
+            "description": "",
+            "section_id": "ESM8105",
+            "title": "Basic principles: conditions of liability: definition of associate "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8110",
+            "description": "",
+            "section_id": "ESM8110",
+            "title": "Basic principles: conditions of liability: liability for NICs - client abroad "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8115",
+            "description": "",
+            "section_id": "ESM8115",
+            "title": "Basic principles: conditions of liability: liability for NICs - client in European Economic Area"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8120",
+            "description": "",
+            "section_id": "ESM8120",
+            "title": "Basic principles: conditions of liability: liability for NICs - client in a country with a Reciprocal Agreement with the United Kingdom "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8125",
+            "description": "",
+            "section_id": "ESM8125",
+            "title": "Basic principles: conditions of liability: liability for NICs - rest of the world"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8130",
+            "description": "",
+            "section_id": "ESM8130",
+            "title": "Basic principles: the deemed payment: introduction "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8135",
+            "description": "",
+            "section_id": "ESM8135",
+            "title": "Basic principles: how to calculate the deemed payment "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8140",
+            "description": "",
+            "section_id": "ESM8140",
+            "title": "Basic principles: how to calculate the deemed payment: step by step guide"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8145",
+            "description": "",
+            "section_id": "ESM8145",
+            "title": "Basic principles: how to calculate the deemed payment - example  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8150",
+            "description": "",
+            "section_id": "ESM8150",
+            "title": "Basic principles: how to calculate the deemed payment: example using step by step guide  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8155",
+            "description": "",
+            "section_id": "ESM8155",
+            "title": "Basic principles: how to work out the deemed payment where there is more than one worker "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8160",
+            "description": "",
+            "section_id": "ESM8160",
+            "title": "Basic principles: How to work out the deemed payment where there is more than one worker: example "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8165",
+            "description": "",
+            "section_id": "ESM8165",
+            "title": "Basic principles: how to work out the deemed payment where the intermediary has income that is not from relevant engagements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8170",
+            "description": "",
+            "section_id": "ESM8170",
+            "title": "Basic principles:  how to work out the deemed employment payment where the intermediary has income that is not from relevant engagements - example "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8175",
+            "description": "",
+            "section_id": "ESM8175",
+            "title": "Basic principles: how to work out the deemed payment: step one  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8180",
+            "description": "",
+            "section_id": "ESM8180",
+            "title": "Basic principles: how to work out the deemed payment: step two "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8185",
+            "description": "",
+            "section_id": "ESM8185",
+            "title": "Basic principles: how to work out the deemed payment: step three "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8190",
+            "description": "",
+            "section_id": "ESM8190",
+            "title": "Basic principles: how to work out the deemed payment: step four "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8195",
+            "description": "",
+            "section_id": "ESM8195",
+            "title": "Basic principles: how to work out the deemed payment: step five "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8200",
+            "description": "",
+            "section_id": "ESM8200",
+            "title": "Basic principles: how to work out the deemed payment: step six"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8205",
+            "description": "",
+            "section_id": "ESM8205",
+            "title": "Basic principles: how to work out the deemed payment: step seven "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8210",
+            "description": "",
+            "section_id": "ESM8210",
+            "title": "Basic principles: how to work out the deemed payment: step seven - example of deduction given at step three for which no deduction given at step seven  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8215",
+            "description": "",
+            "section_id": "ESM8215",
+            "title": "Basic principles: how to work out the deemed payment: step seven - relief for expenses met by the worker - example "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8220",
+            "description": "",
+            "section_id": "ESM8220",
+            "title": "Basic principles: how to work out the deemed payment: step eight"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8225",
+            "description": "",
+            "section_id": "ESM8225",
+            "title": "Basic principles: how to work out the deemed payment: step eight - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8230",
+            "description": "",
+            "section_id": "ESM8230",
+            "title": "Basic principles: how to work out the deemed payment: step eight - step by step guide"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8235",
+            "description": "",
+            "section_id": "ESM8235",
+            "title": "Basic principles:  how to work out the deemed payment: step eight - example using step by step guide"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8240",
+            "description": "",
+            "section_id": "ESM8240",
+            "title": "Basic principles:  how to work out the deemed payment: when the deemed payment arises "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8245",
+            "description": "",
+            "section_id": "ESM8245",
+            "title": "Basic principles: how to account for the deemed employment payment "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8250",
+            "description": "",
+            "section_id": "ESM8250",
+            "title": "Basic principles:  how to account for the deemed payment: settling the liability"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8255",
+            "description": "",
+            "section_id": "ESM8255",
+            "title": "Basic principles: how to account for the deemed payment: settling the liability - in-year event "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8265",
+            "description": "",
+            "section_id": "ESM8265",
+            "title": "Basic principles: how to work out the taxable profits of the intermediary: special rules for partnerships  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8270",
+            "description": "",
+            "section_id": "ESM8270",
+            "title": "Basic principles: how to work out the taxable profits of the intermediary: company example "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8275",
+            "description": "",
+            "section_id": "ESM8275",
+            "title": "Basic principles:  how to work out the profits of the intermediary: partnership example - accounts made up to 5 April"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8280",
+            "description": "",
+            "section_id": "ESM8280",
+            "title": "Basic principles: how to work out the profits of the intermediary: partnership example - accounts made up to a date other than 5 April "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8300",
+            "description": "",
+            "section_id": "ESM8300",
+            "title": "Application of the tax and NICs rules: introduction"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8305",
+            "description": "",
+            "section_id": "ESM8305",
+            "title": "Application of the tax rules: residence of worker"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8310",
+            "description": "",
+            "section_id": "ESM8310",
+            "title": "Application of the tax rules: benefits in kind"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8315",
+            "description": "",
+            "section_id": "ESM8315",
+            "title": "Application of the tax rules: car benefits"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8320",
+            "description": "",
+            "section_id": "ESM8320",
+            "title": "Application of the tax rules: car benefits - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8325",
+            "description": "",
+            "section_id": "ESM8325",
+            "title": "Application of the tax rules: travel expenses"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8330",
+            "description": "",
+            "section_id": "ESM8330",
+            "title": "Application of the tax rules: travel expenses - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8335",
+            "description": "",
+            "section_id": "ESM8335",
+            "title": "Application of the NICs rules: annual earnings periods"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8340",
+            "description": "",
+            "section_id": "ESM8340",
+            "title": "Application of the NICs rules: annual earnings periods example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8345",
+            "description": "",
+            "section_id": "ESM8345",
+            "title": "Application of the NICs rules: annual earnings period - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8350",
+            "description": "",
+            "section_id": "ESM8350",
+            "title": "Particular issues: introduction"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8355",
+            "description": "",
+            "section_id": "ESM8355",
+            "title": "Particular issues: avoidance of double taxation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8360",
+            "description": "",
+            "section_id": "ESM8360",
+            "title": "Particular issues: foreign entertainers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8365",
+            "description": "",
+            "section_id": "ESM8365",
+            "title": "Particular issues: treatment of payments made under Construction Industry Scheme (CIS)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8370",
+            "description": "",
+            "section_id": "ESM8370",
+            "title": "Particular issues: multiple intermediaries"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8375",
+            "description": "",
+            "section_id": "ESM8375",
+            "title": "Particular issues: partnership basis periods - transitional rules"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8385",
+            "description": "",
+            "section_id": "ESM8385",
+            "title": "Particular issues: receipts basis  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8390",
+            "description": "",
+            "section_id": "ESM8390",
+            "title": "Particular issues: interaction with the agency legislation  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8395",
+            "description": "",
+            "section_id": "ESM8395",
+            "title": "Particular issues: office and office holders - when IR35 applies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8400",
+            "description": "",
+            "section_id": "ESM8400",
+            "title": "Particular issues: Extra Statutory Concession C32 - interest relief for companies with Construction Industry Scheme (CIS) deductions - general  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8405",
+            "description": "",
+            "section_id": "ESM8405",
+            "title": "Particular issues: Extra Statutory Concession C32: interest relief for companies with Construction Industry Scheme (CIS) deductions: how to handle claims "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8410",
+            "description": "",
+            "section_id": "ESM8410",
+            "title": "Particular issues: Extra Statutory Concession C32 - interest relief for companies with Construction Industry Scheme (CIS) deductions - text of ESC C32"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8415",
+            "description": "",
+            "section_id": "ESM8415",
+            "title": "Particular Issues:  claims for relief in respect of dividends - claims procedure"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8420",
+            "description": "",
+            "section_id": "ESM8420",
+            "title": "Particular Issues: claims for relief in respect of dividends - how to handle claims"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8425",
+            "description": "",
+            "section_id": "ESM8425",
+            "title": "Opinions on contracts: introduction"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8430",
+            "description": "",
+            "section_id": "ESM8430",
+            "title": "Opinions on contracts: the basic process  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8445",
+            "description": "",
+            "section_id": "ESM8445",
+            "title": "Opinions on contracts: general "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8450",
+            "description": "",
+            "section_id": "ESM8450",
+            "title": "Opinions on contracts: standard agency contracts "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8455",
+            "description": "",
+            "section_id": "ESM8455",
+            "title": "Opinions on contracts: oral contracts"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8460",
+            "description": "",
+            "section_id": "ESM8460",
+            "title": "Opinions on contracts: draft agreements and umbrella agreements  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8465",
+            "description": "",
+            "section_id": "ESM8465",
+            "title": "Opinions on contracts: model letters"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8470",
+            "description": "",
+            "section_id": "ESM8470",
+            "title": "Opinions on contracts: what to do where an opinion is disputed "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8475",
+            "description": "",
+            "section_id": "ESM8475",
+            "title": "Opinions on contracts: obtaining further information - third party contracts "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8480",
+            "description": "",
+            "section_id": "ESM8480",
+            "title": " Opinions on contracts: formal decisions and rights of appeal "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8485",
+            "description": "",
+            "section_id": "ESM8485",
+            "title": "Opinions on contracts: wording of in-year Section 8 Decisions (legislation applies) "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8490",
+            "description": "",
+            "section_id": "ESM8490",
+            "title": "Opinions on contracts: wording of Section 8 Decision (legislation does not apply)  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8495",
+            "description": "",
+            "section_id": "ESM8495",
+            "title": "Opinions on contracts: engagement covred by the legislation - model letter  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8500",
+            "description": "",
+            "section_id": "ESM8500",
+            "title": "Opinions on contracts: engagement not covered by the legislation - model letter "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8505",
+            "description": "",
+            "section_id": "ESM8505",
+            "title": "Opinions on contracts: cases studies - example 1 - Gordon "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8510",
+            "description": "",
+            "section_id": "ESM8510",
+            "title": "Opinions on contract: case studies - example 2-  Henry  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8515",
+            "description": "",
+            "section_id": "ESM8515",
+            "title": "Opinions on contract: case studies- example 3- charlotte  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8520",
+            "description": "",
+            "section_id": "ESM8520",
+            "title": "Employer complaince reviews and requests for formal Section 8 Decisions: employer complaince reviews and requests for formal decisions "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8525",
+            "description": "",
+            "section_id": "ESM8525",
+            "title": "Employer compliance reviews and requests for formal Section 8 Decisions: the wording of the decision "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8530",
+            "description": "",
+            "section_id": "ESM8530",
+            "title": "Considering the evidence: general "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8535",
+            "description": "",
+            "section_id": "ESM8535",
+            "title": "Considering the evidence: contracts "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8540",
+            "description": "",
+            "section_id": "ESM8540",
+            "title": "Considering the evidence: what happens in practice"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8545",
+            "description": "",
+            "section_id": "ESM8545",
+            "title": "Considering the evidence: evidence of the client"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8550",
+            "description": "",
+            "section_id": "ESM8550",
+            "title": "Considering the evidence: mutuality of obligation "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8555",
+            "description": "",
+            "section_id": "ESM8555",
+            "title": "Considering the evidence: personal service "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8560",
+            "description": "",
+            "section_id": "ESM8560",
+            "title": "Considering the evidence: substitution clauses "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8565",
+            "description": "",
+            "section_id": "ESM8565",
+            "title": "Considering the evidence: ineffective or sham substitution clauses "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8570",
+            "description": "",
+            "section_id": "ESM8570",
+            "title": "Considering the evidence: effective substitution clauses "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8575",
+            "description": "",
+            "section_id": "ESM8575",
+            "title": "Considering the evidence: part and parcel of the organisation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8580",
+            "description": "",
+            "section_id": "ESM8580",
+            "title": "Considering the evidence: task of the assignment based engagements "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8585",
+            "description": "",
+            "section_id": "ESM8585",
+            "title": "Considering the evidence: mutual intention "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8590",
+            "description": "",
+            "section_id": "ESM8590",
+            "title": "Considering the evidence: multiple engagements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8600",
+            "description": "",
+            "section_id": "ESM8600",
+            "title": "Miscellaneous points: \"worker\" status in IR35"
+          }
+        ]
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM8000"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2017-04-20T13:48:22+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm8000",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm8000",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm8000",
+        "content_id": "203fc203-e722-5a3f-9579-399623a5a029",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2023-01-16T13:05:04Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Intermediaries legislation: Chapter 8 ITEPA 2003: Contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm8000",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2023-01-16T13:05:04+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "3428-1673874321.465-10.13.1.117-14465",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Intermediaries legislation: Chapter 8 ITEPA 2003: Contents",
+  "updated_at": "2026-09-30T10:01:42+01:00",
+  "withdrawn_notice": {}
+}

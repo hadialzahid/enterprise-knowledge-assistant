@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0506",
+  "content_id": "7ae418b5-61a3-5a10-8ef7-9638867f27f1",
+  "description": "",
+  "details": {
+    "body": "\n<p>A contract is an agreement between two or more parties which is intended to be legally binding.</p>\n\n<p>It can be written, oral, implied or a combination of these. Always ask for a copy of a written contract and, if appropriate, any other documentation which sets out the terms and conditions of the engagement.</p>\n\n<p>The main elements of a valid contract of service or for services are:</p>\n\n<ul>\n  <li>the intention to enter into legal relations</li>\n  <li>an offer of work and its acceptance i.e. an agreement</li>\n  <li>consideration e.g. in return for performing work the worker receives payment</li>\n</ul>\n\n<p>The contract is an important factor in considering status and is of crucial value to a worker because it determines the worker\u2019s rights and obligations. It can cover such matters as</p>\n\n<ul>\n  <li>statutory rights such as redundancy pay, sick pay and maternity pay</li>\n  <li>the obligations placed on the worker</li>\n  <li>the worker\u2019s other rights</li>\n</ul>\n\n<p>It is necessary to establish the full terms and conditions of the contract. This includes any practices or conventions which exist in certain trades and industries which, although not expressly agreed between the parties, still form part of the agreement. Once you have all the information, check that the terms of the contract have been kept by comparing what is supposed to have happened with the actual working arrangements.</p>\n\n<p>It is important to recognise the difference between a framework document and an actual contract (of employment or for services). The former will usually set out the terms and conditions of engagements, which may be offered in the future. A contract will only be effected when work is offered and accepted. It is often the case that the framework document covers workers generally and, when considering separate engagements for an individual worker, you should examine that document in detail in order to determine which clauses apply and which do not.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0506"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:27+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0506",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0506",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0506",
+        "content_id": "7ae418b5-61a3-5a10-8ef7-9638867f27f1",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-24T09:46:29Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to employment status: contracts",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0506",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-24T09:46:29+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "28762-1645696000.761-10.13.1.43-2640",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to employment status: contracts",
+  "updated_at": "2026-09-30T10:10:23+01:00",
+  "withdrawn_notice": {}
+}

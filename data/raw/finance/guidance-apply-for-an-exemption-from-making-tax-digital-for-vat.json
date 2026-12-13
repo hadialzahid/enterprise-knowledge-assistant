@@ -1,0 +1,433 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+  "content_id": "fac1795b-a6ce-4053-bf51-b6984bf2abbd",
+  "description": "Check if you can apply for an exemption from Making Tax Digital for VAT and submitting your VAT Returns using software.",
+  "details": {
+    "attachments": [],
+    "body": "<div class=\"govspeak\"><p>All VAT registered businesses should now be signed up for Making Tax Digital for VAT unless you\u2019re exempt or have applied for exemption.</p>\n\n<h2 id=\"check-if-youre-already-exempt\">Check if you\u2019re already exempt</h2>\n\n<p>You\u2019re exempt from Making Tax Digital for VAT, and do not need to apply if:</p>\n\n<ul>\n  <li>you or your business are subject to an insolvency procedure</li>\n  <li>you\u2019ve cancelled your VAT registration but still need to send your final return</li>\n</ul>\n\n<p>Read more information on <a href=\"https://www.gov.uk/guidance/how-to-send-vat-returns-when-exempt-from-making-tax-digital-for-vat\">how you should send your VAT Returns when exempt from Making Tax Digital</a>.</p>\n\n<h2 id=\"check-if-you-can-apply-for-an-exemption\">Check if you can apply for an exemption</h2>\n\n<p>You can apply if it\u2019s not reasonable or practical for you to use computers, software or the internet to follow the rules for Making Tax Digital for VAT.</p>\n\n<p>This could be because:</p>\n\n<ul>\n  <li>of your age, health condition, disability or where you live</li>\n  <li>you object to using computers on religious grounds</li>\n  <li>you do not have access to the internet</li>\n</ul>\n\n<p>There may be other reasons you cannot follow the rules for Making Tax Digital. HMRC will still consider your application.</p>\n\n<h2 id=\"applying-for-an-exemption\">Applying for an exemption</h2>\n\n<p>To apply, you must <a href=\"https://www.gov.uk/government/organisations/hm-revenue-customs/contact/vat-enquiries\">call or write to HMRC</a>. You\u2019ll need:</p>\n\n<ul>\n  <li>your VAT registration number</li>\n  <li>your business name and address</li>\n  <li>details of how you currently send your return</li>\n  <li>the reason you think you\u2019re exempt from Making Tax Digital</li>\n  <li>authorisation from the business (if you\u2019re applying on someone\u2019s behalf)</li>\n</ul>\n\n<p>You should continue to send your returns as you usually do, until you receive a letter with HMRC\u2019s decision. If we agree you\u2019re exempt from Making Tax Digital, the letter will explain <a href=\"https://www.gov.uk/guidance/how-to-send-vat-returns-when-exempt-from-making-tax-digital-for-vat\">how you should send your VAT Returns</a>.</p>\n</div>",
+    "change_history": [
+      {
+        "note": "Sending a final VAT return after your VAT registration has been cancelled, has been added as an automatic exemption. A link has been added to guidance on how to send a VAT return when exempt from using Making Tax Digital for VAT compatible software.",
+        "public_timestamp": "2024-10-29T13:52:29Z"
+      },
+      {
+        "note": "All VAT registered businesses should now be signed up for Making Tax Digital for VAT. HMRC will automatically sign up all remaining businesses. You no longer need to do it yourself.",
+        "public_timestamp": "2023-01-04T16:49:52Z"
+      },
+      {
+        "note": "We have updated the guide to confirm that from 1 November 2022, you will not be able to use your existing VAT online account to send quarterly or monthly VAT returns. You\u2019ll need to sign up to Making Tax Digital (MTD) and use compatible software to keep your VAT records and file your VAT returns.\r\n\r\n",
+        "public_timestamp": "2022-09-27T10:56:21Z"
+      },
+      {
+        "note": "Information has been updated to reflect the fact that VAT registered businesses with taxable turnover below the registration threshold will also need to follow the Making Tax Digital rules from 1 April 2022.",
+        "public_timestamp": "2022-04-01T13:26:53Z"
+      },
+      {
+        "note": "Added translation",
+        "public_timestamp": "2020-01-07T00:00:00Z"
+      }
+    ],
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "first_public_at": "2020-01-07T00:00:00.000+00:00",
+    "headers": [
+      {
+        "id": "check-if-youre-already-exempt",
+        "level": 2,
+        "text": "Check if you're already exempt"
+      },
+      {
+        "id": "check-if-you-can-apply-for-an-exemption",
+        "level": 2,
+        "text": "Check if you can apply for an exemption"
+      },
+      {
+        "id": "applying-for-an-exemption",
+        "level": 2,
+        "text": "Applying for an exemption"
+      }
+    ],
+    "political": false,
+    "related_mainstream_content": [],
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "detailed_guide",
+  "first_published_at": "2020-01-07T00:00:00+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+        "api_url": "https://www.gov.uk/api/content/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+        "base_path": "/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+        "content_id": "fac1795b-a6ce-4053-bf51-b6984bf2abbd",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-10-29T13:52:29Z",
+        "schema_name": "detailed_guide",
+        "title": "Applying for an exemption from Making Tax Digital for VAT",
+        "web_url": "https://www.gov.uk/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/making-tax-digital-for-vat",
+        "api_url": "https://www.gov.uk/api/content/government/collections/making-tax-digital-for-vat",
+        "base_path": "/government/collections/making-tax-digital-for-vat",
+        "content_id": "1353f970-68a9-473e-892b-97096114ee69",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+              "api_url": "https://www.gov.uk/api/content/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+              "base_path": "/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+              "content_id": "fac1795b-a6ce-4053-bf51-b6984bf2abbd",
+              "document_type": "detailed_guide",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2024-10-29T13:52:29Z",
+              "schema_name": "detailed_guide",
+              "title": "Applying for an exemption from Making Tax Digital for VAT",
+              "web_url": "https://www.gov.uk/guidance/apply-for-an-exemption-from-making-tax-digital-for-vat",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-02-09T13:17:36Z",
+        "schema_name": "document_collection",
+        "title": "Making Tax Digital for VAT",
+        "web_url": "https://www.gov.uk/government/collections/making-tax-digital-for-vat",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2019-to-2022-johnson-conservative-government",
+        "api_url": "https://www.gov.uk/api/content/government/2019-to-2022-johnson-conservative-government",
+        "base_path": "/government/2019-to-2022-johnson-conservative-government",
+        "content_id": "4ed901ec-c8ce-42d5-a2aa-6d7f462480df",
+        "details": {
+          "current": false,
+          "ended_on": "2022-09-06T00:00:00+00:00",
+          "started_on": "2019-07-24T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2019 to 2022 Johnson Conservative government",
+        "web_url": "https://www.gov.uk/government/2019-to-2022-johnson-conservative-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/business-tax-vat-vat-returns",
+        "api_url": "https://www.gov.uk/api/content/money/business-tax-vat-vat-returns",
+        "base_path": "/money/business-tax-vat-vat-returns",
+        "content_id": "426bf4a1-865b-4e4a-81ef-b2abeab6a39d",
+        "details": {
+          "internal_name": "VAT returns [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/vat",
+              "api_url": "https://www.gov.uk/api/content/money/vat",
+              "base_path": "/money/vat",
+              "content_id": "e04c9a5c-88e8-46e5-91d9-add405e098fb",
+              "details": {
+                "internal_name": "VAT [T] (level 3, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money/business-tax",
+                    "api_url": "https://www.gov.uk/api/content/money/business-tax",
+                    "base_path": "/money/business-tax",
+                    "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+                    "details": {
+                      "internal_name": "Business tax [T] (level 2, money)",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": false
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "parent_taxons": [
+                        {
+                          "api_path": "/api/content/money",
+                          "api_url": "https://www.gov.uk/api/content/money",
+                          "base_path": "/money",
+                          "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                          "description": "",
+                          "details": {
+                            "internal_name": "Money",
+                            "notes_for_editors": "",
+                            "visible_to_departmental_editors": true
+                          },
+                          "document_type": "taxon",
+                          "links": {
+                            "root_taxon": [
+                              {
+                                "api_path": "/api/content/",
+                                "api_url": "https://www.gov.uk/api/content/",
+                                "base_path": "/",
+                                "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                                "document_type": "homepage",
+                                "links": {},
+                                "locale": "en",
+                                "public_updated_at": "2026-02-18T13:00:23Z",
+                                "schema_name": "homepage",
+                                "title": "GOV.UK homepage",
+                                "web_url": "https://www.gov.uk/",
+                                "withdrawn": false
+                              }
+                            ]
+                          },
+                          "locale": "en",
+                          "phase": "live",
+                          "public_updated_at": "2018-09-16T20:35:25Z",
+                          "schema_name": "taxon",
+                          "title": "Money",
+                          "web_url": "https://www.gov.uk/money",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-05T16:19:49Z",
+                    "schema_name": "taxon",
+                    "title": "Business tax",
+                    "web_url": "https://www.gov.uk/money/business-tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:52Z",
+              "schema_name": "taxon",
+              "title": "VAT",
+              "web_url": "https://www.gov.uk/money/vat",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "VAT returns",
+        "web_url": "https://www.gov.uk/money/business-tax-vat-vat-returns",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/money/vat",
+        "api_url": "https://www.gov.uk/api/content/money/vat",
+        "base_path": "/money/vat",
+        "content_id": "e04c9a5c-88e8-46e5-91d9-add405e098fb",
+        "details": {
+          "internal_name": "VAT [T] (level 3, money)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/business-tax",
+              "api_url": "https://www.gov.uk/api/content/money/business-tax",
+              "base_path": "/money/business-tax",
+              "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+              "details": {
+                "internal_name": "Business tax [T] (level 2, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:49Z",
+              "schema_name": "taxon",
+              "title": "Business tax",
+              "web_url": "https://www.gov.uk/money/business-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "VAT",
+        "web_url": "https://www.gov.uk/money/vat",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2024-10-29T13:52:29+00:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1768912559.672-10.13.20.71-3107",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "detailed_guide",
+  "title": "Applying for an exemption from Making Tax Digital for VAT",
+  "updated_at": "2026-09-30T10:35:37+01:00",
+  "withdrawn_notice": {}
+}

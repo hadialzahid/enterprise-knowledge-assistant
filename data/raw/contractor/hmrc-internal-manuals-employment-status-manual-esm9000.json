@@ -1,0 +1,250 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9000",
+  "content_id": "79395acc-ad5a-56cc-8fd9-ff99a6902ad1",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9001",
+            "description": "",
+            "section_id": "ESM9001",
+            "title": "Basic principles: off-payroll working: when the public sector off-payroll working rules at Chapter 10 ITEPA 2003 apply"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9005",
+            "description": "",
+            "section_id": "ESM9005",
+            "title": "Basic principles: off-payroll working: key terms for the off-payroll working in the public sector legislation  "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9010",
+            "description": "",
+            "section_id": "ESM9010",
+            "title": "Basic principles: off-payroll working: conditions of liability"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9015",
+            "description": "",
+            "section_id": "ESM9015",
+            "title": "Basic principles: off-payroll working:managed service companies and off-payroll working "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9020",
+            "description": "",
+            "section_id": "ESM9020",
+            "title": "Basic principles: off-payroll working: meaning of public authority"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9025",
+            "description": "",
+            "section_id": "ESM9025",
+            "title": "Basic principles: off-payroll working: what happens when there is a payment from a relevant engagement on or after 6 April 2017"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9030",
+            "description": "",
+            "section_id": "ESM9030",
+            "title": "Basic principles: off-payroll working: what happens when there is a payment from a relevant engagement on or after 6 April 2017 \u2013 example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9035",
+            "description": "",
+            "section_id": "ESM9035",
+            "title": "Basic principles: off-payroll working: off-payroll working and the contractual chain "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9037",
+            "description": "",
+            "section_id": "ESM9037",
+            "title": "Basic Principles: off-payroll working: Application of Income Taxes Act and Social Security Contributions And Benefits Act 1992 to deemed employments"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9038",
+            "description": "",
+            "section_id": "ESM9038",
+            "title": "Basic principles: off-payroll working: Deductions form chain payments"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9040",
+            "description": "",
+            "section_id": "ESM9040",
+            "title": "Basic principles: off-payroll working: information to be provided by clients and consequences of failure"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9045",
+            "description": "",
+            "section_id": "ESM9045",
+            "title": "Basic principles: off-payroll working: information to be provided by workers and consequences of failure"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9050",
+            "description": "",
+            "section_id": "ESM9050",
+            "title": "Basic principles: off-payroll working: consequences of providing fraudulent information "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9055",
+            "description": "",
+            "section_id": "ESM9055",
+            "title": "Basic principles: off-payroll working: prevention of double taxation "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9060",
+            "description": "",
+            "section_id": "ESM9060",
+            "title": "Basic principles: off-payroll working: international tax issues "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9065",
+            "description": "",
+            "section_id": "ESM9065",
+            "title": "Basic principles: off-payroll working: how to calculate the amount of the chain payment"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9070",
+            "description": "",
+            "section_id": "ESM9070",
+            "title": "Basic principles:off-payroll working: how to calculate the deemed direct payment "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9075",
+            "description": "",
+            "section_id": "ESM9075",
+            "title": "Basic principles: off-payroll working: how to calculate the deemed payment - example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9080",
+            "description": "",
+            "section_id": "ESM9080",
+            "title": "Basic principles: off-payroll working: accounting for the deemed payment "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9085",
+            "description": "",
+            "section_id": "ESM9085",
+            "title": "Off-payroll working: how the worker accounts for monies drawn from their intermediary"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9090",
+            "description": "",
+            "section_id": "ESM9090",
+            "title": "Basic principles: off-payroll working: impact on pensions tax relief "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9095",
+            "description": "",
+            "section_id": "ESM9095",
+            "title": "Basic principles: off-payroll working: miscellaneous expenses"
+          }
+        ]
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM9000"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2017-04-20T12:02:59+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm9000",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm9000",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm9000",
+        "content_id": "79395acc-ad5a-56cc-8fd9-ff99a6902ad1",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-10-22T11:03:00Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Off-payroll working legislation: Chapter 10 ITEPA 2003: Contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm9000",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2019-10-22T12:03:00+01:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "23066-1638810715.359-10.13.1.43-3910",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Off-payroll working legislation: Chapter 10 ITEPA 2003: Contents",
+  "updated_at": "2026-09-30T10:10:10+01:00",
+  "withdrawn_notice": {}
+}

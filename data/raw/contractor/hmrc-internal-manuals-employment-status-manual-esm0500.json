@@ -1,0 +1,473 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+  "content_id": "0781a370-44ca-549d-b61b-5e8a18b02a37",
+  "description": "",
+  "details": {
+    "body": "<p>This part of the manual is aimed at  compliance staff and others who require  knowledge of how to determine the status of a worker.  </p>\n<p>The guidance included in this part is listed in the following table of contents.</p>\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0501",
+            "description": "",
+            "section_id": "ESM0501",
+            "title": "Importance of fact finding"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0502",
+            "description": "",
+            "section_id": "ESM0502",
+            "title": "Fact finding techniques"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0503",
+            "description": "",
+            "section_id": "ESM0503",
+            "title": "Engager\u2019s business"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0504",
+            "description": "",
+            "section_id": "ESM0504",
+            "title": "Nature of the job"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0505",
+            "description": "",
+            "section_id": "ESM0505",
+            "title": "Engagement of the worker"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0506",
+            "description": "",
+            "section_id": "ESM0506",
+            "title": "Contracts"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0507",
+            "description": "",
+            "section_id": "ESM0507",
+            "title": "Importance of a written contract"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0508",
+            "description": "",
+            "section_id": "ESM0508",
+            "title": "Oral Contract"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0509",
+            "description": "",
+            "section_id": "ESM0509",
+            "title": "Contracts - are the terms genuine?"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0510",
+            "description": "",
+            "section_id": "ESM0510",
+            "title": "Contracts \u2013 getting the true terms"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0511",
+            "description": "",
+            "section_id": "ESM0511",
+            "title": "Contracts \u2013 what are the differences?"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0512",
+            "description": "",
+            "section_id": "ESM0512",
+            "title": "Establishing the reasons for differences"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0513",
+            "description": "",
+            "section_id": "ESM0513",
+            "title": "How do you know if there is a contract of service?"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0514",
+            "description": "",
+            "section_id": "ESM0514",
+            "title": "In business on own account test"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0515",
+            "description": "",
+            "section_id": "ESM0515",
+            "title": "Relevant factors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0516",
+            "description": "",
+            "section_id": "ESM0516",
+            "title": "Control - overview"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0517",
+            "description": "",
+            "section_id": "ESM0517",
+            "title": "Relative importance of control"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0518",
+            "description": "",
+            "section_id": "ESM0518",
+            "title": "Right of control"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0519",
+            "description": "",
+            "section_id": "ESM0519",
+            "title": "Control \u2013 what, where, when and how"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0520",
+            "description": "",
+            "section_id": "ESM0520",
+            "title": "Control over what the worker does"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0521",
+            "description": "",
+            "section_id": "ESM0521",
+            "title": "Control over what is done - examples"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0522",
+            "description": "",
+            "section_id": "ESM0522",
+            "title": "Control over where the work is done"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0523",
+            "description": "",
+            "section_id": "ESM0523",
+            "title": "Control over where the work is done - examples"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0524",
+            "description": "",
+            "section_id": "ESM0524",
+            "title": "Control over when the work is done"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0525",
+            "description": "",
+            "section_id": "ESM0525",
+            "title": "Control over when the work is done - examples"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0526",
+            "description": "",
+            "section_id": "ESM0526",
+            "title": "Control over how the work is done"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0527",
+            "description": "",
+            "section_id": "ESM0527",
+            "title": "Control over how the work is done - examples"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0528",
+            "description": "",
+            "section_id": "ESM0528",
+            "title": "Control over experts"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0529",
+            "description": "",
+            "section_id": "ESM0529",
+            "title": "Control exercisable by various means"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0530",
+            "description": "",
+            "section_id": "ESM0530",
+            "title": "Personal Service"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0531",
+            "description": "",
+            "section_id": "ESM0531",
+            "title": "The requirement for personal service"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0532",
+            "description": "",
+            "section_id": "ESM0532",
+            "title": "An obligation to provide a substitute"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0533",
+            "description": "",
+            "section_id": "ESM0533",
+            "title": "Right of substitution"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0534",
+            "description": "",
+            "section_id": "ESM0534",
+            "title": "The obligation/right to send a substitute must be genuine"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0535",
+            "description": "",
+            "section_id": "ESM0535",
+            "title": "Is the right of substitution genuine?"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0536",
+            "description": "",
+            "section_id": "ESM0536",
+            "title": "The weight to be given to a genuine right of substitution"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0537",
+            "description": "",
+            "section_id": "ESM0537",
+            "title": "Disproving a right of substitution"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0538",
+            "description": "",
+            "section_id": "ESM0538",
+            "title": "Ignoring a claimed right of substitution"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0539",
+            "description": "",
+            "section_id": "ESM0539",
+            "title": "Engaging Helpers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0540",
+            "description": "",
+            "section_id": "ESM0540",
+            "title": "Provision of Equipment"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0541",
+            "description": "",
+            "section_id": "ESM0541",
+            "title": "Financial Risk"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0542",
+            "description": "",
+            "section_id": "ESM0542",
+            "title": "Basis of Payment"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0543",
+            "description": "",
+            "section_id": "ESM0543",
+            "title": "Mutuality of Obligation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0544",
+            "description": "",
+            "section_id": "ESM0544",
+            "title": "Sick pay, pension etc"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0545",
+            "description": "",
+            "section_id": "ESM0545",
+            "title": "Part and Parcel of the Organisation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0546",
+            "description": "",
+            "section_id": "ESM0546",
+            "title": "Right to terminate a contract"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0547",
+            "description": "",
+            "section_id": "ESM0547",
+            "title": "Opportunity to profit from sound management"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0548",
+            "description": "",
+            "section_id": "ESM0548",
+            "title": "Length of Engagement"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0549",
+            "description": "",
+            "section_id": "ESM0549",
+            "title": "Personal Factors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0550",
+            "description": "",
+            "section_id": "ESM0550",
+            "title": "Personal Factors (Lorimer case)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0551",
+            "description": "",
+            "section_id": "ESM0551",
+            "title": "Personal Factors (effect of Lorimer on short-term engagements)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0552",
+            "description": "",
+            "section_id": "ESM0552",
+            "title": "Personal Factors (effect of Lorimer on relatively long-term part-time engagements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0553",
+            "description": "",
+            "section_id": "ESM0553",
+            "title": "Regularly working for one engager"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0554",
+            "description": "",
+            "section_id": "ESM0554",
+            "title": "Intention of the parties"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0555",
+            "description": "",
+            "section_id": "ESM0555",
+            "title": "Exclusive services"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0556",
+            "description": "",
+            "section_id": "ESM0556",
+            "title": "Picture painting"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0557",
+            "description": "",
+            "section_id": "ESM0557",
+            "title": "What to do in disputed cases?"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0558",
+            "description": "",
+            "section_id": "ESM0558",
+            "title": "Fact finding/Evidence gathering"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0560",
+            "description": "",
+            "section_id": "ESM0560",
+            "title": "Evaluative Exercise (third stage of Ready Mixed Concrete) "
+          }
+        ],
+        "title": ""
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0500"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:13+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "content_id": "0781a370-44ca-549d-b61b-5e8a18b02a37",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status - overview: contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1738850846.591-10.13.21.183-6124",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status - overview: contents",
+  "updated_at": "2026-09-30T09:53:55+01:00",
+  "withdrawn_notice": {}
+}

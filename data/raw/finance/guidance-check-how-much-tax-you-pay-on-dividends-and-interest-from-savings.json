@@ -1,0 +1,341 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings",
+  "content_id": "c075e8d3-7209-4fbf-8ea4-e4251e4d7648",
+  "description": "Find out how tax on dividend income and interest from savings is worked out by HMRC. ",
+  "details": {
+    "attachments": [],
+    "body": "<div class=\"govspeak\"><p>Most people can earn some dividend income and interest from their savings without having to pay tax.\u00a0</p>\n\n<p>You can find out:\u00a0</p>\n\n<ul>\n  <li><a href=\"https://www.gov.uk/apply-tax-free-interest-on-savings\">how tax on savings interest works</a></li>\n  <li><a href=\"https://www.gov.uk/tax-on-dividends\">how tax on dividends works</a></li>\n</ul>\n\n<p>Use this tool if you want to check if you have to pay tax on your dividend income or savings interest, and to find out how the tax is worked out.</p>\n\n<h2 id=\"before-you-start\">Before you start</h2>\n\n<p>You cannot use this tool if you:\u00a0</p>\n\n<ul>\n  <li>file a Self Assessment tax return\u00a0</li>\n  <li>get any foreign income\u00a0</li>\n  <li>get Marriage Allowance\u00a0</li>\n  <li>get Blind Person\u2019s Allowance</li>\n</ul>\n\n<p>To check your tax using this service you will need to have <a href=\"https://www.gov.uk/tax-codes\">tax code 1257L</a>.</p>\n\n<p>You will also need to know details of any income from employment or a pension for the tax year you\u2019re checking, as well as if you receive any <a href=\"https://www.gov.uk/income-tax/taxfree-and-taxable-state-benefits\">taxable state benefits</a>.</p>\n\n<h2 id=\"check-how-much-tax-you-may-have-to-pay\">Check how much tax you may have to pay</h2>\n\n<p><a class=\"gem-c-button govuk-button govuk-button--start\" role=\"button\" data-module=\"govuk-button\" data-ga4-attributes='{\"event_name\":\"navigation\",\"type\":\"start button\"}' draggable=\"false\" href=\"https://tax.service.gov.uk/guidance/work-out-tax-on-your-savings-or-dividend-income\"><span> Check now </span><svg class=\"govuk-button__start-icon govuk-!-display-none-print\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.5\" height=\"19\" viewbox=\"0 0 33 40\" focusable=\"false\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M0 0h13l20 20-20 20H0l20-20z\"></path></svg></a></p>\n\n</div>",
+    "change_history": [
+      {
+        "note": "The tool has been updated with the new rates for the 2026 to 2027 tax year.",
+        "public_timestamp": "2026-04-06T08:00:04Z"
+      },
+      {
+        "note": "Added translation",
+        "public_timestamp": "2025-03-03T10:40:00Z"
+      }
+    ],
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "first_public_at": "2025-03-03T10:40:00.000+00:00",
+    "headers": [
+      {
+        "id": "before-you-start",
+        "level": 2,
+        "text": "Before you start"
+      },
+      {
+        "id": "check-how-much-tax-you-may-have-to-pay",
+        "level": 2,
+        "text": "Check how much tax you may have to pay"
+      }
+    ],
+    "political": false,
+    "related_mainstream_content": [],
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "detailed_guide",
+  "first_published_at": "2025-03-03T10:40:00+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings.cy",
+        "api_url": "https://www.gov.uk/api/content/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings.cy",
+        "base_path": "/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings.cy",
+        "content_id": "c075e8d3-7209-4fbf-8ea4-e4251e4d7648",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "cy",
+        "public_updated_at": "2026-04-06T08:00:04Z",
+        "schema_name": "detailed_guide",
+        "title": "Gwirio faint o dreth rydych yn ei thalu ar ddifidendau a llog o gynilion",
+        "web_url": "https://www.gov.uk/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings.cy",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings",
+        "api_url": "https://www.gov.uk/api/content/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings",
+        "base_path": "/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings",
+        "content_id": "c075e8d3-7209-4fbf-8ea4-e4251e4d7648",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-04-06T08:00:04Z",
+        "schema_name": "detailed_guide",
+        "title": "Check how much tax you pay on dividends and interest from savings",
+        "web_url": "https://www.gov.uk/guidance/check-how-much-tax-you-pay-on-dividends-and-interest-from-savings",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2024-starmer-labour-government",
+        "api_url": "https://www.gov.uk/api/content/government/2024-starmer-labour-government",
+        "base_path": "/government/2024-starmer-labour-government",
+        "content_id": "9dbff654-cdeb-4ebe-9a12-cd4cc20a033e",
+        "details": {
+          "current": false,
+          "ended_on": "2026-07-20T00:00:00+00:00",
+          "started_on": "2024-07-05T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2024 to 2026 Starmer Labour government",
+        "web_url": "https://www.gov.uk/government/2024-starmer-labour-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/income-tax",
+        "api_url": "https://www.gov.uk/api/content/money/income-tax",
+        "base_path": "/money/income-tax",
+        "content_id": "104ee859-8278-406b-80cb-5727373e0198",
+        "details": {
+          "internal_name": "Income Tax [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/personal-tax",
+              "api_url": "https://www.gov.uk/api/content/money/personal-tax",
+              "base_path": "/money/personal-tax",
+              "content_id": "a5c88a77-03ba-4100-bd33-7ee2ce602dc8",
+              "details": {
+                "internal_name": "Personal tax [T]",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:54Z",
+              "schema_name": "taxon",
+              "title": "Personal tax",
+              "web_url": "https://www.gov.uk/money/personal-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:55Z",
+        "schema_name": "taxon",
+        "title": "Income Tax",
+        "web_url": "https://www.gov.uk/money/income-tax",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/money/savings-investment-tax",
+        "api_url": "https://www.gov.uk/api/content/money/savings-investment-tax",
+        "base_path": "/money/savings-investment-tax",
+        "content_id": "61b4cb95-d7c9-4c84-a4be-81d941ca11ba",
+        "details": {
+          "internal_name": "Tax on savings and investments [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/personal-tax",
+              "api_url": "https://www.gov.uk/api/content/money/personal-tax",
+              "base_path": "/money/personal-tax",
+              "content_id": "a5c88a77-03ba-4100-bd33-7ee2ce602dc8",
+              "details": {
+                "internal_name": "Personal tax [T]",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:54Z",
+              "schema_name": "taxon",
+              "title": "Personal tax",
+              "web_url": "https://www.gov.uk/money/personal-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:55Z",
+        "schema_name": "taxon",
+        "title": "Tax on savings and investments",
+        "web_url": "https://www.gov.uk/money/savings-investment-tax",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2026-04-06T09:00:04+01:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1775044157.421-10.13.21.35-2750",
+  "publishing_scheduled_at": "2026-04-06T09:00:00+01:00",
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": 5,
+  "schema_name": "detailed_guide",
+  "title": "Check how much tax you pay on dividends and interest from savings",
+  "updated_at": "2026-09-30T10:18:01+01:00",
+  "withdrawn_notice": {}
+}

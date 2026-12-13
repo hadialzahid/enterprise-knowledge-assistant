@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0514",
+  "content_id": "a00fbbbe-3328-5def-8512-565dabf69dfe",
+  "description": "",
+  "details": {
+    "body": "\n<p>An approach to determining status, which has received extensive judicial approval, is that adopted by Cooke J when he was considering the status of a market researcher. He said</p>\n\n<p>Is the person who has engaged himself to perform these services performing them as a person in business on his own account? If the answer to that question is \u2018yes\u2019 then the contract is a contract for services. If the answer is \u2018no\u2019 then the contract is a contract of service.\u2019</p>\n\n<p>[Market Investigations Ltd v The Minister of Social Security (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7040\">ESM7040</a>)]</p>\n\n<p>This goes to the heart of the matter. It draws a distinction between the individual who works under the control of and as part of the business of another and the individual who goes it alone and sets up \u2018on his own account\u2019, bearing responsibility for the success or failure of the enterprise.</p>\n\n<p>The \u2018in business on own account\u2019 test does however have its limitations. For example, it may not be particularly helpful when considering an engagement entered into by someone carrying on a profession or vocation. By way of illustration, an actor may earn his living without any of the normal trappings of business - such as stock, premises, staff, etc - yet for many engagements he is likely to be self-employed (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm4121\">ESM4121</a>).</p>\n\n<p>In this type of situation it can help to consider in more detail the question of control and of other factors that may be present (for example whether the individual is dependent upon or independent of a particular paymaster for the financial exploitation of his or her talents).</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0514"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:43+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0514",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0514",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0514",
+        "content_id": "a00fbbbe-3328-5def-8512-565dabf69dfe",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: \u2019in business on own  account test\u2019",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0514",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "25286-1638808502.337-10.13.1.43-2507",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: \u2019in business on own  account test\u2019",
+  "updated_at": "2026-09-30T10:14:49+01:00",
+  "withdrawn_notice": {}
+}

@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0515",
+  "content_id": "b5194aff-f8db-57b6-b80d-98109b191c2d",
+  "description": "",
+  "details": {
+    "body": "\n<p>In deciding whether a person is in business on his own account or working under the control of and as part of the business of another, a variety of factors are relevant. Cooke J said in Market Investigations (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7040\">ESM7040</a>)</p>\n\n<p>No exhaustive list has been compiled and perhaps no exhaustive list can be compiled of the considerations which are relevant in determining\u2019 [whether there is a contract of employment] \u2018nor can strict rules be laid down as to the relative weight which the various considerations should carry in particular cases. The most that can be said is that control will no doubt always have to be considered, although it can no longer be regarded as the sole determining factor; and that factors which may be of importance are such matters as whether the man performing the services provides his own equipment, whether he hires his own helpers, what degree of financial risk he takes, what degree of responsibility for investment and management he has, and whether and how far he has an opportunity of profiting from sound management in the performance of his task.\u2019</p>\n\n<p>Although there is no exhaustive list, the factors to be considered include the following:</p>\n\n<ul>\n  <li>control</li>\n  <li>personal service</li>\n  <li>equipment</li>\n  <li>financial risk</li>\n  <li>basis of payment</li>\n  <li>mutuality of obligation</li>\n  <li>holiday pay, sick pay and pension rights</li>\n  <li>part and parcel of the organisation</li>\n  <li>right to terminate a contract</li>\n  <li>opportunity to profit from sound management</li>\n  <li>personal factors</li>\n  <li>length of engagement</li>\n  <li>intention of the parties</li>\n</ul>\n\n<p>It must be emphasised that status in not a matter to be determined by running down some form of check list or adding up the number of factors pointing toward employment and comparing that result with the number pointing toward self employment. It is a matter of evaluating the overall picture that emerges from a detailed review of all the facts. This was made clear in the recent tax case of Hall v Lorimer (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7160\">ESM7160</a>). In the High Court Mummery J. made the following comment which was quoted with approval by Nolan J in the Court of Appeal</p>\n\n<p>In order to decide whether a person carries on business on his own account it is necessary to consider many different aspects of that person\u2019s work activity. This is not a mechanical exercise of running through items on a check list to see whether they are present in, or absent from, a given situation. The object of the exercise is to paint a picture from the accumulation of detail. The overall effect can only be appreciated by standing back from the detailed picture which has been painted, by viewing it from a distance and by making an informed, considered, qualitative appreciation of the whole. It is a matter of evaluation of the overall effect, which is not necessarily the same as the sum total of the individual details. Not all details are of equal weight or importance in any given situation. The details may also vary in importance from one situation to another.</p>\n\n<p>The process involves painting a picture in each individual case.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0515"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:46+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0515",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0515",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0515",
+        "content_id": "b5194aff-f8db-57b6-b80d-98109b191c2d",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-24T15:30:05Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: relevant factors",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0515",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-24T15:30:05+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "7759-1645716617.746-10.13.3.253-3954",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: relevant factors",
+  "updated_at": "2026-09-30T10:16:54+01:00",
+  "withdrawn_notice": {}
+}

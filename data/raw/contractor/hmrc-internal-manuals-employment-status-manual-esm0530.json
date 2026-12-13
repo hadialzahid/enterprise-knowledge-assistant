@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0530",
+  "content_id": "16722802-e13c-51c4-98ff-10e64c5b16a5",
+  "description": "",
+  "details": {
+    "body": "\n<p>An essential element of an employment is that the worker provides personal service. If the worker undertakes to perform a task and is free to hire someone else to do it or to give substantial help, it is unlikely that the worker is an employee. This is a very important factor to take into account in any status case.</p>\n\n<p>It is the right to provide a substitute that is important, not whether that right is exercised. Make sure that the worker has a real choice over who does the work and that the substitute is answerable to and paid by the worker. The fact that an engager can limit the choice of substitute to a suitable person does not necessarily mean that there is no real right. However, if the engager has an unlimited right to veto substitutes then this may mean that the reality is the worker has to provide the services personally and the right of substitution is not genuine. You will need to consider such cases critically.</p>\n\n<p>The information you will need to check whether there is a genuine right to use a substitute is likely to include:</p>\n\n<ul>\n  <li>Is the right to provide a substitute included in the original written contract or in a subsequent variation to that contract?</li>\n  <li>If it is alleged that the right arises out of a verbal agreement, when was the right established? Is there any evidence to support that agreement?</li>\n  <li>If it is alleged that the right is an implied term of the contract, what evidence is there to support that view?</li>\n  <li>In what circumstances can the right be used?</li>\n  <li>Who decides when to engage a substitute?</li>\n  <li>What restrictions does the employer place on their use?</li>\n  <li>Who recruits them?</li>\n  <li>Who is legally obliged to pay them?</li>\n  <li>Who is responsible for their work?</li>\n  <li>Has a substitute or helper ever been used? If so, how often and in what circumstances? Remember that the fact that a right is not exercised does not mean that it does not exist.</li>\n</ul>\n\n<p>It is important to bear in mind that an obligation on the worker to provide a personal service, or a condition that the worker cannot use a substitute, does not necessarily mean that that person is an employee.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0530"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:19+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0530",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0530",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0530",
+        "content_id": "16722802-e13c-51c4-98ff-10e64c5b16a5",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-25T15:38:28Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: Personal Service",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0530",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-25T15:38:28+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "13226-1645803524.310-10.13.3.221-2850",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: Personal Service",
+  "updated_at": "2026-09-30T09:58:28+01:00",
+  "withdrawn_notice": {}
+}

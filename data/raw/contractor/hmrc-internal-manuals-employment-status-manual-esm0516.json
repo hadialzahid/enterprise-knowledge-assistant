@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0516",
+  "content_id": "0b63b00c-da4e-5214-9d6e-875f257cb78d",
+  "description": "",
+  "details": {
+    "body": "<p>In the 1950s the courts took the view that the distinction between employment and self-employment turned on who controlled the worker when carrying out his or her duties.  If the engager had the right of control then there was employment.  Since then there has been a lot of case law where control has been a feature, notably Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance [1968] 2QB497, which have reaffirmed that the presence of control is an essential and necessary consideration in determining whether a contract of employment exists.  Although the right of control is a significant factor and one which must be present in establishing whether someone is self-employed or employed, that right is not conclusive on its own.  It must be considered in the light of all the other factors relevant to employment status (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0515\">ESM0515</a>).</p>\n<p>What we are concerned with is the right to control what the worker must do, where it must be done, when it must be done and how it must be done. It is the right to exert control that is significant; not whether that right is exercised (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0518\">ESM0518</a>).  In practice, the employer may rarely (or never) exercise this right; particularly where the worker is a skilled individual used to working on his or her own initiative (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0527\">ESM0527</a>).  It can be difficult to demonstrate both that a right exists and that there is actual control.  The engager may not be able to exercise control over all aspects of the work. </p>\n<p>It is not necessary for an engager to have a contractual right to retain control over, or intervene in, every aspect of the performance of all aspects of an engagement for a sufficient framework of control to be present. An employer's right of intervention can be implied rather than an express term in the contract.</p>\n<p> If so, this does not necessarily mean that there cannot be employment although the greater the level of control there is, the stronger the pointer towards employment.  You must also bear in mind that the right of control is only one factor to consider and must be considered in context. The right of an engager to exert control over a worker is a strong pointer towards employment.</p>\n<p>When investigating the status of a worker you need to establish whether the engager has the right to control the worker.  The fact that the right exists carries a lot of weight even where little control is exercised.  For example, a manager may not closely supervise the work of an experienced or skilled worker, although the right exists.</p>\n<p>Control is a necessary pre-condition of a contract of employment so to satisfy the test laid down by MacKenna J in the Ready Mixed Concrete case - see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7030\">ESM7030</a> - there must be evidence to show a \u201csufficient degree of control\u201d over the worker exists.</p>\n<p>The Court of Appeal case Autoclenz Ltd and Belcher &amp; Ors [2009] EWCA Civ 1046 provides very useful guidance as to what the Courts should accept as to the level of control necessary to satisfy the test laid down in Ready Mixed Concrete - see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7310\">ESM7310</a>. </p>\n<p>Where the engager has no right of control whatsoever over the worker, there will not be a contract of service. In general, the more control that exists the more likely it is that the relationship between the engager and the worker is that of employment.  </p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0516"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:48+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0516",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0516",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0516",
+        "content_id": "0b63b00c-da4e-5214-9d6e-875f257cb78d",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: control - overview",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0516",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1738851090.106-10.13.22.190-4696",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: control - overview",
+  "updated_at": "2026-09-30T09:55:08+01:00",
+  "withdrawn_notice": {}
+}

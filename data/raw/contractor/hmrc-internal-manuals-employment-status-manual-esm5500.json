@@ -1,0 +1,226 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5500",
+  "content_id": "9808d76d-3ae5-5043-bd6b-5b916e1b5809",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5510",
+            "description": "",
+            "section_id": "ESM5510",
+            "title": "Introduction"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5520",
+            "description": "",
+            "section_id": "ESM5520",
+            "title": "Effect of the provisions and definitions"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5530",
+            "description": "",
+            "section_id": "ESM5530",
+            "title": "The basic conditions"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5540",
+            "description": "",
+            "section_id": "ESM5540",
+            "title": "The basic conditions - personally provides services"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5550",
+            "description": "",
+            "section_id": "ESM5550",
+            "title": "The basic conditions - type of employment intermediary"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5560",
+            "description": "",
+            "section_id": "ESM5560",
+            "title": "Supervision, direction or control"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5570",
+            "description": "",
+            "section_id": "ESM5570",
+            "title": "Employment intermediaries within the scope of the managed service companies (MSCs) legislation, Chapter 9 ITEPA"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5580",
+            "description": "",
+            "section_id": "ESM5580",
+            "title": "Modified provisions for employment intermediaries within the scope of the intermediaries legislation, Chapter 8 ITEPA"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5590",
+            "description": "",
+            "section_id": "ESM5590",
+            "title": "Examples of the application of the employment intermediaries travel expense provisions"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5600",
+            "description": "",
+            "section_id": "ESM5600",
+            "title": "Impact of the employment intermediaries travel expense provisions on a worker\u2019s own PSC (which is not an MSC) and examples"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5610",
+            "description": "",
+            "section_id": "ESM5610",
+            "title": "Examples relating to particular employments"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5620",
+            "description": "",
+            "section_id": "ESM5620",
+            "title": "Work on more than one engagement"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5630",
+            "description": "",
+            "section_id": "ESM5630",
+            "title": "Working rule agreements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5640",
+            "description": "",
+            "section_id": "ESM5640",
+            "title": "Arrangements to avoid the application of the employment intermediaries travel expense provisions"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5650",
+            "description": "",
+            "section_id": "ESM5650",
+            "title": "Fraudulent documents"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5660",
+            "description": "",
+            "section_id": "ESM5660",
+            "title": "Liability of the parties and transfer of debt provisions"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5670",
+            "description": "",
+            "section_id": "ESM5670",
+            "title": "Transfer of debt to directors and issue of a personal liability notice"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5680",
+            "description": "",
+            "section_id": "ESM5680",
+            "title": "The position for workers engaged through employment intermediaries before 6 April 2016"
+          }
+        ]
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM5500"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-08-26T12:55:10+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm5500",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm5500",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm5500",
+        "content_id": "9808d76d-3ae5-5043-bd6b-5b916e1b5809",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-08-09T10:42:51Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Employment Intermediaries travel expense provisions: Contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm5500",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-08-09T11:42:51+01:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "8860-1638809994.337-10.13.2.197-2787",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Employment Intermediaries travel expense provisions: Contents",
+  "updated_at": "2026-09-30T10:14:02+01:00",
+  "withdrawn_notice": {}
+}

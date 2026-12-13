@@ -1,0 +1,1446 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/government/collections/allowances-expenses-and-reliefs-when-you-run-a-business",
+  "content_id": "55df2d95-7220-4308-b8a7-becce913d898",
+  "description": "Find out what you may be able to claim to reduce a tax bill if you are self-employed or run a limited company, charity, or community amateur sports club.\r\n\r\n\r\n",
+  "details": {
+    "body": "<div class=\"govspeak\"><p>If you run a business, you may be able to reduce your tax bill by claiming:\u202f\u00a0</p>\n\n<ul>\n  <li>\n    <p>allowances\u202fand reliefs \u2014 government tax policies\u00a0</p>\n  </li>\n  <li>\n    <p>expenses\u202f\u2014 the costs of running your business\u00a0</p>\n  </li>\n</ul>\n\n<p>What you can claim will depend on\u202f <a href=\"https://www.gov.uk/set-up-business\">the type of business you run</a>\u202f and the taxes you pay.</p>\n</div>",
+    "change_history": [
+      {
+        "note": "First published.",
+        "public_timestamp": "2024-12-17T00:00:00Z"
+      }
+    ],
+    "collection_groups": [
+      {
+        "body": "<div class=\"govspeak\">\n</div>",
+        "documents": [],
+        "title": "Collection"
+      },
+      {
+        "body": "<div class=\"govspeak\"><p>If you are a \u202f<a href=\"https://www.gov.uk/become-sole-trader\">sole trader</a>, you may be able to claim the following allowances, expenses and reliefs to reduce the amount of Income Tax, VAT or National Insurance contributions you pay.</p>\n</div>",
+        "documents": [
+          "f130b78d-4f36-42f0-8aed-948b6fa7c34a",
+          "05676690-0c16-4f23-b1d8-de8f288c6549",
+          "f0aa73e9-737e-49c6-8590-8bbb58f2fe71",
+          "a8d43d76-65d0-4502-ab58-f6ff57377008",
+          "6d40aebf-c225-4d3c-a751-fa8f543e27b8",
+          "a59c5e1a-e5ad-447e-9a08-43280d60315f",
+          "abfde1c2-1e08-4eb0-98a4-2d2f65ba2016",
+          "24d736cd-b807-4314-86cd-a0a3ebd6f374",
+          "099ddba6-ce80-5c97-899e-a10a811b67a3",
+          "cbf9c234-5a9c-4b6c-9085-5778395ed273"
+        ],
+        "title": "Sole trader"
+      },
+      {
+        "body": "<div class=\"govspeak\"><p>A\u00a0<a href=\"https://www.gov.uk/limited-company-formation\">limited company</a> may be able to claim the following allowances, expenses and reliefs to reduce the amount of Corporation Tax, VAT or National Insurance contributions the company pays.</p>\n</div>",
+        "documents": [
+          "f130b78d-4f36-42f0-8aed-948b6fa7c34a",
+          "601d59b9-7631-11e4-a3cb-005056011aef",
+          "05676690-0c16-4f23-b1d8-de8f288c6549",
+          "f0aa73e9-737e-49c6-8590-8bbb58f2fe71",
+          "f50136b6-82b3-48e0-9814-47a7262b6bf3",
+          "51e79bfe-3e80-4cb8-820d-e68b375863b1",
+          "d8f74ea1-badf-452f-939b-909a7723e3a9",
+          "1fae2b6a-fcd8-4022-8a04-612466c962e8",
+          "a8d43d76-65d0-4502-ab58-f6ff57377008",
+          "6d40aebf-c225-4d3c-a751-fa8f543e27b8",
+          "abfde1c2-1e08-4eb0-98a4-2d2f65ba2016",
+          "24d736cd-b807-4314-86cd-a0a3ebd6f374",
+          "099ddba6-ce80-5c97-899e-a10a811b67a3",
+          "09e853b5-ef91-4e9e-94a7-ccc6e82f5a6c",
+          "5477b049-8ea9-4b0a-85b0-faa8b16057ec",
+          "601d5969-7631-11e4-a3cb-005056011aef"
+        ],
+        "title": "Limited company"
+      },
+      {
+        "body": "<div class=\"govspeak\"><p>Allowances, expenses and reliefs you may be able to claim if you are in a partnership.</p>\n</div>",
+        "documents": [
+          "f130b78d-4f36-42f0-8aed-948b6fa7c34a",
+          "05676690-0c16-4f23-b1d8-de8f288c6549",
+          "f0aa73e9-737e-49c6-8590-8bbb58f2fe71",
+          "a8d43d76-65d0-4502-ab58-f6ff57377008",
+          "6d40aebf-c225-4d3c-a751-fa8f543e27b8",
+          "a59c5e1a-e5ad-447e-9a08-43280d60315f",
+          "abfde1c2-1e08-4eb0-98a4-2d2f65ba2016",
+          "24d736cd-b807-4314-86cd-a0a3ebd6f374",
+          "099ddba6-ce80-5c97-899e-a10a811b67a3",
+          "cbf9c234-5a9c-4b6c-9085-5778395ed273"
+        ],
+        "title": "Partnership"
+      },
+      {
+        "body": "<div class=\"govspeak\"><p>Allowances and reliefs available for a registered charity.</p>\n\n</div>",
+        "documents": [
+          "f130b78d-4f36-42f0-8aed-948b6fa7c34a",
+          "05676690-0c16-4f23-b1d8-de8f288c6549",
+          "f0aa73e9-737e-49c6-8590-8bbb58f2fe71",
+          "d3ed367a-220a-450e-8fac-434c2a95e34b",
+          "d8f74ea1-badf-452f-939b-909a7723e3a9",
+          "a8d43d76-65d0-4502-ab58-f6ff57377008",
+          "6d40aebf-c225-4d3c-a751-fa8f543e27b8",
+          "abfde1c2-1e08-4eb0-98a4-2d2f65ba2016",
+          "24d736cd-b807-4314-86cd-a0a3ebd6f374"
+        ],
+        "title": "Charity"
+      },
+      {
+        "body": "<div class=\"govspeak\"><p>Allowances and reliefs available to community amateur sports clubs registered with HMRC.</p>\n</div>",
+        "documents": [
+          "f130b78d-4f36-42f0-8aed-948b6fa7c34a",
+          "05676690-0c16-4f23-b1d8-de8f288c6549",
+          "f0aa73e9-737e-49c6-8590-8bbb58f2fe71",
+          "d3ed367a-220a-450e-8fac-434c2a95e34b",
+          "d8f74ea1-badf-452f-939b-909a7723e3a9",
+          "a8d43d76-65d0-4502-ab58-f6ff57377008",
+          "6d40aebf-c225-4d3c-a751-fa8f543e27b8",
+          "abfde1c2-1e08-4eb0-98a4-2d2f65ba2016",
+          "24d736cd-b807-4314-86cd-a0a3ebd6f374",
+          "d8f74ea1-badf-452f-939b-909a7723e3a9"
+        ],
+        "title": "Community amateur sports club (CASC)"
+      }
+    ],
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "first_public_at": "2024-12-17T00:00:00.000+00:00",
+    "political": false
+  },
+  "document_type": "document_collection",
+  "first_published_at": "2024-12-17T00:00:00+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/government/collections/allowances-expenses-and-reliefs-when-you-run-a-business",
+        "api_url": "https://www.gov.uk/api/content/government/collections/allowances-expenses-and-reliefs-when-you-run-a-business",
+        "base_path": "/government/collections/allowances-expenses-and-reliefs-when-you-run-a-business",
+        "content_id": "55df2d95-7220-4308-b8a7-becce913d898",
+        "document_type": "document_collection",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-12-17T00:00:00Z",
+        "schema_name": "document_collection",
+        "title": "Allowances, expenses and reliefs when you run a business",
+        "web_url": "https://www.gov.uk/government/collections/allowances-expenses-and-reliefs-when-you-run-a-business",
+        "withdrawn": false
+      }
+    ],
+    "documents": [
+      {
+        "api_path": "/api/content/business-rates-relief",
+        "api_url": "https://www.gov.uk/api/content/business-rates-relief",
+        "base_path": "/business-rates-relief",
+        "content_id": "f130b78d-4f36-42f0-8aed-948b6fa7c34a",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-11-08T11:57:09Z",
+        "schema_name": "guide",
+        "title": "Business rates relief",
+        "web_url": "https://www.gov.uk/business-rates-relief",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/charge-reclaim-record-vat",
+        "api_url": "https://www.gov.uk/api/content/charge-reclaim-record-vat",
+        "base_path": "/charge-reclaim-record-vat",
+        "content_id": "05676690-0c16-4f23-b1d8-de8f288c6549",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-10-30T10:18:47Z",
+        "schema_name": "guide",
+        "title": "Charge, reclaim and record VAT",
+        "web_url": "https://www.gov.uk/charge-reclaim-record-vat",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/capital-allowances",
+        "api_url": "https://www.gov.uk/api/content/capital-allowances",
+        "base_path": "/capital-allowances",
+        "content_id": "f0aa73e9-737e-49c6-8590-8bbb58f2fe71",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-10-22T11:25:39Z",
+        "schema_name": "guide",
+        "title": "Claim capital allowances",
+        "web_url": "https://www.gov.uk/capital-allowances",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/claim-employment-allowance",
+        "api_url": "https://www.gov.uk/api/content/claim-employment-allowance",
+        "base_path": "/claim-employment-allowance",
+        "content_id": "a8d43d76-65d0-4502-ab58-f6ff57377008",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-11-18T16:32:22Z",
+        "schema_name": "guide",
+        "title": "Employment Allowance",
+        "web_url": "https://www.gov.uk/claim-employment-allowance",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/employer-reporting-expenses-benefits",
+        "api_url": "https://www.gov.uk/api/content/employer-reporting-expenses-benefits",
+        "base_path": "/employer-reporting-expenses-benefits",
+        "content_id": "6d40aebf-c225-4d3c-a751-fa8f543e27b8",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-01-10T11:56:33Z",
+        "schema_name": "guide",
+        "title": "Expenses and benefits for employers",
+        "web_url": "https://www.gov.uk/employer-reporting-expenses-benefits",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/expenses-if-youre-self-employed",
+        "api_url": "https://www.gov.uk/api/content/expenses-if-youre-self-employed",
+        "base_path": "/expenses-if-youre-self-employed",
+        "content_id": "a59c5e1a-e5ad-447e-9a08-43280d60315f",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-11-08T17:56:44Z",
+        "schema_name": "guide",
+        "title": "Expenses if you're self-employed",
+        "web_url": "https://www.gov.uk/expenses-if-youre-self-employed",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/recover-statutory-payments",
+        "api_url": "https://www.gov.uk/api/content/recover-statutory-payments",
+        "base_path": "/recover-statutory-payments",
+        "content_id": "abfde1c2-1e08-4eb0-98a4-2d2f65ba2016",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2015-02-27T16:53:31Z",
+        "schema_name": "guide",
+        "title": "Get financial help with statutory pay",
+        "web_url": "https://www.gov.uk/recover-statutory-payments",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/pay-apprenticeship-levy",
+        "api_url": "https://www.gov.uk/api/content/guidance/pay-apprenticeship-levy",
+        "base_path": "/guidance/pay-apprenticeship-levy",
+        "content_id": "24d736cd-b807-4314-86cd-a0a3ebd6f374",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-04-05T23:15:13Z",
+        "schema_name": "detailed_guide",
+        "title": "Pay Apprenticeship Levy",
+        "web_url": "https://www.gov.uk/guidance/pay-apprenticeship-levy",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/business-income-manual/bim46350",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/business-income-manual/bim46350",
+        "base_path": "/hmrc-internal-manuals/business-income-manual/bim46350",
+        "content_id": "099ddba6-ce80-5c97-899e-a10a811b67a3",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-04-01T14:20:53Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Specific deductions: pre-trading expenditure: contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual/bim46350",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/donating-to-charity",
+        "api_url": "https://www.gov.uk/api/content/donating-to-charity",
+        "base_path": "/donating-to-charity",
+        "content_id": "cbf9c234-5a9c-4b6c-9085-5778395ed273",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2014-12-08T15:01:35Z",
+        "schema_name": "guide",
+        "title": "Tax relief when you donate to a charity",
+        "web_url": "https://www.gov.uk/donating-to-charity",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/corporation-tax-creative-industry-tax-reliefs",
+        "api_url": "https://www.gov.uk/api/content/guidance/corporation-tax-creative-industry-tax-reliefs",
+        "base_path": "/guidance/corporation-tax-creative-industry-tax-reliefs",
+        "content_id": "601d59b9-7631-11e4-a3cb-005056011aef",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-02-19T00:15:02Z",
+        "schema_name": "detailed_guide",
+        "title": "Creative industry tax reliefs for Corporation Tax",
+        "web_url": "https://www.gov.uk/guidance/corporation-tax-creative-industry-tax-reliefs",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/collections/research-and-development-rd-tax-relief",
+        "api_url": "https://www.gov.uk/api/content/government/collections/research-and-development-rd-tax-relief",
+        "base_path": "/government/collections/research-and-development-rd-tax-relief",
+        "content_id": "f50136b6-82b3-48e0-9814-47a7262b6bf3",
+        "document_type": "document_collection",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-10-08T07:25:16Z",
+        "schema_name": "document_collection",
+        "title": "Claiming Research and Development (R&D) tax relief",
+        "web_url": "https://www.gov.uk/government/collections/research-and-development-rd-tax-relief",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/claim-national-insurance-contributions-relief-for-veterans-as-an-employer",
+        "api_url": "https://www.gov.uk/api/content/guidance/claim-national-insurance-contributions-relief-for-veterans-as-an-employer",
+        "base_path": "/guidance/claim-national-insurance-contributions-relief-for-veterans-as-an-employer",
+        "content_id": "51e79bfe-3e80-4cb8-820d-e68b375863b1",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-15T07:00:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Claim National Insurance contributions relief for veterans as an employer",
+        "web_url": "https://www.gov.uk/guidance/claim-national-insurance-contributions-relief-for-veterans-as-an-employer",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/corporation-tax-rates",
+        "api_url": "https://www.gov.uk/api/content/corporation-tax-rates",
+        "base_path": "/corporation-tax-rates",
+        "content_id": "d8f74ea1-badf-452f-939b-909a7723e3a9",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-03-31T23:01:07Z",
+        "schema_name": "guide",
+        "title": "Corporation Tax rates, expenses and reliefs",
+        "web_url": "https://www.gov.uk/corporation-tax-rates",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/corporation-tax-relief-on-goodwill-and-relevant-assets",
+        "api_url": "https://www.gov.uk/api/content/guidance/corporation-tax-relief-on-goodwill-and-relevant-assets",
+        "base_path": "/guidance/corporation-tax-relief-on-goodwill-and-relevant-assets",
+        "content_id": "1fae2b6a-fcd8-4022-8a04-612466c962e8",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-06-04T14:51:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Corporation Tax relief on goodwill and relevant assets",
+        "web_url": "https://www.gov.uk/guidance/corporation-tax-relief-on-goodwill-and-relevant-assets",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/tax-limited-company-gives-to-charity",
+        "api_url": "https://www.gov.uk/api/content/tax-limited-company-gives-to-charity",
+        "base_path": "/tax-limited-company-gives-to-charity",
+        "content_id": "09e853b5-ef91-4e9e-94a7-ccc6e82f5a6c",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2014-12-08T14:58:56Z",
+        "schema_name": "guide",
+        "title": "Tax when your limited company gives to charity",
+        "web_url": "https://www.gov.uk/tax-limited-company-gives-to-charity",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/tax-on-dividends",
+        "api_url": "https://www.gov.uk/api/content/tax-on-dividends",
+        "base_path": "/tax-on-dividends",
+        "content_id": "5477b049-8ea9-4b0a-85b0-faa8b16057ec",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-12-02T16:37:01Z",
+        "schema_name": "guide",
+        "title": "Tax on dividends",
+        "web_url": "https://www.gov.uk/tax-on-dividends",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/corporation-tax-the-patent-box",
+        "api_url": "https://www.gov.uk/api/content/guidance/corporation-tax-the-patent-box",
+        "base_path": "/guidance/corporation-tax-the-patent-box",
+        "content_id": "601d5969-7631-11e4-a3cb-005056011aef",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2020-05-07T10:14:02Z",
+        "schema_name": "detailed_guide",
+        "title": "Use the Patent Box to reduce your Corporation Tax on profits",
+        "web_url": "https://www.gov.uk/guidance/corporation-tax-the-patent-box",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/claim-gift-aid",
+        "api_url": "https://www.gov.uk/api/content/claim-gift-aid",
+        "base_path": "/claim-gift-aid",
+        "content_id": "d3ed367a-220a-450e-8fac-434c2a95e34b",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2014-12-08T14:58:22Z",
+        "schema_name": "guide",
+        "title": "Claiming Gift Aid as a charity or CASC",
+        "web_url": "https://www.gov.uk/claim-gift-aid",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2024-starmer-labour-government",
+        "api_url": "https://www.gov.uk/api/content/government/2024-starmer-labour-government",
+        "base_path": "/government/2024-starmer-labour-government",
+        "content_id": "9dbff654-cdeb-4ebe-9a12-cd4cc20a033e",
+        "details": {
+          "current": false,
+          "ended_on": "2026-07-20T00:00:00+00:00",
+          "started_on": "2024-07-05T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2024 to 2026 Starmer Labour government",
+        "web_url": "https://www.gov.uk/government/2024-starmer-labour-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/employment/business-tax-self-employed-managing-expenses",
+        "api_url": "https://www.gov.uk/api/content/employment/business-tax-self-employed-managing-expenses",
+        "base_path": "/employment/business-tax-self-employed-managing-expenses",
+        "content_id": "51054a90-7681-45f1-bb1b-455b25ad4083",
+        "description": "Managing expenses",
+        "details": {
+          "internal_name": "Managing expenses [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/employment/self-employed",
+              "api_url": "https://www.gov.uk/api/content/employment/self-employed",
+              "base_path": "/employment/self-employed",
+              "content_id": "24e91c04-21cb-479a-8f23-df0eaab31788",
+              "description": "List of information about Self-employment.",
+              "details": {
+                "internal_name": "Self-employment [T]",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/work",
+                    "api_url": "https://www.gov.uk/api/content/work",
+                    "base_path": "/work",
+                    "content_id": "d0f1e5a3-c8f4-4780-8678-994f19104b21",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Work",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:33:40Z",
+                    "schema_name": "taxon",
+                    "title": "Work",
+                    "web_url": "https://www.gov.uk/work",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-08-22T11:08:22Z",
+              "schema_name": "taxon",
+              "title": "Self-employment",
+              "web_url": "https://www.gov.uk/employment/self-employed",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-08-22T11:08:22Z",
+        "schema_name": "taxon",
+        "title": "Managing expenses",
+        "web_url": "https://www.gov.uk/employment/business-tax-self-employed-managing-expenses",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/employment/business-tax-self-employed-self-assessment",
+        "api_url": "https://www.gov.uk/api/content/employment/business-tax-self-employed-self-assessment",
+        "base_path": "/employment/business-tax-self-employed-self-assessment",
+        "content_id": "3564cf4e-506c-42fa-bdd3-e95e7908645f",
+        "description": "Self Assessment",
+        "details": {
+          "internal_name": "Self Assessment [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/employment/self-employed",
+              "api_url": "https://www.gov.uk/api/content/employment/self-employed",
+              "base_path": "/employment/self-employed",
+              "content_id": "24e91c04-21cb-479a-8f23-df0eaab31788",
+              "description": "List of information about Self-employment.",
+              "details": {
+                "internal_name": "Self-employment [T]",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/work",
+                    "api_url": "https://www.gov.uk/api/content/work",
+                    "base_path": "/work",
+                    "content_id": "d0f1e5a3-c8f4-4780-8678-994f19104b21",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Work",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:33:40Z",
+                    "schema_name": "taxon",
+                    "title": "Work",
+                    "web_url": "https://www.gov.uk/work",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-08-22T11:08:22Z",
+              "schema_name": "taxon",
+              "title": "Self-employment",
+              "web_url": "https://www.gov.uk/employment/self-employed",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-08-22T11:08:22Z",
+        "schema_name": "taxon",
+        "title": "Self Assessment",
+        "web_url": "https://www.gov.uk/employment/business-tax-self-employed-self-assessment",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/employment/business-tax-self-employed-tax-and-national-insurance",
+        "api_url": "https://www.gov.uk/api/content/employment/business-tax-self-employed-tax-and-national-insurance",
+        "base_path": "/employment/business-tax-self-employed-tax-and-national-insurance",
+        "content_id": "0db50d22-b906-4850-bf48-cf4a1477eafc",
+        "description": "Tax and National Insurance",
+        "details": {
+          "internal_name": "Tax and National Insurance [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/employment/self-employed",
+              "api_url": "https://www.gov.uk/api/content/employment/self-employed",
+              "base_path": "/employment/self-employed",
+              "content_id": "24e91c04-21cb-479a-8f23-df0eaab31788",
+              "description": "List of information about Self-employment.",
+              "details": {
+                "internal_name": "Self-employment [T]",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/work",
+                    "api_url": "https://www.gov.uk/api/content/work",
+                    "base_path": "/work",
+                    "content_id": "d0f1e5a3-c8f4-4780-8678-994f19104b21",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Work",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:33:40Z",
+                    "schema_name": "taxon",
+                    "title": "Work",
+                    "web_url": "https://www.gov.uk/work",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-08-22T11:08:22Z",
+              "schema_name": "taxon",
+              "title": "Self-employment",
+              "web_url": "https://www.gov.uk/employment/self-employed",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-08-22T11:08:22Z",
+        "schema_name": "taxon",
+        "title": "Tax and National Insurance",
+        "web_url": "https://www.gov.uk/employment/business-tax-self-employed-tax-and-national-insurance",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/money/capital-allowances",
+        "api_url": "https://www.gov.uk/api/content/money/capital-allowances",
+        "base_path": "/money/capital-allowances",
+        "content_id": "dcc6762c-ccba-4d65-9816-7c867bcedf69",
+        "details": {
+          "internal_name": "Capital allowances [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/business-tax",
+              "api_url": "https://www.gov.uk/api/content/money/business-tax",
+              "base_path": "/money/business-tax",
+              "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+              "details": {
+                "internal_name": "Business tax [T] (level 2, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:49Z",
+              "schema_name": "taxon",
+              "title": "Business tax",
+              "web_url": "https://www.gov.uk/money/business-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:50Z",
+        "schema_name": "taxon",
+        "title": "Capital allowances",
+        "web_url": "https://www.gov.uk/money/capital-allowances",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/money/business-tax-corporation-tax-reliefs",
+        "api_url": "https://www.gov.uk/api/content/money/business-tax-corporation-tax-reliefs",
+        "base_path": "/money/business-tax-corporation-tax-reliefs",
+        "content_id": "1cfb2ddc-91d1-4a57-8ede-4719c7535bd0",
+        "details": {
+          "internal_name": "Reliefs [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/corporation-tax",
+              "api_url": "https://www.gov.uk/api/content/money/corporation-tax",
+              "base_path": "/money/corporation-tax",
+              "content_id": "386180ca-4219-478e-8b80-a271dd5ce5f2",
+              "details": {
+                "internal_name": "Corporation Tax [T] (Level 3 money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money/business-tax",
+                    "api_url": "https://www.gov.uk/api/content/money/business-tax",
+                    "base_path": "/money/business-tax",
+                    "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+                    "details": {
+                      "internal_name": "Business tax [T] (level 2, money)",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": false
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "parent_taxons": [
+                        {
+                          "api_path": "/api/content/money",
+                          "api_url": "https://www.gov.uk/api/content/money",
+                          "base_path": "/money",
+                          "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                          "description": "",
+                          "details": {
+                            "internal_name": "Money",
+                            "notes_for_editors": "",
+                            "visible_to_departmental_editors": true
+                          },
+                          "document_type": "taxon",
+                          "links": {
+                            "root_taxon": [
+                              {
+                                "api_path": "/api/content/",
+                                "api_url": "https://www.gov.uk/api/content/",
+                                "base_path": "/",
+                                "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                                "document_type": "homepage",
+                                "links": {},
+                                "locale": "en",
+                                "public_updated_at": "2026-02-18T13:00:23Z",
+                                "schema_name": "homepage",
+                                "title": "GOV.UK homepage",
+                                "web_url": "https://www.gov.uk/",
+                                "withdrawn": false
+                              }
+                            ]
+                          },
+                          "locale": "en",
+                          "phase": "live",
+                          "public_updated_at": "2018-09-16T20:35:25Z",
+                          "schema_name": "taxon",
+                          "title": "Money",
+                          "web_url": "https://www.gov.uk/money",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-05T16:19:49Z",
+                    "schema_name": "taxon",
+                    "title": "Business tax",
+                    "web_url": "https://www.gov.uk/money/business-tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:52Z",
+              "schema_name": "taxon",
+              "title": "Corporation Tax",
+              "web_url": "https://www.gov.uk/money/corporation-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "Reliefs",
+        "web_url": "https://www.gov.uk/money/business-tax-corporation-tax-reliefs",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/money/business-tax-corporation-tax-working-out-your-corporation-tax",
+        "api_url": "https://www.gov.uk/api/content/money/business-tax-corporation-tax-working-out-your-corporation-tax",
+        "base_path": "/money/business-tax-corporation-tax-working-out-your-corporation-tax",
+        "content_id": "652532c7-dfb1-440a-a37e-215420ed3110",
+        "details": {
+          "internal_name": "Working out your Corporation Tax [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/corporation-tax",
+              "api_url": "https://www.gov.uk/api/content/money/corporation-tax",
+              "base_path": "/money/corporation-tax",
+              "content_id": "386180ca-4219-478e-8b80-a271dd5ce5f2",
+              "details": {
+                "internal_name": "Corporation Tax [T] (Level 3 money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money/business-tax",
+                    "api_url": "https://www.gov.uk/api/content/money/business-tax",
+                    "base_path": "/money/business-tax",
+                    "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+                    "details": {
+                      "internal_name": "Business tax [T] (level 2, money)",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": false
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "parent_taxons": [
+                        {
+                          "api_path": "/api/content/money",
+                          "api_url": "https://www.gov.uk/api/content/money",
+                          "base_path": "/money",
+                          "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                          "description": "",
+                          "details": {
+                            "internal_name": "Money",
+                            "notes_for_editors": "",
+                            "visible_to_departmental_editors": true
+                          },
+                          "document_type": "taxon",
+                          "links": {
+                            "root_taxon": [
+                              {
+                                "api_path": "/api/content/",
+                                "api_url": "https://www.gov.uk/api/content/",
+                                "base_path": "/",
+                                "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                                "document_type": "homepage",
+                                "links": {},
+                                "locale": "en",
+                                "public_updated_at": "2026-02-18T13:00:23Z",
+                                "schema_name": "homepage",
+                                "title": "GOV.UK homepage",
+                                "web_url": "https://www.gov.uk/",
+                                "withdrawn": false
+                              }
+                            ]
+                          },
+                          "locale": "en",
+                          "phase": "live",
+                          "public_updated_at": "2018-09-16T20:35:25Z",
+                          "schema_name": "taxon",
+                          "title": "Money",
+                          "web_url": "https://www.gov.uk/money",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-05T16:19:49Z",
+                    "schema_name": "taxon",
+                    "title": "Business tax",
+                    "web_url": "https://www.gov.uk/money/business-tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:52Z",
+              "schema_name": "taxon",
+              "title": "Corporation Tax",
+              "web_url": "https://www.gov.uk/money/corporation-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "Working out your Corporation Tax",
+        "web_url": "https://www.gov.uk/money/business-tax-corporation-tax-working-out-your-corporation-tax",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/money/vat",
+        "api_url": "https://www.gov.uk/api/content/money/vat",
+        "base_path": "/money/vat",
+        "content_id": "e04c9a5c-88e8-46e5-91d9-add405e098fb",
+        "details": {
+          "internal_name": "VAT [T] (level 3, money)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/business-tax",
+              "api_url": "https://www.gov.uk/api/content/money/business-tax",
+              "base_path": "/money/business-tax",
+              "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+              "details": {
+                "internal_name": "Business tax [T] (level 2, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:49Z",
+              "schema_name": "taxon",
+              "title": "Business tax",
+              "web_url": "https://www.gov.uk/money/business-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "VAT",
+        "web_url": "https://www.gov.uk/money/vat",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/money/self-assessment",
+        "api_url": "https://www.gov.uk/api/content/money/self-assessment",
+        "base_path": "/money/self-assessment",
+        "content_id": "edb9b4a6-b804-4348-beee-81827c86bf0b",
+        "details": {
+          "internal_name": "Self Assessment [T] (level 2)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/personal-tax",
+              "api_url": "https://www.gov.uk/api/content/money/personal-tax",
+              "base_path": "/money/personal-tax",
+              "content_id": "a5c88a77-03ba-4100-bd33-7ee2ce602dc8",
+              "details": {
+                "internal_name": "Personal tax [T]",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:54Z",
+              "schema_name": "taxon",
+              "title": "Personal tax",
+              "web_url": "https://www.gov.uk/money/personal-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:55Z",
+        "schema_name": "taxon",
+        "title": "Self Assessment",
+        "web_url": "https://www.gov.uk/money/self-assessment",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/business-and-industry/running-charity-money-accounts",
+        "api_url": "https://www.gov.uk/api/content/business-and-industry/running-charity-money-accounts",
+        "base_path": "/business-and-industry/running-charity-money-accounts",
+        "content_id": "2fed9b31-6440-451f-a54b-222f06b4e64e",
+        "details": {
+          "internal_name": "Charity money, tax and accounts",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/business-and-industry/charities-and-social-enterprises",
+              "api_url": "https://www.gov.uk/api/content/business-and-industry/charities-and-social-enterprises",
+              "base_path": "/business-and-industry/charities-and-social-enterprises",
+              "content_id": "80cb30f4-0361-49ea-ad84-bc10910318bf",
+              "details": {
+                "internal_name": "Charities and social enterprises",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/business-and-industry",
+                    "api_url": "https://www.gov.uk/api/content/business-and-industry",
+                    "base_path": "/business-and-industry",
+                    "content_id": "495afdb6-47be-4df1-8b38-91c8adb1eefc",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Business and industry",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-03T15:41:02Z",
+                    "schema_name": "taxon",
+                    "title": "Business and industry",
+                    "web_url": "https://www.gov.uk/business-and-industry",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-03T15:41:05Z",
+              "schema_name": "taxon",
+              "title": "Charities and social enterprises",
+              "web_url": "https://www.gov.uk/business-and-industry/charities-and-social-enterprises",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-03T15:41:05Z",
+        "schema_name": "taxon",
+        "title": "Charity money, tax and accounts",
+        "web_url": "https://www.gov.uk/business-and-industry/running-charity-money-accounts",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/business-and-industry/company-registration-filing-running-company-partnerships",
+        "api_url": "https://www.gov.uk/api/content/business-and-industry/company-registration-filing-running-company-partnerships",
+        "base_path": "/business-and-industry/company-registration-filing-running-company-partnerships",
+        "content_id": "729ce50a-2439-430e-bbd6-ea6f970ea4bf",
+        "details": {
+          "internal_name": "Partnerships [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/business-and-industry/limited-companies-and-partnerships",
+              "api_url": "https://www.gov.uk/api/content/business-and-industry/limited-companies-and-partnerships",
+              "base_path": "/business-and-industry/limited-companies-and-partnerships",
+              "content_id": "c3bc9a54-2d49-4236-962a-8414c6c33a86",
+              "details": {
+                "internal_name": "Limited companies and partnerships",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/business-and-industry/running-a-business",
+                    "api_url": "https://www.gov.uk/api/content/business-and-industry/running-a-business",
+                    "base_path": "/business-and-industry/running-a-business",
+                    "content_id": "8aa41155-58ff-4d7d-a11a-7e3ef42863dd",
+                    "details": {
+                      "internal_name": "Running a business",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": false
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "parent_taxons": [
+                        {
+                          "api_path": "/api/content/business-and-industry",
+                          "api_url": "https://www.gov.uk/api/content/business-and-industry",
+                          "base_path": "/business-and-industry",
+                          "content_id": "495afdb6-47be-4df1-8b38-91c8adb1eefc",
+                          "description": "",
+                          "details": {
+                            "internal_name": "Business and industry",
+                            "notes_for_editors": "",
+                            "visible_to_departmental_editors": true
+                          },
+                          "document_type": "taxon",
+                          "links": {
+                            "root_taxon": [
+                              {
+                                "api_path": "/api/content/",
+                                "api_url": "https://www.gov.uk/api/content/",
+                                "base_path": "/",
+                                "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                                "document_type": "homepage",
+                                "links": {},
+                                "locale": "en",
+                                "public_updated_at": "2026-02-18T13:00:23Z",
+                                "schema_name": "homepage",
+                                "title": "GOV.UK homepage",
+                                "web_url": "https://www.gov.uk/",
+                                "withdrawn": false
+                              }
+                            ]
+                          },
+                          "locale": "en",
+                          "phase": "live",
+                          "public_updated_at": "2018-09-03T15:41:02Z",
+                          "schema_name": "taxon",
+                          "title": "Business and industry",
+                          "web_url": "https://www.gov.uk/business-and-industry",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-03T15:41:02Z",
+                    "schema_name": "taxon",
+                    "title": "Running a business",
+                    "web_url": "https://www.gov.uk/business-and-industry/running-a-business",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-03T15:41:03Z",
+              "schema_name": "taxon",
+              "title": "Limited companies and partnerships",
+              "web_url": "https://www.gov.uk/business-and-industry/limited-companies-and-partnerships",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-03T15:41:03Z",
+        "schema_name": "taxon",
+        "title": "Partnerships",
+        "web_url": "https://www.gov.uk/business-and-industry/company-registration-filing-running-company-partnerships",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2024-12-17T00:00:00+00:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1757073873.151-10.13.20.249-2769",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "document_collection",
+  "title": "Allowances, expenses and reliefs when you run a business",
+  "updated_at": "2026-09-30T10:03:01+01:00",
+  "withdrawn_notice": {}
+}

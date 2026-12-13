@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0501",
+  "content_id": "7cb7d2b0-9cea-5c92-b5a8-02061ff10f88",
+  "description": "",
+  "details": {
+    "body": "<p>Where someone\u2019s status needs to be determined you must first establish the facts. It may be tempting to regard a shop assistant or secretary as so self-evidently an employee that there is no point in making enquiries. But where there is a dispute HMRC cannot simply assert that individuals are employees because of their job title.</p>\n\n<p>The first time we may become aware that status is an issue is when a customer calls at an Enquiry Centre, or mobile advice centre, or Contact Centre staff receive a telephone call from someone claiming to have started in business as self-employed office worker, shop assistant etc. It is essential to have the facts to support the opinion reached. These are best obtained by having face to face meetings with the parties to the contract. It is essential that you keep accurate original manuscript notes of the meeting(s) as these notes may be challenged at a later date.</p>\n\n<p>See guidance on notes of meeting in the Enquiry Manual at <a href=\"https://www.gov.uk/hmrc-internal-manuals/enquiry-manual/em1820\">EM1820</a>.</p>\n\n<p>It is only after the facts are established that the principles of general law can be applied and an opinion given on the person\u2019s status.</p>\n\n<p>Don\u2019t forget that an office holder, for example a company director, is automatically chargeable under Schedule E/Part 2 ITEPA 2003 and liable for Class 1 NICs on any emoluments/earnings from that office - see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm2500\">ESM2500</a> onwards for more information on \u2018offices\u2019.</p>\n\n<p>Where a case reaches the Tribunal, it will be for them to find the relevant facts.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0501"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:16+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0501",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0501",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0501",
+        "content_id": "7cb7d2b0-9cea-5c92-b5a8-02061ff10f88",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-03-07T09:15:10Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: importance of fact finding",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0501",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-03-07T09:15:10+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "3730-1646644531.446-10.13.2.245-2393",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: importance of fact finding",
+  "updated_at": "2026-09-30T10:10:39+01:00",
+  "withdrawn_notice": {}
+}

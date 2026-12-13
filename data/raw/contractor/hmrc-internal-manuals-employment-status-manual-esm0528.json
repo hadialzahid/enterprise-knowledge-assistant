@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0528",
+  "content_id": "bcfebaf3-fdf1-5df2-a506-e7255983c0bb",
+  "description": "",
+  "details": {
+    "body": "<p><br />Where the right to control how the work is done is present it can be a strong pointer towards employment. However, control over how a job is done can only be exercised where there is scope for it.</p>\n<p class=\"MsoNormal\"><span>The Supreme Court\nin PGMOL found that the combination of contractual obligations imposed on\nreferees as to their general conduct, such as the Code of Conduct, and their\nbehaviour during a game, such as the merit table, matchday procedures, and assessment\nsystems, gave PGMOL a sufficient framework of control.&nbsp;&nbsp;&nbsp;</span></p>\n\n<p class=\"MsoNormal\"><span>Where it is not\npractical or appropriate for an engager to step in during the performance of a\nservice it does not negate the existence of a sufficient right of engager\ncontrol. The Supreme Court in PGMOL found control can be exercised by both\npositive and negative means. The consequential sanctions for actions which are\nknown to workers prior to carrying out an engagement could influence the\nbehaviour of those workers both before, during and after an engagement&nbsp;</span><br /><br />Many workers are professionals or skilled individuals where control over how they work is not appropriate and they do not work under the direct supervision of their engager. Examples of such jobs cited by the courts include the master of a ship, an engine driver, a head chef and a consulting engineer.</p>\n<p class=\"MsoNormal\"><span>Demonstrating that a \u2018narrow compass\u2019 to control\nwhat a worker does, will not prevent control from existing for skilled workers\nwho are often hired to perform specialist services. [Kickabout Productions Ltd\nv The Commissioners for Her Majesty\u2019s Revenue and Customs [2022] EWCA Civ 502\npara 92.]&nbsp;</span></p>\n<p class=\"MsoNormal\"><br />In the case of Morren v Swinton and Pendlebury Borough Council (see<a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7025\" rel=\"nofollow\"> ESM7025</a>), relating to a civil engineer who worked for the Borough Council, it was said<br /><br />Clearly superintendence and control cannot be the decisive test when one is dealing with a professional man or a man of some skill and experience. Instances of that have been given in the form of a master of a ship, an engine driver or a professional architect, or as in this case, a consulting engineer. In such cases there can be no question of the employer telling him how to do work; therefore the absence of control and direction in that sense can be of little, if any, use as a test.'<br /><br />This applies also to workers who do not have professional qualifications, for example, a skilled carpenter or plasterer will not need to be told how to do his job. It is reinforced in the casual worker field by the case of Lee Ting Sang v Chung Chi- Keung (see<a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7140\" rel=\"nofollow\"> ESM7140</a>) where the judgement of the Privy Council (finding Lee Ting Sang to have been an employee) included the following remarks:<br /><br />It is true that he was not supervised in his work, but this is not surprising, he was a skilled man and had been told the beams upon which he was to work and the depth to which they were to be cut and his work was measured to see that he achieved that result. There was no question of his being called upon to exercise any skill or judgement as to which beams required chipping or as to the depths that they were to be cut. He was simply told what to do and left to get on with it as, for example, would a skilled turner on a lathe who was required to cut a piece of metal to certain dimensions.'<br />&nbsp;</p>\n<p class=\"MsoNormal\"><span>&nbsp;</span></p>\n<p class=\"MsoNormal\"><br /></p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0528"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:14+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0528",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0528",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0528",
+        "content_id": "bcfebaf3-fdf1-5df2-a506-e7255983c0bb",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-24T15:38:27Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: control over experts",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0528",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-24T15:38:27+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1738850567.205-10.13.20.9-4664",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: control over experts",
+  "updated_at": "2026-09-30T10:17:41+01:00",
+  "withdrawn_notice": {}
+}

@@ -1,0 +1,419 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10000",
+  "content_id": "cb64bc2b-83c8-564d-b159-3017cb65d568",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10001",
+            "description": "",
+            "section_id": "ESM10001",
+            "title": "public authorities: when the off-payroll working legislation applies and commencement"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10001a",
+            "description": "",
+            "section_id": "ESM10001A",
+            "title": "other organisations and public authorities newly within scope - when the off-payroll working legislation applies and commencement"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10002",
+            "description": "",
+            "section_id": "ESM10002",
+            "title": "key terms for the off-payroll working legislation "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10003",
+            "description": "",
+            "section_id": "ESM10003",
+            "title": "conditions of liability"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10003a",
+            "description": "",
+            "section_id": "ESM10003A",
+            "title": "non-material interest in a company intermediary"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10003b",
+            "description": "",
+            "section_id": "ESM10003B",
+            "title": "Targeted Anti-Avoidance Rule (TAAR)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10004",
+            "description": "",
+            "section_id": "ESM10004",
+            "title": "Managed Service Companies (MSC) and off-payroll working"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10004a",
+            "description": "",
+            "section_id": "ESM10004A",
+            "title": "Construction Industry Scheme and off-payroll working"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10005",
+            "description": "",
+            "section_id": "ESM10005",
+            "title": "meaning of public authority"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10006",
+            "description": "",
+            "section_id": "ESM10006",
+            "title": "meaning of medium or large sized non-public sector organisation and wholly overseas clients"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10006a",
+            "description": "",
+            "section_id": "ESM10006A",
+            "title": "Size-threshold changes from 6 April 2025"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10007",
+            "description": "",
+            "section_id": "ESM10007",
+            "title": "meaning of medium or large- sized non-public sector organisations: groups"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10008",
+            "description": "",
+            "section_id": "ESM10008",
+            "title": "meaning of medium or large-sized: connected persons"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10009",
+            "description": "",
+            "section_id": "ESM10009",
+            "title": "meaning of medium or large-sized non-public sector organisations: joint ventures"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10010",
+            "description": "",
+            "section_id": "ESM10010",
+            "title": "contracted-out services"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10011",
+            "description": "",
+            "section_id": "ESM10011",
+            "title": "responsibilities of the public authority and medium/large-sized organisation not in the public sector"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10011a",
+            "description": "",
+            "section_id": "ESM10011A",
+            "title": "duty for client to confirm its size upon request"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10011b",
+            "description": "",
+            "section_id": "ESM10011B",
+            "title": "suggested template when client confirms its size"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10012",
+            "description": "",
+            "section_id": "ESM10012",
+            "title": "Status Determination Statement (SDS)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10013",
+            "description": "",
+            "section_id": "ESM10013",
+            "title": "what constitutes a valid Status Determination Statement (SDS)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10014",
+            "description": "",
+            "section_id": "ESM10014",
+            "title": "reasonable care"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10015",
+            "description": "",
+            "section_id": "ESM10015",
+            "title": "client-led status disagreement process"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10015a",
+            "description": "",
+            "section_id": "ESM10015A",
+            "title": "Client-led status disagreement process: Guidance for workers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10016",
+            "description": "",
+            "section_id": "ESM10016",
+            "title": "duty for client to withdraw SDS if it ceases to be medium or large"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10017",
+            "description": "",
+            "section_id": "ESM10017",
+            "title": "off-payroll working and the contractual chain"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10018",
+            "description": "",
+            "section_id": "ESM10018",
+            "title": "responsibilities of agencies and other parties in the chain"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10019",
+            "description": "",
+            "section_id": "ESM10019",
+            "title": "operating PAYE"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10020",
+            "description": "",
+            "section_id": "ESM10020",
+            "title": "application of Income Taxes Act and Social Security Contributions and Benefits Act 1992 to deemed employments"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10021",
+            "description": "",
+            "section_id": "ESM10021",
+            "title": "deductions from chain payments"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10022",
+            "description": "",
+            "section_id": "ESM10022",
+            "title": "information to be provided by worker or intermediary and consequences of failure "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10023",
+            "description": "",
+            "section_id": "ESM10023",
+            "title": "consequences of providing fraudulent information"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10024",
+            "description": "",
+            "section_id": "ESM10024",
+            "title": "prevention of double taxation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10025",
+            "description": "",
+            "section_id": "ESM10025",
+            "title": "international tax issues"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10026",
+            "description": "",
+            "section_id": "ESM10026",
+            "title": "international examples"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10027",
+            "description": "",
+            "section_id": "ESM10027",
+            "title": "how to calculate the amount of the chain payment"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10028",
+            "description": "",
+            "section_id": "ESM10028",
+            "title": "how to calculate the deemed direct payment "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10029",
+            "description": "",
+            "section_id": "ESM10029",
+            "title": "how to calculate the deemed payment \u2013 example"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10030",
+            "description": "",
+            "section_id": "ESM10030",
+            "title": "how the worker accounts for and reports monies drawn from their intermediary"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10031",
+            "description": "",
+            "section_id": "ESM10031",
+            "title": "recovery from other persons \u2013 how it will be applied"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10032",
+            "description": "",
+            "section_id": "ESM10032",
+            "title": "recovery from other persons \u2013 steps clients and agencies can take to secure labour supply chains"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10033",
+            "description": "",
+            "section_id": "ESM10033",
+            "title": "impact on pensions tax relief"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10033a",
+            "description": "",
+            "section_id": "ESM10033A",
+            "title": "statutory payments"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10033b",
+            "description": "",
+            "section_id": "ESM10033B",
+            "title": "how to calculate statutory payments"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10034",
+            "description": "",
+            "section_id": "ESM10034",
+            "title": "miscellaneous expenses"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10035",
+            "description": "",
+            "section_id": "ESM10035",
+            "title": "CT accounting"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10036",
+            "description": "",
+            "section_id": "ESM10036",
+            "title": "HMRC compliance approach"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10037",
+            "description": "",
+            "section_id": "ESM10037",
+            "title": "when the set-off legislation applies and commencement"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10038",
+            "description": "",
+            "section_id": "ESM10038",
+            "title": "the set-off process"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10038a",
+            "description": "",
+            "section_id": "ESM10038A",
+            "title": "the set-off process: Case study"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10039",
+            "description": "",
+            "section_id": "ESM10039",
+            "title": "appealing the set-off"
+          }
+        ],
+        "title": "Chapter 10, ITEPA 2003 (from 6 April 2021): basic principles"
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM10000"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2020-02-01T10:00:25+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm10000",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm10000",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm10000",
+        "content_id": "cb64bc2b-83c8-564d-b159-3017cb65d568",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-12-05T14:47:56Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Off-payroll working legislation: Chapter 10, ITEPA 2003 (from 6 April 2021): Contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10000",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2024-12-05T14:47:56+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1744101653.973-10.13.21.28-6159",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Off-payroll working legislation: Chapter 10, ITEPA 2003 (from 6 April 2021): Contents",
+  "updated_at": "2026-09-30T10:19:06+01:00",
+  "withdrawn_notice": {}
+}

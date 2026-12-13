@@ -1,0 +1,382 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7000",
+  "content_id": "c407e626-9b16-54d6-b9aa-0a18db38c727",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7000",
+        "section_id": "ESM7000"
+      }
+    ],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7006",
+            "description": "",
+            "section_id": "ESM7006",
+            "title": "List of Abbreviations"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7007",
+            "description": "",
+            "section_id": "ESM7007",
+            "title": "Introduction - General"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7008",
+            "description": "",
+            "section_id": "ESM7008",
+            "title": "Introduction - Preliminary matters"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7009",
+            "description": "",
+            "section_id": "ESM7009",
+            "title": "Introduction - Use of Case Law in Employment Status Work"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7010",
+            "description": "",
+            "section_id": "ESM7010",
+            "title": "Brief History"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7020",
+            "description": "",
+            "section_id": "ESM7020",
+            "title": "Davies v Braithwaite"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7025",
+            "description": "",
+            "section_id": "ESM7025",
+            "title": "Morren v Swinton and Pendlebury Borough Council"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7030",
+            "description": "",
+            "section_id": "ESM7030",
+            "title": "Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7040",
+            "description": "",
+            "section_id": "ESM7040",
+            "title": "Market Investigations Ltd v Minister of Social Security"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7055",
+            "description": "",
+            "section_id": "ESM7055",
+            "title": "Fall v Hitchen"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7060",
+            "description": "",
+            "section_id": "ESM7060",
+            "title": "Airfix Footwear Ltd v Cope"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7070",
+            "description": "",
+            "section_id": "ESM7070",
+            "title": "Massey v Crown Life Insurance Company"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7080",
+            "description": "",
+            "section_id": "ESM7080",
+            "title": "Edwards v Clinch"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7090",
+            "description": "",
+            "section_id": "ESM7090",
+            "title": "Narich Pty. Limited v The Commissioner"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7100",
+            "description": "",
+            "section_id": "ESM7100",
+            "title": "O'Kelly and Others v Trusthouse Forte plc"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7110",
+            "description": "",
+            "section_id": "ESM7110",
+            "title": "Nethermere (St Neots) Ltd v Gardiner and Taverna"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7120",
+            "description": "",
+            "section_id": "ESM7120",
+            "title": "Sidey v Phillips"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7130",
+            "description": "",
+            "section_id": "ESM7130",
+            "title": "Walls v Sinnett"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7140",
+            "description": "",
+            "section_id": "ESM7140",
+            "title": "Lee Ting Sang v Chung Chi-Keung"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7150",
+            "description": "",
+            "section_id": "ESM7150",
+            "title": "Andrews v King"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7160",
+            "description": "",
+            "section_id": "ESM7160",
+            "title": "Hall v Lorimer"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7165",
+            "description": "",
+            "section_id": "ESM7165",
+            "title": "Lane v The Shire Roofing Company (Oxford) Ltd"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7170",
+            "description": "",
+            "section_id": "ESM7170",
+            "title": "Barnett v Brabyn"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7180",
+            "description": "",
+            "section_id": "ESM7180",
+            "title": "Secretary of State for Employment v McMeechan"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7190",
+            "description": "",
+            "section_id": "ESM7190",
+            "title": "Clark v Oxfordshire Health Authority"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7200",
+            "description": "",
+            "section_id": "ESM7200",
+            "title": "Carmichael & Another v National Power plc"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7210",
+            "description": "",
+            "section_id": "ESM7210",
+            "title": "Express & Echo Publications Ltd v Ernest Tanton"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7220",
+            "description": "",
+            "section_id": "ESM7220",
+            "title": "(1) MacFarlane & (2) Skivington v Glasgow City Council"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7230",
+            "description": "",
+            "section_id": "ESM7230",
+            "title": "St John\u2019s College School, Cambridge v Secretary of State for Social Security"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7240",
+            "description": "",
+            "section_id": "ESM7240",
+            "title": "Montgomery v Johnson Underwood Ltd"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7250",
+            "description": "",
+            "section_id": "ESM7250",
+            "title": "Todd & Others v Adams and Another"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7260",
+            "description": "",
+            "section_id": "ESM7260",
+            "title": "Synaptek Ltd v Young"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7270",
+            "description": "",
+            "section_id": "ESM7270",
+            "title": "Usetech Ltd v Young"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7280",
+            "description": "",
+            "section_id": "ESM7280",
+            "title": "Future Online Ltd v Foulds"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7290",
+            "description": "",
+            "section_id": "ESM7290",
+            "title": "Dragonfly Consultancy v HMRC Commissioners"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7300",
+            "description": "",
+            "section_id": "ESM7300",
+            "title": "HMRC Commissioners v Larkstar Data Ltd"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7310",
+            "description": "",
+            "section_id": "ESM7310",
+            "title": "Autoclenz Ltd and Belcher & Ors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7315",
+            "description": "",
+            "section_id": "ESM7315",
+            "title": "HMRC Commissioners and Talentcore (t/a) Team Spirits"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7320",
+            "description": "",
+            "section_id": "ESM7320",
+            "title": "Christa Ackroyd Media Limited v Revenue & Customs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7325",
+            "description": "",
+            "section_id": "ESM7325",
+            "title": "Northern Lights Solutions Ltd v Revenue & Customs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7330",
+            "description": "",
+            "section_id": "ESM7330",
+            "title": "Kickabout Productions Limited v The Commissioners for Her Majesty\u2019s Revenue and Customs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7335",
+            "description": "",
+            "section_id": "ESM7335",
+            "title": "The Commissioners for Her Majesty\u2019s Revenue & Customs v Atholl House Productions Ltd"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7340",
+            "description": "",
+            "section_id": "ESM7340",
+            "title": "Red, White and Green Limited V Revenue and Customs"
+          }
+        ],
+        "title": ""
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM7000"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:34:38+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm7000",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm7000",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm7000",
+        "content_id": "c407e626-9b16-54d6-b9aa-0a18db38c727",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-03-24T09:06:23Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Case Law: contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7000",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-03-24T09:06:23+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1733400464.561-10.13.20.22-4837",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Case Law: contents",
+  "updated_at": "2026-09-30T10:18:23+01:00",
+  "withdrawn_notice": {}
+}

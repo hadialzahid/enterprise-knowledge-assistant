@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0511",
+  "content_id": "d886de56-4336-530f-81f0-b7856dd6d21e",
+  "description": "",
+  "details": {
+    "body": "<p>Where the contractual terms differ from what happens in practice, the reasons for this will in some cases be obvious but in others will not. The following examples illustrate this.</p>\n\n<p>Example 1</p>\n\n<p>The written contract states the worker is taken on specifically to plaster the inside of three houses for a fixed sum of \u00a31,500 - but in practice the worker works for eight weeks at a wage of \u00a3500 per week and undertakes all sorts of plastering work. There is clearly a difference between the written contract and what happens in practice.</p>\n\n<p>Example 2</p>\n\n<p>The written contract states the worker can - entirely of his own choosing - send a substitute, whom he pays, to do the work. In practice a substitute is not sent. This may be because in reality the parties have agreed there is no right to send one, in which case the term would have been varied or would be a sham. However, it may be because the worker just chose not to exercise his right to send one, in which case the written contract is genuine in this respect. It is not easy to differentiate here.</p>\n\n<p>If you find that a worker in this situation wanted to send a substitute on one occasion but the engager refused to accept the substitute this would suggest a difference between the written term and the true agreement. The reason for the difference will be a question of fact. For example, it may be because the term is a sham. Alternatively, the engager may have failed to keep to his side of the contract and the worker has chosen not take action to enforce his rights.</p>\n\n<p>If a worker and other similar workers with the same engager have never sent a substitute that will not necessarily mean there is not a genuine underlying right to send one. But this fact may convince the Tribunal that the term does not reflect reality where, for example, there is clear evidence that some other terms are a sham and substitution seems inherently unlikely in the context of the particular engagement.</p>\n\n<p>Example 3</p>\n\n<p>The written contract states that the worker will be liable for loss or damage caused by his own negligence. If in practice there has been no such loss or damage caused by the worker it is difficult to say whether the contractual term is genuine or not. If you find this situation in practice you should check whether any liability arose under this clause. If it did, who paid? If not the worker why not? If, in addition, the engager insures against this risk (at no cost to the worker) these two facts together would suggest (but not prove) the true position was different from that stated in the contract.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0511"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:37+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0511",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0511",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0511",
+        "content_id": "d886de56-4336-530f-81f0-b7856dd6d21e",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: Contracts - what are the differences?",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0511",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "4754-1638808484.916-10.13.1.43-3348",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: Contracts - what are the differences?",
+  "updated_at": "2026-09-30T10:31:14+01:00",
+  "withdrawn_notice": {}
+}

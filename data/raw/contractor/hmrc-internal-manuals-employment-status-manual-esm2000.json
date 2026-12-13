@@ -1,0 +1,412 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2000",
+  "content_id": "d6733a2b-b352-5863-8131-6530b16dc278",
+  "description": "",
+  "details": {
+    "body": "\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2001",
+            "description": "",
+            "section_id": "ESM2001",
+            "title": "The agency legislation"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2030",
+            "description": "",
+            "section_id": "ESM2030",
+            "title": "Introduction"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2031",
+            "description": "",
+            "section_id": "ESM2031",
+            "title": "The legislation "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2032",
+            "description": "",
+            "section_id": "ESM2032",
+            "title": "When the legislation does not apply "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2033",
+            "description": "",
+            "section_id": "ESM2033",
+            "title": "Agency workers \u2013 agencies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2034",
+            "description": "",
+            "section_id": "ESM2034",
+            "title": "Conditions that must be met for the legislation to apply "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2035",
+            "description": "",
+            "section_id": "ESM2035",
+            "title": "Personal services "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2036",
+            "description": "",
+            "section_id": "ESM2036",
+            "title": "The contract "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2036a",
+            "description": "",
+            "section_id": "ESM2036a",
+            "title": "Personally providing service and contracts- examples"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2037",
+            "description": "",
+            "section_id": "ESM2037",
+            "title": "Supervision, direction, or control (as to the manner in which the worker provides the services)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2038",
+            "description": "",
+            "section_id": "ESM2038",
+            "title": "Remuneration"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2039",
+            "description": "",
+            "section_id": "ESM2039",
+            "title": "The employer for tax purposes "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2040",
+            "description": "",
+            "section_id": "ESM2040",
+            "title": "The secondary contributor for NICs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2041",
+            "description": "",
+            "section_id": "ESM2041",
+            "title": "Targeted anti-avoidance rule (TAAR) "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2042",
+            "description": "",
+            "section_id": "ESM2042",
+            "title": "Record-keeping and returns "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2043",
+            "description": "",
+            "section_id": "ESM2043",
+            "title": "Penalties"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2044",
+            "description": "",
+            "section_id": "ESM2044",
+            "title": "Fraudulent documents "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2045",
+            "description": "",
+            "section_id": "ESM2045",
+            "title": "Transfer of PAYE and Secondary employers\u2019 NICs liabilities "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2046",
+            "description": "",
+            "section_id": "ESM2046",
+            "title": "Directors\u2019 liability for paying PAYE debt "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2047",
+            "description": "",
+            "section_id": "ESM2047",
+            "title": "Appeals "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2048",
+            "description": "",
+            "section_id": "ESM2048",
+            "title": "Professional workers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2049",
+            "description": "",
+            "section_id": "ESM2049",
+            "title": "More than one agency"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2050",
+            "description": "",
+            "section_id": "ESM2050",
+            "title": "Partners, unincorporated bodies, and their members"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2051",
+            "description": "",
+            "section_id": "ESM2051",
+            "title": "Service companies (including PSCs)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2052",
+            "description": "",
+            "section_id": "ESM2052",
+            "title": "Expenses"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2053",
+            "description": "",
+            "section_id": "ESM2053",
+            "title": "Oil and gas sector"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2054",
+            "description": "",
+            "section_id": "ESM2054",
+            "title": "Oil and gas sector - certification scheme "
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2055",
+            "description": "",
+            "section_id": "ESM2055",
+            "title": "Agency legislation - an explanation of \u201csupervision, direction or control as to the manner in which the services are provided\u201d"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2055a",
+            "description": "",
+            "section_id": "ESM2055a",
+            "title": "How to form a view of whether Supervsion, Direction or Control is present or not"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2056",
+            "description": "",
+            "section_id": "ESM2056",
+            "title": "Agency legislation \u2013 table of examples to demonstrate if the worker is subject to (or to a right of) supervision, direction, or control"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2057",
+            "description": "",
+            "section_id": "ESM2057",
+            "title": "Supervision, direction, or control example - IT consultant"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2058",
+            "description": "",
+            "section_id": "ESM2058",
+            "title": "Supervision, direction, or control example - professional chef"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2059",
+            "description": "",
+            "section_id": "ESM2059",
+            "title": "Supervision, direction, or control example - HGV driver"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2060",
+            "description": "",
+            "section_id": "ESM2060",
+            "title": "Supervision, direction, or control example - joiner / carpenter"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2061",
+            "description": "",
+            "section_id": "ESM2061",
+            "title": "Supervision, direction, or control example - supermarket delivery driver"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2062",
+            "description": "",
+            "section_id": "ESM2062",
+            "title": "Supervision, direction, or control example - security officer"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2064",
+            "description": "",
+            "section_id": "ESM2064",
+            "title": "Supervision, direction, or control example \u2013 domestic helper"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2066",
+            "description": "",
+            "section_id": "ESM2066",
+            "title": "Supervision, direction, or control example - operative at recycling plant"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2070",
+            "description": "",
+            "section_id": "ESM2070",
+            "title": "Employment Intermediary Reporting: Contents"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2300",
+            "description": "",
+            "section_id": "ESM2300",
+            "title": "Continuous contract of service or individual contract"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2310",
+            "description": "",
+            "section_id": "ESM2310",
+            "title": "Individual engagements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2320",
+            "description": "",
+            "section_id": "ESM2320",
+            "title": "Overarching Contracts of Employment \u2013 background"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2330",
+            "description": "",
+            "section_id": "ESM2330",
+            "title": "Overarching Contracts of Employment \u2013 legal position"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2340",
+            "description": "",
+            "section_id": "ESM2340",
+            "title": "Overarching Contracts of Employment \u2013 The Contract"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2350",
+            "description": "",
+            "section_id": "ESM2350",
+            "title": "Overarching Contracts of Employment \u2013 Guaranteed Minimum Hours"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2360",
+            "description": "",
+            "section_id": "ESM2360",
+            "title": "Overarching Contracts of Employment \u2013 Zero Hour Contract"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2370",
+            "description": "",
+            "section_id": "ESM2370",
+            "title": "Overarching Contracts of Employment \u2013 Providing an opinion on the contract"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2380",
+            "description": "",
+            "section_id": "ESM2380",
+            "title": "Overarching Contracts of Employment \u2013 Miscellaneous Contractual Issues"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2390",
+            "description": "",
+            "section_id": "ESM2390",
+            "title": "Umbrella companies"
+          }
+        ]
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM2000"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:21:22+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm2000",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm2000",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm2000",
+        "content_id": "d6733a2b-b352-5863-8131-6530b16dc278",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2023-10-09T12:56:05Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Agency and temporary workers: contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm2000",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2023-10-09T13:56:05+01:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1696856176.168-10.13.22.90-5612",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Agency and temporary workers: contents",
+  "updated_at": "2026-09-30T10:30:57+01:00",
+  "withdrawn_notice": {}
+}

@@ -1,0 +1,693 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/contact-hmrc",
+  "content_id": "86f14e34-ba09-4e35-913e-af9e213cff2e",
+  "description": "Contact details, webchat and helplines for enquiries with HMRC on tax, Self Assessment, Child Benefit or tax credits (including Welsh language services).",
+  "details": {
+    "body": "<p>Get contact details if you have a query about:</p>\n\n<ul>\n  <li>\n<a href=\"/find-hmrc-contacts/self-assessment-general-enquiries\">Self Assessment</a> (including Making Tax Digital for Income Tax)</li>\n  <li><a href=\"/find-hmrc-contacts/child-benefit-general-enquiries\">Child Benefit</a></li>\n  <li>\n<a href=\"/find-hmrc-contacts/income-tax-enquiries\">Income Tax</a> (including PAYE)</li>\n  <li>\n<a href=\"/find-hmrc-contacts/employers-general-enquiries\">tax for employers</a> (including employers\u2019 PAYE)</li>\n  <li><a href=\"/find-hmrc-contacts/national-insurance-enquiries\">National Insurance</a></li>\n  <li><a href=\"/find-hmrc-contacts/vat-general-enquiries\">VAT</a></li>\n  <li>the <a href=\"/find-hmrc-contacts/construction-industry-scheme-general-enquiries\">Construction Industry Scheme</a>\n</li>\n  <li><a href=\"/find-hmrc-contacts/report-suspicious-hmrc-emails-texts-social-media-accounts-and-phone-calls\">contact from HM Revenue and Customs (<abbr title=\"HM Revenue and Customs\">HMRC</abbr>) that you think might not be genuine</a></li>\n  <li><a href=\"https://www.gov.uk/find-hmrc-contacts\">any other taxes or <abbr title=\"HM Revenue and Customs\">HMRC</abbr> services</a></li>\n</ul>\n\n<p>You can also get help with signing in and using <a href=\"https://www.gov.uk/government/organisations/hm-revenue-customs/contact/online-services-helpdesk\"><abbr title=\"HM Revenue and Customs\">HMRC</abbr> online services</a>, for example if you\u2019ve lost your user ID, password or activation code.</p>\n\n<p>You\u2019ll usually have the option to contact <abbr title=\"HM Revenue and Customs\">HMRC</abbr> through an online form, webchat, by phone or by post.</p>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>You can <a href=\"/get-help-hmrc-extra-support\">get extra support</a> if your health condition or personal circumstances make it difficult when you contact <abbr title=\"HM Revenue and Customs\">HMRC</abbr>.</p>\n</div>\n\n<p>You can also use <abbr title=\"HM Revenue and Customs\">HMRC</abbr>\u2019s Welsh language services:</p>\n\n<ul>\n  <li><a href=\"/find-hmrc-contacts/taliadau-ymholiadau\">Taliadau: ymholiadau</a></li>\n  <li><a href=\"/find-hmrc-contacts/ymholiadau-taw-tollau-ac-ecseis\">Ymholiadau TAW, Tollau ac Ecs\u00e9is</a></li>\n  <li><a href=\"/find-hmrc-contacts/treth-incwm-hunanasesiad-a-mwy\">Treth Incwm, Hunanasesiad a mwy</a></li>\n</ul>\n\n<h2 id=\"make-a-complaint\">Make a complaint</h2>\n\n<p>Contact the relevant <abbr title=\"HM Revenue and Customs\">HMRC</abbr> helpline if you\u2019re unhappy with the service you\u2019ve received. <abbr title=\"HM Revenue and Customs\">HMRC</abbr> has guidance about <a href=\"/complain-to-hm-revenue-and-customs\">how they\u2019ll deal with your complaint</a> and what happens next.</p>\n\n<p>There are separate processes for:</p>\n\n<ul>\n  <li><a href=\"/find-hmrc-contacts/make-a-complaint-about-hmrc\">complaints about <abbr title=\"HM Revenue and Customs\">HMRC</abbr> online services</a></li>\n  <li><a href=\"/guidance/complain-about-serious-misconduct-by-hm-revenue-and-customs-staff\">reporting serious misconduct by <abbr title=\"HM Revenue and Customs\">HMRC</abbr> staff</a></li>\n</ul>\n\n",
+    "external_related_links": []
+  },
+  "document_type": "answer",
+  "first_published_at": "2014-11-24T15:21:11+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/contact-hmrc",
+        "api_url": "https://www.gov.uk/api/content/contact-hmrc",
+        "base_path": "/contact-hmrc",
+        "content_id": "86f14e34-ba09-4e35-913e-af9e213cff2e",
+        "document_type": "answer",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-11-12T14:00:46Z",
+        "schema_name": "answer",
+        "title": "Contact HMRC",
+        "web_url": "https://www.gov.uk/contact-hmrc",
+        "withdrawn": false
+      }
+    ],
+    "mainstream_browse_pages": [
+      {
+        "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+        "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+        "base_path": "/browse/tax/dealing-with-hmrc",
+        "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+        "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+        "document_type": "mainstream_browse_page",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-11-01T10:37:01Z",
+        "schema_name": "mainstream_browse_page",
+        "title": "Dealing with HMRC",
+        "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+        "withdrawn": false
+      }
+    ],
+    "ordered_related_items": [
+      {
+        "api_path": "/api/content/personal-tax-account",
+        "api_url": "https://www.gov.uk/api/content/personal-tax-account",
+        "base_path": "/personal-tax-account",
+        "content_id": "f4f2c99e-6d0a-4f2f-b3d0-ff2d00e33887",
+        "document_type": "answer",
+        "links": {
+          "mainstream_browse_pages": [
+            {
+              "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+              "base_path": "/browse/tax/dealing-with-hmrc",
+              "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+              "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-11-01T10:37:01Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Dealing with HMRC",
+              "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/income-tax",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/income-tax",
+              "base_path": "/browse/tax/income-tax",
+              "content_id": "fa069a4b-be51-45dd-a579-d357864986c1",
+              "description": "Includes rates and allowances, tax codes and refunds",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2022-12-21T09:00:16Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Income Tax",
+              "web_url": "https://www.gov.uk/browse/tax/income-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2017-10-12T10:04:48Z",
+        "schema_name": "answer",
+        "title": "Personal tax account: sign in or set up",
+        "web_url": "https://www.gov.uk/personal-tax-account",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/get-help-hmrc-extra-support",
+        "api_url": "https://www.gov.uk/api/content/get-help-hmrc-extra-support",
+        "base_path": "/get-help-hmrc-extra-support",
+        "content_id": "bc4122e8-607e-4eb2-b043-d56fb16e9dcb",
+        "document_type": "guide",
+        "links": {
+          "mainstream_browse_pages": [
+            {
+              "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+              "base_path": "/browse/tax/dealing-with-hmrc",
+              "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+              "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-11-01T10:37:01Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Dealing with HMRC",
+              "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2014-11-18T11:15:34Z",
+        "schema_name": "guide",
+        "title": "Get help from HMRC if you need extra support",
+        "web_url": "https://www.gov.uk/get-help-hmrc-extra-support",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/tax-help",
+        "api_url": "https://www.gov.uk/api/content/tax-help",
+        "base_path": "/tax-help",
+        "content_id": "91fef6f6-3a59-42ab-a14d-42c4e5eee1a1",
+        "document_type": "answer",
+        "links": {
+          "mainstream_browse_pages": [
+            {
+              "api_path": "/api/content/browse/tax/income-tax",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/income-tax",
+              "base_path": "/browse/tax/income-tax",
+              "content_id": "fa069a4b-be51-45dd-a579-d357864986c1",
+              "description": "Includes rates and allowances, tax codes and refunds",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2022-12-21T09:00:16Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Income Tax",
+              "web_url": "https://www.gov.uk/browse/tax/income-tax",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/self-assessment",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/self-assessment",
+              "base_path": "/browse/tax/self-assessment",
+              "content_id": "fecdc8c8-4006-4f8e-95d5-fe40ca49c7a8",
+              "description": "Includes filing, deadlines, pay and tax records",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-08-05T16:48:00Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Self Assessment",
+              "web_url": "https://www.gov.uk/browse/tax/self-assessment",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+              "base_path": "/browse/tax/dealing-with-hmrc",
+              "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+              "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-11-01T10:37:01Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Dealing with HMRC",
+              "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-11-03T10:54:30Z",
+        "schema_name": "answer",
+        "title": "Get help with tax",
+        "web_url": "https://www.gov.uk/tax-help",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/tell-hmrc-changed-business-details",
+        "api_url": "https://www.gov.uk/api/content/tell-hmrc-changed-business-details",
+        "base_path": "/tell-hmrc-changed-business-details",
+        "content_id": "843a4e0c-c2fa-406d-9d2d-ad0561c53d28",
+        "document_type": "guide",
+        "links": {
+          "mainstream_browse_pages": [
+            {
+              "api_path": "/api/content/browse/business/sell-transfer-your-business",
+              "api_url": "https://www.gov.uk/api/content/browse/business/sell-transfer-your-business",
+              "base_path": "/browse/business/sell-transfer-your-business",
+              "content_id": "b8d2eca0-f018-4753-ab76-c7eb007025e6",
+              "description": "Includes managing sales and mergers, and updating tax and records",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/business",
+                    "api_url": "https://www.gov.uk/api/content/browse/business",
+                    "base_path": "/browse/business",
+                    "content_id": "2e47e500-8d91-4747-b6d8-cf6524d570f1",
+                    "description": "Tools and guidance for businesses",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:21:27Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Business and self-employed",
+                    "web_url": "https://www.gov.uk/browse/business",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-09-15T12:43:24Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Sell or transfer your business",
+              "web_url": "https://www.gov.uk/browse/business/sell-transfer-your-business",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+              "base_path": "/browse/tax/dealing-with-hmrc",
+              "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+              "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-11-01T10:37:01Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Dealing with HMRC",
+              "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2014-11-26T17:01:28Z",
+        "schema_name": "guide",
+        "title": "Tell HMRC about a change to your business",
+        "web_url": "https://www.gov.uk/tell-hmrc-changed-business-details",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/difficulties-paying-hmrc",
+        "api_url": "https://www.gov.uk/api/content/difficulties-paying-hmrc",
+        "base_path": "/difficulties-paying-hmrc",
+        "content_id": "7a0cd1a5-5492-4c3d-8757-f994c22f69c5",
+        "document_type": "guide",
+        "links": {
+          "mainstream_browse_pages": [
+            {
+              "api_path": "/api/content/browse/business/business-debt-continuity-options",
+              "api_url": "https://www.gov.uk/api/content/browse/business/business-debt-continuity-options",
+              "base_path": "/browse/business/business-debt-continuity-options",
+              "content_id": "70acff14-f184-435f-9d38-c752777dc041",
+              "description": "Help with financial problems and options for business turnaround or closure ",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/business",
+                    "api_url": "https://www.gov.uk/api/content/browse/business",
+                    "base_path": "/browse/business",
+                    "content_id": "2e47e500-8d91-4747-b6d8-cf6524d570f1",
+                    "description": "Tools and guidance for businesses",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:21:27Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Business and self-employed",
+                    "web_url": "https://www.gov.uk/browse/business",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-04-23T10:27:31Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Business debt and continuity options",
+              "web_url": "https://www.gov.uk/browse/business/business-debt-continuity-options",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+              "base_path": "/browse/tax/dealing-with-hmrc",
+              "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+              "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-11-01T10:37:01Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Dealing with HMRC",
+              "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+              "withdrawn": false
+            },
+            {
+              "api_path": "/api/content/browse/tax/self-assessment",
+              "api_url": "https://www.gov.uk/api/content/browse/tax/self-assessment",
+              "base_path": "/browse/tax/self-assessment",
+              "content_id": "fecdc8c8-4006-4f8e-95d5-fe40ca49c7a8",
+              "description": "Includes filing, deadlines, pay and tax records",
+              "document_type": "mainstream_browse_page",
+              "links": {
+                "parent": [
+                  {
+                    "api_path": "/api/content/browse/tax",
+                    "api_url": "https://www.gov.uk/api/content/browse/tax",
+                    "base_path": "/browse/tax",
+                    "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+                    "description": "Includes debt and Self Assessment",
+                    "document_type": "mainstream_browse_page",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-27T12:24:51Z",
+                    "schema_name": "mainstream_browse_page",
+                    "title": "Money and tax",
+                    "web_url": "https://www.gov.uk/browse/tax",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-08-05T16:48:00Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Self Assessment",
+              "web_url": "https://www.gov.uk/browse/tax/self-assessment",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2014-12-11T15:45:20Z",
+        "schema_name": "guide",
+        "title": "If you cannot pay your tax bill on time",
+        "web_url": "https://www.gov.uk/difficulties-paying-hmrc",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "parent": [
+      {
+        "api_path": "/api/content/browse/tax/dealing-with-hmrc",
+        "api_url": "https://www.gov.uk/api/content/browse/tax/dealing-with-hmrc",
+        "base_path": "/browse/tax/dealing-with-hmrc",
+        "content_id": "8b432175-2324-4c96-b6c6-9708cdab4fa1",
+        "description": "Reporting changes, agents, appeals, checks, complaints and help with tax",
+        "document_type": "mainstream_browse_page",
+        "links": {
+          "parent": [
+            {
+              "api_path": "/api/content/browse/tax",
+              "api_url": "https://www.gov.uk/api/content/browse/tax",
+              "base_path": "/browse/tax",
+              "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+              "description": "Includes debt and Self Assessment",
+              "document_type": "mainstream_browse_page",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2021-04-27T12:24:51Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Money and tax",
+              "web_url": "https://www.gov.uk/browse/tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-11-01T10:37:01Z",
+        "schema_name": "mainstream_browse_page",
+        "title": "Dealing with HMRC",
+        "web_url": "https://www.gov.uk/browse/tax/dealing-with-hmrc",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "OT1056",
+        "api_path": "/api/content/government/organisations/government-digital-service",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/government-digital-service",
+        "base_path": "/government/organisations/government-digital-service",
+        "content_id": "af07d5a5-df63-4ddc-9383-6a666845ebe9",
+        "details": {
+          "acronym": "GDS",
+          "brand": "government-digital-service",
+          "default_news_image": null,
+          "logo": {
+            "crest": "gds",
+            "formatted_title": "Government<br/>Digital Service"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Government Digital Service",
+        "web_url": "https://www.gov.uk/government/organisations/government-digital-service",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/complaints-appeals",
+        "api_url": "https://www.gov.uk/api/content/money/complaints-appeals",
+        "base_path": "/money/complaints-appeals",
+        "content_id": "3a6a6a84-cef8-4013-9fc2-0ed2f80f3e20",
+        "details": {
+          "internal_name": "Complaints and appeals [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/dealing-with-hmrc",
+              "api_url": "https://www.gov.uk/api/content/money/dealing-with-hmrc",
+              "base_path": "/money/dealing-with-hmrc",
+              "content_id": "b20215a9-25fb-4fa6-80a3-42e23f5352c2",
+              "details": {
+                "internal_name": "Dealing with HMRC [T] (level 2, Money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:53Z",
+              "schema_name": "taxon",
+              "title": "Dealing with HMRC",
+              "web_url": "https://www.gov.uk/money/dealing-with-hmrc",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:53Z",
+        "schema_name": "taxon",
+        "title": "Complaints and appeals",
+        "web_url": "https://www.gov.uk/money/complaints-appeals",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2024-11-12T14:00:46+00:00",
+  "publishing_app": "publisher",
+  "publishing_request_id": "21-1787043196.825-10.13.20.197-2664",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "answer",
+  "title": "Contact HMRC",
+  "updated_at": "2026-09-30T10:12:10+01:00",
+  "withdrawn_notice": {}
+}

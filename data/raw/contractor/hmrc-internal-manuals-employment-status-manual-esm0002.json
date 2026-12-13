@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0002",
+  "content_id": "d60c2958-eaa9-5411-abc5-d023679a8a2d",
+  "description": "",
+  "details": {
+    "body": "<h2 id=\"section-1911-icta-1988part-2-itepa-2003\">Section 19(1)1 ICTA 1988/Part 2 ITEPA 2003</h2>\n\n<h2 id=\"ss-contributions-and-benefits-act-1992-and-the-ss-categorisation-of-earners-regulations-si-1978-no-1689\">SS Contributions and Benefits Act 1992 and the SS (Categorisation of Earners) Regulations (SI 1978 No. 1689)</h2>\n\n<p>The income of an individual who receives payments for services will normally be chargeable to Income Tax as trading income or as employment income. Where the income comes from an office or employment it is chargeable as employment income. The income of an individual who is not an employee or office holder but a self- employed person (see BIM14000 onwards) is likely to be chargeable as trading income. There is an exception in the case of certain agency workers (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0004\">ESM0004</a>).</p>\n\n<p>The individual\u2019s employment status will also determine liability to pay National Insurance contributions (NICs). The general rule is that a person engaged as an employee or office holder will be liable for Class 1 NICs. A person engaged on a self-employed basis will be liable for Class 2 and, normally, Class 4 NICs.</p>\n\n<p>In the majority of cases status is decided on the same basis for both NICs and tax. There are some exceptions though, which are covered at <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm4000\">ESM4000</a>onwards.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0002co",
+        "section_id": "ESM0002CO"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0002"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:17:51+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0002",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0002",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0002",
+        "content_id": "d60c2958-eaa9-5411-abc5-d023679a8a2d",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-04-08T15:05:25Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Introduction: relevance of an \u201coffice or employment\u201d for  tax and NIC purposes",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0002",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2019-04-08T16:05:25+01:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "25287-1638808255.031-10.13.1.43-2236",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Introduction: relevance of an \u201coffice or employment\u201d for  tax and NIC purposes",
+  "updated_at": "2026-09-30T10:30:54+01:00",
+  "withdrawn_notice": {}
+}

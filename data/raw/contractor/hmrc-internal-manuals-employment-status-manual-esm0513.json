@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0513",
+  "content_id": "f0b6e47a-9a97-58e4-863c-27d7842f25a4",
+  "description": "",
+  "details": {
+    "body": "<p>There is a considerable body of case law which provides guidance on what constitutes a contract of service. We do not follow this case law for tax purposes in the following circumstances</p>\n\n<ul>\n  <li>certain divers and diving supervisors are treated as carrying on a trade by virtue of Section 15 ITTOIA 2005 (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm4050\">ESM4050</a>), and</li>\n  <li>certain agency workers whose remuneration is to be treated as earnings under Part 2 Chapter 7 ITEPA 2003 (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm2000\">ESM2000</a> onwards)</li>\n</ul>\n\n<p>With regard to NICs, there are more exceptions in the SS (Categorisation of Earners) Regulations 1978 (SI 1978 No.1689) but see the guidance at <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0122\">ESM0122</a> for further details. Particular groups of workers can be treated as Class 1 (employed) or Class 2 (self-employed) contributors, or exempt from NICs altogether. These regulations also include who should be treated as the secondary contributor in certain circumstances.</p>\n\n<p>The IPD Helpline can provide copies of most case law authority which you may need to refer to in detail.</p>\n\n<p>Case law shows that there is no magic formula by which a contract of employment can be identified. Rather, all the possible factors which bear on the relationship between the parties must be examined, given their proper weight, and a judgement made about their overall effect.</p>\n\n<p>However, the following passage from the judgement of MacKenna J in the case of Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7030\">ESM7030</a>) has been quoted in later cases</p>\n\n<p>\u2019A contract of service exists if these three conditions are fulfilled.</p>\n\n<p>(i) The servant agrees that, in consideration of a wage or other remuneration, he will provide his own work and skill in the performance of some service for his master. (ii) He agrees, expressly or impliedly, that in the performance of that service he will be subject to the other\u2019s control in a sufficient degree to make that other master. (iii) The other provisions of the contract are consistent with its being a contract of service.</p>\n\n<p>As to (i). There must be a wage or other remuneration. Otherwise there will be no consideration, and without consideration no contract of any kind. The servant must be obliged to provide his own work and skill. Freedom to do a job by one\u2019s own hands or by another\u2019s is inconsistent with a contract of service\u2026.\u2019</p>\n\n<p>Each case must be looked at in the light of its own particular facts. It is not generally appropriate to try and directly compare one case with another. In Walls v Sinnett (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7130\">ESM7130</a>) Vinelott J stated:</p>\n\n<p>\u2018It is in my judgement, quite impossible in a field where a very large number of factors have to be weighed to gain any real assistance by looking at the facts of another case and comparing them one by one to see what facts are common, what are different and what particular weight is given by another tribunal to the common facts. The facts as a whole must be looked at, and what may be compelling in one case in the light of all the facts may not be compelling in the context of another case.\u2019</p>\n\n<p>The above was quoted with approval in both the High Court and Court of Appeal in the more recent case of Hall v Lorimer (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7160\">ESM7160</a>).</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0513"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:41+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0513",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0513",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0513",
+        "content_id": "f0b6e47a-9a97-58e4-863c-27d7842f25a4",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-02-24T16:28:20Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: how do you know if there is a contract of service?",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0513",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-02-24T16:28:20+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "25027-1645720113.089-10.13.3.253-4445",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: how do you know if there is a contract of service?",
+  "updated_at": "2026-09-30T10:34:23+01:00",
+  "withdrawn_notice": {}
+}

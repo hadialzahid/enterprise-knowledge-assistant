@@ -1,0 +1,889 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+  "content_id": "3fbe41d0-f644-4832-9915-50b4168e63a3",
+  "description": "This guidance sets out HMRC's approach to applying legislation on expenses payments and benefits received by directors and employees.",
+  "details": {
+    "body": "<div class=\"govspeak\"><p>This tax guide explains the tax law relating to expenses payments and benefits received by:</p>\n\n<ul>\n  <li>directors</li>\n  <li>employees</li>\n</ul>\n\n<p>It also explains the tax law relating to the valuation of non-cash benefits received by any taxpayer:</p>\n\n<ul>\n  <li>in connection with termination of employment</li>\n  <li>from an employer-financed retirement benefits scheme</li>\n</ul>\n\n<p>For information on these non-cash benefits, <a href=\"https://www.gov.uk/guidance/non-cash-benefits-480-chapter-27\" class=\"govuk-link\">read chapter 27</a> before you look at any other section of the tax guide.</p>\n\n<p>This tax guide is based on the law in force at 6 April 2017 and certain subsequent changes that come into force from 6 April 2018. It has no binding force and does not affect your rights of appeal.</p>\n\n<p>Certain specific aspects of the law affecting securities or share schemes apply from dates later than 6 April 2007. <a href=\"https://www.gov.uk/guidance/employment-related-securities-and-arrangements-480-chapter-23\" class=\"govuk-link\">See the website address in chapter 23.10</a> for more details.</p>\n\n<p>This tax guide also describes the scope of the legislation and the effect of the changes resulting from the Finance Act 1976 and subsequent Finance Acts. Most of the relevant provisions are now in part 3 chapters 2 to 11 Income Tax (Earnings and Pensions) Act 2003 (ITEPA 2003).</p>\n\n<p>Unless otherwise stated the statutory references in this tax guide are to ITEPA 2003.</p>\n\n<p>References to the relevant legislation are shown at the top of each paragraph. If you\u2019re in doubt, consult the wording of the statute on the <a rel=\"external\" href=\"https://www.legislation.gov.uk\" class=\"govuk-link\">legislation website</a>.</p>\n\n</div>",
+    "change_history": [
+      {
+        "note": "First published.",
+        "public_timestamp": "2019-12-30T15:08:00Z"
+      }
+    ],
+    "collection_groups": [
+      {
+        "body": "<div class=\"govspeak\">\n</div>",
+        "documents": [
+          "861ff5a0-dee6-4234-8675-dcde72101698",
+          "61d347ba-3469-43e7-b64d-9194e04f281d",
+          "d7879f29-366f-4b4e-8566-1f1d564c76e1",
+          "1958dab1-423a-4d06-920d-dd95b646f1e3",
+          "52d76f8a-6f56-4cfb-8130-85d4d8bb2774",
+          "901a2e36-0210-40f8-89e7-11996f9e4bd8",
+          "df858920-c189-4bf3-849d-b52749c56994",
+          "6765cf69-4035-4966-ad0b-419b5790688a",
+          "2136847d-e6e3-4ea7-9b60-e5d50e25395b",
+          "46fdcc2a-2b56-4d3e-8020-e64e9f2645be",
+          "1a452ddf-cbfd-40a6-915a-37cb1d39d65d",
+          "ae1e3b95-237f-4e2c-b334-f99983fae3f3",
+          "50ee0aff-5ecb-4e5d-bb96-b49ff92bd959",
+          "24b5270d-591d-479c-8729-1cad4b6dec2f",
+          "0ce1bf40-1427-4c71-ad46-2454306f4500",
+          "d37af95d-2f3f-4acd-8a9e-8e1b0c08d756",
+          "9c9f8ea3-d7b8-4ec3-b6a0-647ec51da28c",
+          "506f4d70-68b9-4484-a726-7b067ecfb437",
+          "d5fd97ac-9b75-4b6b-b4c1-c1731e52b99a",
+          "c24c4d63-5567-4cc8-8cb7-93451f601ed4",
+          "65f149c2-a481-4764-8639-8ff0245414c5",
+          "d51289e0-50a4-4d0a-a5c5-6906536e754e",
+          "6221ad22-3250-4376-a2a5-f40a3b82219e",
+          "98ecf758-7875-4cda-83ba-e36cf7a1bedd",
+          "976403a6-e01a-4fc1-a37f-f5554a3aa4c0",
+          "8020aa0d-356f-4243-9108-5811b847b636",
+          "fb286cc2-d092-41ac-9c25-36c3d4afe99a"
+        ],
+        "title": "Documents"
+      },
+      {
+        "body": "<div class=\"govspeak\">\n</div>",
+        "documents": [
+          "98596f7b-e3c6-47b6-835a-ee24e87e63ae",
+          "8b10eb14-e61e-406c-98b5-08277dda8695",
+          "1eaaa6e5-474d-4714-874b-bce247296d82",
+          "bcff41f8-4fff-4b9b-8f06-d3e0bff95e6a",
+          "0c9c22cf-cc38-4999-b29a-8f0762f69d8a",
+          "d46c8f29-2042-4cc7-b6bd-7ca97141fd10",
+          "1d28a2f7-23f3-4047-a290-4e8874903e9e",
+          "6c5e3590-1dfd-4419-a532-2949e070ac18",
+          "19ac0c11-86c3-464a-8646-1674916707bc",
+          "ac110877-2c20-4089-990b-408601efbcfc",
+          "22b62b3f-8663-4b5f-b5ed-f9c636d03411",
+          "cf6c9323-cb74-4120-946b-c64c6a8aad3d"
+        ],
+        "title": "Appendices"
+      }
+    ],
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "first_public_at": "2019-12-30T15:08:00.000+00:00",
+    "political": false
+  },
+  "document_type": "document_collection",
+  "first_published_at": "2019-12-30T15:08:00+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+        "api_url": "https://www.gov.uk/api/content/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+        "base_path": "/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+        "content_id": "3fbe41d0-f644-4832-9915-50b4168e63a3",
+        "document_type": "document_collection",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:08:00Z",
+        "schema_name": "document_collection",
+        "title": "Expenses and benefits for directors and employees - a tax guide: 480",
+        "web_url": "https://www.gov.uk/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/paye-detailed-information",
+        "api_url": "https://www.gov.uk/api/content/government/collections/paye-detailed-information",
+        "base_path": "/government/collections/paye-detailed-information",
+        "content_id": "4da52a69-6e30-4d2a-898f-321f600b45b2",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+              "api_url": "https://www.gov.uk/api/content/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+              "base_path": "/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+              "content_id": "3fbe41d0-f644-4832-9915-50b4168e63a3",
+              "document_type": "document_collection",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2019-12-30T15:08:00Z",
+              "schema_name": "document_collection",
+              "title": "Expenses and benefits for directors and employees - a tax guide: 480",
+              "web_url": "https://www.gov.uk/government/collections/expenses-and-benefits-for-directors-and-employees-a-tax-guide-480",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-02-08T00:00:00Z",
+        "schema_name": "document_collection",
+        "title": "PAYE: detailed information",
+        "web_url": "https://www.gov.uk/government/collections/paye-detailed-information",
+        "withdrawn": false
+      }
+    ],
+    "documents": [
+      {
+        "api_path": "/api/content/guidance/legal-background-to-expenses-payments-and-benefits-480-chapter-1",
+        "api_url": "https://www.gov.uk/api/content/guidance/legal-background-to-expenses-payments-and-benefits-480-chapter-1",
+        "base_path": "/guidance/legal-background-to-expenses-payments-and-benefits-480-chapter-1",
+        "content_id": "861ff5a0-dee6-4234-8675-dcde72101698",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:53:41Z",
+        "schema_name": "detailed_guide",
+        "title": "Legal background to expenses payments and benefits (480: Chapter 1)",
+        "web_url": "https://www.gov.uk/guidance/legal-background-to-expenses-payments-and-benefits-480-chapter-1",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/exemption-for-paid-or-reimbursed-expenses-480-chapter-2",
+        "api_url": "https://www.gov.uk/api/content/guidance/exemption-for-paid-or-reimbursed-expenses-480-chapter-2",
+        "base_path": "/guidance/exemption-for-paid-or-reimbursed-expenses-480-chapter-2",
+        "content_id": "61d347ba-3469-43e7-b64d-9194e04f281d",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:54:14Z",
+        "schema_name": "detailed_guide",
+        "title": "Exemption for paid or reimbursed expenses (480: Chapter 2)",
+        "web_url": "https://www.gov.uk/guidance/exemption-for-paid-or-reimbursed-expenses-480-chapter-2",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/tax-treatment-of-expenses-payments-480-chapter-3",
+        "api_url": "https://www.gov.uk/api/content/guidance/tax-treatment-of-expenses-payments-480-chapter-3",
+        "base_path": "/guidance/tax-treatment-of-expenses-payments-480-chapter-3",
+        "content_id": "d7879f29-366f-4b4e-8566-1f1d564c76e1",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:54:37Z",
+        "schema_name": "detailed_guide",
+        "title": "Tax treatment of expenses payments (480: Chapter 3)",
+        "web_url": "https://www.gov.uk/guidance/tax-treatment-of-expenses-payments-480-chapter-3",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/taxable-benefits-and-facilities-480-chapter-4",
+        "api_url": "https://www.gov.uk/api/content/guidance/taxable-benefits-and-facilities-480-chapter-4",
+        "base_path": "/guidance/taxable-benefits-and-facilities-480-chapter-4",
+        "content_id": "1958dab1-423a-4d06-920d-dd95b646f1e3",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:54:53Z",
+        "schema_name": "detailed_guide",
+        "title": "Taxable benefits and facilities (480: Chapter 4)",
+        "web_url": "https://www.gov.uk/guidance/taxable-benefits-and-facilities-480-chapter-4",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/non-taxable-payments-and-benefits-480-chapter-5",
+        "api_url": "https://www.gov.uk/api/content/guidance/non-taxable-payments-and-benefits-480-chapter-5",
+        "base_path": "/guidance/non-taxable-payments-and-benefits-480-chapter-5",
+        "content_id": "52d76f8a-6f56-4cfb-8130-85d4d8bb2774",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2021-03-09T08:56:53Z",
+        "schema_name": "detailed_guide",
+        "title": "Non-taxable payments and benefits (480: Chapter 5)",
+        "web_url": "https://www.gov.uk/guidance/non-taxable-payments-and-benefits-480-chapter-5",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/valuation-of-company-benefits-480-chapter-6",
+        "api_url": "https://www.gov.uk/api/content/guidance/valuation-of-company-benefits-480-chapter-6",
+        "base_path": "/guidance/valuation-of-company-benefits-480-chapter-6",
+        "content_id": "901a2e36-0210-40f8-89e7-11996f9e4bd8",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:55:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Valuation of company benefits (480: Chapter 6)",
+        "web_url": "https://www.gov.uk/guidance/valuation-of-company-benefits-480-chapter-6",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/deductions-for-work-expenses-480-chapter-7",
+        "api_url": "https://www.gov.uk/api/content/guidance/deductions-for-work-expenses-480-chapter-7",
+        "base_path": "/guidance/deductions-for-work-expenses-480-chapter-7",
+        "content_id": "df858920-c189-4bf3-849d-b52749c56994",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:56:09Z",
+        "schema_name": "detailed_guide",
+        "title": "Deductions for work expenses (480: Chapter 7)",
+        "web_url": "https://www.gov.uk/guidance/deductions-for-work-expenses-480-chapter-7",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/travelling-and-subsistence-expenses-480-chapter-8",
+        "api_url": "https://www.gov.uk/api/content/guidance/travelling-and-subsistence-expenses-480-chapter-8",
+        "base_path": "/guidance/travelling-and-subsistence-expenses-480-chapter-8",
+        "content_id": "6765cf69-4035-4966-ad0b-419b5790688a",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:56:24Z",
+        "schema_name": "detailed_guide",
+        "title": "Travelling and subsistence expenses (480: Chapter 8)",
+        "web_url": "https://www.gov.uk/guidance/travelling-and-subsistence-expenses-480-chapter-8",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/expenses-for-employees-carrying-out-international-work-480-chapter-9",
+        "api_url": "https://www.gov.uk/api/content/guidance/expenses-for-employees-carrying-out-international-work-480-chapter-9",
+        "base_path": "/guidance/expenses-for-employees-carrying-out-international-work-480-chapter-9",
+        "content_id": "2136847d-e6e3-4ea7-9b60-e5d50e25395b",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:56:50Z",
+        "schema_name": "detailed_guide",
+        "title": "Expenses for employees carrying out international work (480: Chapter 9)",
+        "web_url": "https://www.gov.uk/guidance/expenses-for-employees-carrying-out-international-work-480-chapter-9",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/work-expenses-for-spouses-accompanying-employees-on-business-trips-480-chapter-10",
+        "api_url": "https://www.gov.uk/api/content/guidance/work-expenses-for-spouses-accompanying-employees-on-business-trips-480-chapter-10",
+        "base_path": "/guidance/work-expenses-for-spouses-accompanying-employees-on-business-trips-480-chapter-10",
+        "content_id": "46fdcc2a-2b56-4d3e-8020-e64e9f2645be",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:57:06Z",
+        "schema_name": "detailed_guide",
+        "title": "Work expenses for spouses accompanying employees on business trips (480: Chapter 10)",
+        "web_url": "https://www.gov.uk/guidance/work-expenses-for-spouses-accompanying-employees-on-business-trips-480-chapter-10",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/cars-and-vans-available-for-private-use-when-a-benefit-charge-is-incurred-480-chapter-11",
+        "api_url": "https://www.gov.uk/api/content/guidance/cars-and-vans-available-for-private-use-when-a-benefit-charge-is-incurred-480-chapter-11",
+        "base_path": "/guidance/cars-and-vans-available-for-private-use-when-a-benefit-charge-is-incurred-480-chapter-11",
+        "content_id": "1a452ddf-cbfd-40a6-915a-37cb1d39d65d",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:57:52Z",
+        "schema_name": "detailed_guide",
+        "title": "Cars and vans available for private use \u2013 when a benefit charge is incurred (480: Chapter 11)",
+        "web_url": "https://www.gov.uk/guidance/cars-and-vans-available-for-private-use-when-a-benefit-charge-is-incurred-480-chapter-11",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/how-to-work-out-the-benefit-of-a-company-car-480-chapter-12",
+        "api_url": "https://www.gov.uk/api/content/guidance/how-to-work-out-the-benefit-of-a-company-car-480-chapter-12",
+        "base_path": "/guidance/how-to-work-out-the-benefit-of-a-company-car-480-chapter-12",
+        "content_id": "ae1e3b95-237f-4e2c-b334-f99983fae3f3",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2021-04-15T09:14:37Z",
+        "schema_name": "detailed_guide",
+        "title": "How to work out the benefit of a company car (480: Chapter 12)",
+        "web_url": "https://www.gov.uk/guidance/how-to-work-out-the-benefit-of-a-company-car-480-chapter-12",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/taxable-fuel-provided-for-company-cars-and-vans-480-chapter-13",
+        "api_url": "https://www.gov.uk/api/content/guidance/taxable-fuel-provided-for-company-cars-and-vans-480-chapter-13",
+        "base_path": "/guidance/taxable-fuel-provided-for-company-cars-and-vans-480-chapter-13",
+        "content_id": "50ee0aff-5ecb-4e5d-bb96-b49ff92bd959",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-04-07T14:36:24Z",
+        "schema_name": "detailed_guide",
+        "title": "Taxable fuel provided for company cars and vans (480: Chapter 13)",
+        "web_url": "https://www.gov.uk/guidance/taxable-fuel-provided-for-company-cars-and-vans-480-chapter-13",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/benefit-charge-on-company-vans-available-for-private-use-480-chapter-14",
+        "api_url": "https://www.gov.uk/api/content/guidance/benefit-charge-on-company-vans-available-for-private-use-480-chapter-14",
+        "base_path": "/guidance/benefit-charge-on-company-vans-available-for-private-use-480-chapter-14",
+        "content_id": "24b5270d-591d-479c-8729-1cad4b6dec2f",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2021-05-10T13:31:31Z",
+        "schema_name": "detailed_guide",
+        "title": "Benefit charge on company vans available for private use (480: Chapter 14)",
+        "web_url": "https://www.gov.uk/guidance/benefit-charge-on-company-vans-available-for-private-use-480-chapter-14",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/use-of-company-pooled-cars-or-vans-480-chapter-15",
+        "api_url": "https://www.gov.uk/api/content/guidance/use-of-company-pooled-cars-or-vans-480-chapter-15",
+        "base_path": "/guidance/use-of-company-pooled-cars-or-vans-480-chapter-15",
+        "content_id": "0ce1bf40-1427-4c71-ad46-2454306f4500",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:58:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Use of company pooled cars or vans (480: Chapter 15)",
+        "web_url": "https://www.gov.uk/guidance/use-of-company-pooled-cars-or-vans-480-chapter-15",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/how-to-tax-mileage-payments-for-employees-480-chapter-16",
+        "api_url": "https://www.gov.uk/api/content/guidance/how-to-tax-mileage-payments-for-employees-480-chapter-16",
+        "base_path": "/guidance/how-to-tax-mileage-payments-for-employees-480-chapter-16",
+        "content_id": "d37af95d-2f3f-4acd-8a9e-8e1b0c08d756",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-04-29T10:00:02Z",
+        "schema_name": "detailed_guide",
+        "title": "How to tax mileage payments for employees (480: Chapter 16)",
+        "web_url": "https://www.gov.uk/guidance/how-to-tax-mileage-payments-for-employees-480-chapter-16",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/beneficial-loan-arrangements-480-chapter-17",
+        "api_url": "https://www.gov.uk/api/content/guidance/beneficial-loan-arrangements-480-chapter-17",
+        "base_path": "/guidance/beneficial-loan-arrangements-480-chapter-17",
+        "content_id": "9c9f8ea3-d7b8-4ec3-b6a0-647ec51da28c",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:59:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Beneficial loan arrangements (480: Chapter 17)",
+        "web_url": "https://www.gov.uk/guidance/beneficial-loan-arrangements-480-chapter-17",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/scholarships-480-chapter-18",
+        "api_url": "https://www.gov.uk/api/content/guidance/scholarships-480-chapter-18",
+        "base_path": "/guidance/scholarships-480-chapter-18",
+        "content_id": "506f4d70-68b9-4484-a726-7b067ecfb437",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T14:59:57Z",
+        "schema_name": "detailed_guide",
+        "title": "Scholarships (480: Chapter 18)",
+        "web_url": "https://www.gov.uk/guidance/scholarships-480-chapter-18",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/tax-not-deducted-from-remuneration-paid-to-directors-480-chapter-19",
+        "api_url": "https://www.gov.uk/api/content/guidance/tax-not-deducted-from-remuneration-paid-to-directors-480-chapter-19",
+        "base_path": "/guidance/tax-not-deducted-from-remuneration-paid-to-directors-480-chapter-19",
+        "content_id": "d5fd97ac-9b75-4b6b-b4c1-c1731e52b99a",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:00:16Z",
+        "schema_name": "detailed_guide",
+        "title": "Tax not deducted from remuneration paid to directors (480: Chapter 19)",
+        "web_url": "https://www.gov.uk/guidance/tax-not-deducted-from-remuneration-paid-to-directors-480-chapter-19",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/taxation-of-entertainment-expenses-480-chapter-20",
+        "api_url": "https://www.gov.uk/api/content/guidance/taxation-of-entertainment-expenses-480-chapter-20",
+        "base_path": "/guidance/taxation-of-entertainment-expenses-480-chapter-20",
+        "content_id": "c24c4d63-5567-4cc8-8cb7-93451f601ed4",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:00:28Z",
+        "schema_name": "detailed_guide",
+        "title": "Taxation of entertainment expenses (480: Chapter 20)",
+        "web_url": "https://www.gov.uk/guidance/taxation-of-entertainment-expenses-480-chapter-20",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/company-provided-living-accommodation-480-chapter-21",
+        "api_url": "https://www.gov.uk/api/content/guidance/company-provided-living-accommodation-480-chapter-21",
+        "base_path": "/guidance/company-provided-living-accommodation-480-chapter-21",
+        "content_id": "65f149c2-a481-4764-8639-8ff0245414c5",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:00:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Company provided living accommodation (480: Chapter 21)",
+        "web_url": "https://www.gov.uk/guidance/company-provided-living-accommodation-480-chapter-21",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/company-mobile-phones-480-chapter-22",
+        "api_url": "https://www.gov.uk/api/content/guidance/company-mobile-phones-480-chapter-22",
+        "base_path": "/guidance/company-mobile-phones-480-chapter-22",
+        "content_id": "d51289e0-50a4-4d0a-a5c5-6906536e754e",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:01:02Z",
+        "schema_name": "detailed_guide",
+        "title": "Company mobile phones (480: Chapter 22)",
+        "web_url": "https://www.gov.uk/guidance/company-mobile-phones-480-chapter-22",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/employment-related-securities-and-arrangements-480-chapter-23",
+        "api_url": "https://www.gov.uk/api/content/guidance/employment-related-securities-and-arrangements-480-chapter-23",
+        "base_path": "/guidance/employment-related-securities-and-arrangements-480-chapter-23",
+        "content_id": "6221ad22-3250-4376-a2a5-f40a3b82219e",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:01:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Employment related securities and arrangements (480: Chapter 23)",
+        "web_url": "https://www.gov.uk/guidance/employment-related-securities-and-arrangements-480-chapter-23",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/end-of-year-procedures-to-be-followed-by-employer-and-employee-480-chapter-24",
+        "api_url": "https://www.gov.uk/api/content/guidance/end-of-year-procedures-to-be-followed-by-employer-and-employee-480-chapter-24",
+        "base_path": "/guidance/end-of-year-procedures-to-be-followed-by-employer-and-employee-480-chapter-24",
+        "content_id": "98ecf758-7875-4cda-83ba-e36cf7a1bedd",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:01:23Z",
+        "schema_name": "detailed_guide",
+        "title": "End of year procedures to be followed by employer and employee (480: Chapter 24)",
+        "web_url": "https://www.gov.uk/guidance/end-of-year-procedures-to-be-followed-by-employer-and-employee-480-chapter-24",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/guidance-on-completion-of-forms-p11d-480-chapter-25",
+        "api_url": "https://www.gov.uk/api/content/guidance/guidance-on-completion-of-forms-p11d-480-chapter-25",
+        "base_path": "/guidance/guidance-on-completion-of-forms-p11d-480-chapter-25",
+        "content_id": "976403a6-e01a-4fc1-a37f-f5554a3aa4c0",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-03-08T15:31:33Z",
+        "schema_name": "detailed_guide",
+        "title": "Guidance on how to complete P11D forms (480: Chapter 25)",
+        "web_url": "https://www.gov.uk/guidance/guidance-on-completion-of-forms-p11d-480-chapter-25",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/remuneration-in-non-cash-form-480-chapter-26",
+        "api_url": "https://www.gov.uk/api/content/guidance/remuneration-in-non-cash-form-480-chapter-26",
+        "base_path": "/guidance/remuneration-in-non-cash-form-480-chapter-26",
+        "content_id": "8020aa0d-356f-4243-9108-5811b847b636",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:01:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Remuneration in non-cash form (480: Chapter 26)",
+        "web_url": "https://www.gov.uk/guidance/remuneration-in-non-cash-form-480-chapter-26",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/non-cash-benefits-480-chapter-27",
+        "api_url": "https://www.gov.uk/api/content/guidance/non-cash-benefits-480-chapter-27",
+        "base_path": "/guidance/non-cash-benefits-480-chapter-27",
+        "content_id": "fb286cc2-d092-41ac-9c25-36c3d4afe99a",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:01:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Non-cash benefits (480: Chapter 27)",
+        "web_url": "https://www.gov.uk/guidance/non-cash-benefits-480-chapter-27",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/company-car-benefit-examples-480-appendix-1",
+        "api_url": "https://www.gov.uk/api/content/guidance/company-car-benefit-examples-480-appendix-1",
+        "base_path": "/guidance/company-car-benefit-examples-480-appendix-1",
+        "content_id": "98596f7b-e3c6-47b6-835a-ee24e87e63ae",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2020-04-05T23:45:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Company car benefit examples (480: Appendix 1)",
+        "web_url": "https://www.gov.uk/guidance/company-car-benefit-examples-480-appendix-1",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/company-car-benefit-the-appropriate-percentage-480-appendix-2",
+        "api_url": "https://www.gov.uk/api/content/guidance/company-car-benefit-the-appropriate-percentage-480-appendix-2",
+        "base_path": "/guidance/company-car-benefit-the-appropriate-percentage-480-appendix-2",
+        "content_id": "8b10eb14-e61e-406c-98b5-08277dda8695",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-04-05T23:15:19Z",
+        "schema_name": "detailed_guide",
+        "title": "Work out the appropriate percentage for company car benefits (480: Appendix 2)",
+        "web_url": "https://www.gov.uk/guidance/company-car-benefit-the-appropriate-percentage-480-appendix-2",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/mileage-allowance-payments-480-appendix-3",
+        "api_url": "https://www.gov.uk/api/content/guidance/mileage-allowance-payments-480-appendix-3",
+        "base_path": "/guidance/mileage-allowance-payments-480-appendix-3",
+        "content_id": "1eaaa6e5-474d-4714-874b-bce247296d82",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-05-21T13:00:04Z",
+        "schema_name": "detailed_guide",
+        "title": "Mileage Allowance Payments (480: Appendix 3)",
+        "web_url": "https://www.gov.uk/guidance/mileage-allowance-payments-480-appendix-3",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/beneficial-loan-arrangements-480-appendix-4",
+        "api_url": "https://www.gov.uk/api/content/guidance/beneficial-loan-arrangements-480-appendix-4",
+        "base_path": "/guidance/beneficial-loan-arrangements-480-appendix-4",
+        "content_id": "bcff41f8-4fff-4b9b-8f06-d3e0bff95e6a",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2020-03-30T11:13:48Z",
+        "schema_name": "detailed_guide",
+        "title": "Beneficial loan arrangements (480: Appendix 4)",
+        "web_url": "https://www.gov.uk/guidance/beneficial-loan-arrangements-480-appendix-4",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/qualifying-loans-480-appendix-5",
+        "api_url": "https://www.gov.uk/api/content/guidance/qualifying-loans-480-appendix-5",
+        "base_path": "/guidance/qualifying-loans-480-appendix-5",
+        "content_id": "0c9c22cf-cc38-4999-b29a-8f0762f69d8a",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:03:54Z",
+        "schema_name": "detailed_guide",
+        "title": "Qualifying loans (480: Appendix 5)",
+        "web_url": "https://www.gov.uk/guidance/qualifying-loans-480-appendix-5",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/taxation-of-beneficial-loan-arrangements-480-appendix-6",
+        "api_url": "https://www.gov.uk/api/content/guidance/taxation-of-beneficial-loan-arrangements-480-appendix-6",
+        "base_path": "/guidance/taxation-of-beneficial-loan-arrangements-480-appendix-6",
+        "content_id": "d46c8f29-2042-4cc7-b6bd-7ca97141fd10",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:04:00Z",
+        "schema_name": "detailed_guide",
+        "title": "Taxation of beneficial loan arrangements (480: Appendix 6)",
+        "web_url": "https://www.gov.uk/guidance/taxation-of-beneficial-loan-arrangements-480-appendix-6",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/relocation-expenses-480-appendix-7",
+        "api_url": "https://www.gov.uk/api/content/guidance/relocation-expenses-480-appendix-7",
+        "base_path": "/guidance/relocation-expenses-480-appendix-7",
+        "content_id": "1d28a2f7-23f3-4047-a290-4e8874903e9e",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:04:42Z",
+        "schema_name": "detailed_guide",
+        "title": "Relocation expenses (480: Appendix 7)",
+        "web_url": "https://www.gov.uk/guidance/relocation-expenses-480-appendix-7",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/incidental-overnight-expenses-480-appendix-8",
+        "api_url": "https://www.gov.uk/api/content/guidance/incidental-overnight-expenses-480-appendix-8",
+        "base_path": "/guidance/incidental-overnight-expenses-480-appendix-8",
+        "content_id": "6c5e3590-1dfd-4419-a532-2949e070ac18",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:04:52Z",
+        "schema_name": "detailed_guide",
+        "title": "Incidental overnight expenses (480: Appendix 8)",
+        "web_url": "https://www.gov.uk/guidance/incidental-overnight-expenses-480-appendix-8",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/work-related-training-480-appendix-9",
+        "api_url": "https://www.gov.uk/api/content/guidance/work-related-training-480-appendix-9",
+        "base_path": "/guidance/work-related-training-480-appendix-9",
+        "content_id": "19ac0c11-86c3-464a-8646-1674916707bc",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:05:42Z",
+        "schema_name": "detailed_guide",
+        "title": "Work-related training (480: Appendix 9)",
+        "web_url": "https://www.gov.uk/guidance/work-related-training-480-appendix-9",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/self-assessment-expenses-and-benefits-480-appendix-10",
+        "api_url": "https://www.gov.uk/api/content/guidance/self-assessment-expenses-and-benefits-480-appendix-10",
+        "base_path": "/guidance/self-assessment-expenses-and-benefits-480-appendix-10",
+        "content_id": "ac110877-2c20-4089-990b-408601efbcfc",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-12-30T15:06:18Z",
+        "schema_name": "detailed_guide",
+        "title": "Self Assessment \u2013 expenses and benefits (480: Appendix 10)",
+        "web_url": "https://www.gov.uk/guidance/self-assessment-expenses-and-benefits-480-appendix-10",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/employer-supported-childcare-480-appendix-11",
+        "api_url": "https://www.gov.uk/api/content/guidance/employer-supported-childcare-480-appendix-11",
+        "base_path": "/guidance/employer-supported-childcare-480-appendix-11",
+        "content_id": "22b62b3f-8663-4b5f-b5ed-f9c636d03411",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-04-05T23:01:04Z",
+        "schema_name": "detailed_guide",
+        "title": "Employer Supported Childcare (480: Appendix 11)",
+        "web_url": "https://www.gov.uk/guidance/employer-supported-childcare-480-appendix-11",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/guidance/optional-remuneration-arrangements-480-appendix-12",
+        "api_url": "https://www.gov.uk/api/content/guidance/optional-remuneration-arrangements-480-appendix-12",
+        "base_path": "/guidance/optional-remuneration-arrangements-480-appendix-12",
+        "content_id": "cf6c9323-cb74-4120-946b-c64c6a8aad3d",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2020-04-01T11:12:03Z",
+        "schema_name": "detailed_guide",
+        "title": "Optional remuneration arrangements (480: Appendix 12)",
+        "web_url": "https://www.gov.uk/guidance/optional-remuneration-arrangements-480-appendix-12",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2019-to-2022-johnson-conservative-government",
+        "api_url": "https://www.gov.uk/api/content/government/2019-to-2022-johnson-conservative-government",
+        "base_path": "/government/2019-to-2022-johnson-conservative-government",
+        "content_id": "4ed901ec-c8ce-42d5-a2aa-6d7f462480df",
+        "details": {
+          "current": false,
+          "ended_on": "2022-09-06T00:00:00+00:00",
+          "started_on": "2019-07-24T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2019 to 2022 Johnson Conservative government",
+        "web_url": "https://www.gov.uk/government/2019-to-2022-johnson-conservative-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/paye",
+        "api_url": "https://www.gov.uk/api/content/money/paye",
+        "base_path": "/money/paye",
+        "content_id": "86f769e5-f0a9-4d6c-8fbc-602dd5f13ad8",
+        "details": {
+          "internal_name": "PAYE [T] (Level 3)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/business-tax",
+              "api_url": "https://www.gov.uk/api/content/money/business-tax",
+              "base_path": "/money/business-tax",
+              "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+              "details": {
+                "internal_name": "Business tax [T] (level 2, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:49Z",
+              "schema_name": "taxon",
+              "title": "Business tax",
+              "web_url": "https://www.gov.uk/money/business-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:49Z",
+        "schema_name": "taxon",
+        "title": "PAYE",
+        "web_url": "https://www.gov.uk/money/paye",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2019-12-30T15:08:00+00:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1752069751.787-10.13.21.109-2571",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "document_collection",
+  "title": "Expenses and benefits for directors and employees - a tax guide: 480",
+  "updated_at": "2026-11-09T16:05:51+00:00",
+  "withdrawn_notice": {}
+}

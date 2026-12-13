@@ -1,0 +1,354 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/find-utr-number",
+  "content_id": "500da0c5-cad1-4f1f-a00b-88c257af682c",
+  "description": "Where to find your unique tax reference (UTR) number, what to do if you've lost your UTR number, or how to apply if you do not have a UTR number.",
+  "details": {
+    "body": "<p>A Unique Taxpayer Reference (<abbr title=\"Unique Taxpayer Reference\">UTR</abbr>) is a 10-digit number that <abbr title=\"HM Revenue and Customs\">HMRC</abbr> uses to identify you or your business for tax purposes. It is sometimes called a \u2018tax reference\u2019.</p>\n\n<p>You get a <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> when you:</p>\n\n<ul>\n  <li>register for Self Assessment</li>\n  <li>set up a limited company</li>\n</ul>\n\n<p>You\u2019ll usually get your <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> by post around 15 days after you register. It takes longer if you live overseas.</p>\n\n<p>You can <a href=\"/guidance/check-when-you-can-expect-a-reply-from-hmrc\">check when you can expect a reply from <abbr title=\"HM Revenue and Customs\">HMRC</abbr></a> after you\u2019ve registered.</p>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>This guide is also available <a href=\"/dod-o-hyd-i-utr-sydd-ar-goll\">in Welsh (Cymraeg)</a>.</p>\n</div>\n\n<h2 id=\"where-to-find-your-utr\">Where to find your <abbr title=\"Unique Taxpayer Reference\">UTR</abbr>\n</h2>\n\n<p>How you find your <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> depends on your circumstances.</p>\n\n<h3 id=\"if-youre-an-individual-or-sole-trader\">If you\u2019re an individual or sole trader</h3>\n\n<p>You can find your individual <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> number:</p>\n\n<ul>\n  <li>in your <a href=\"/personal-tax-account\">Personal Tax Account</a>\n</li>\n  <li>in the <a href=\"/guidance/download-the-hmrc-app\"><abbr title=\"HM Revenue and Customs\">HMRC</abbr> app</a>\n</li>\n  <li>on previous tax returns and other documents from <abbr title=\"HM Revenue and Customs\">HMRC</abbr> (for example, notices to file a return or payment reminders)</li>\n</ul>\n\n<p>If you cannot find your <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> on any documents or online, <a href=\"/government/organisations/hm-revenue-customs/contact/self-assessment\">contact <abbr title=\"HM Revenue and Customs\">HMRC</abbr></a>.</p>\n\n<h3 id=\"if-youre-acting-on-behalf-of-an-organisation-for-example-a-company-partnership-or-trust\">If you\u2019re acting on behalf of an organisation (for example, a company, partnership or trust)</h3>\n\n<p>You can find the organisation\u2019s <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> number on previous tax returns and other documents from <abbr title=\"HM Revenue and Customs\">HMRC</abbr> (for example, notices to file a return or payment reminders).</p>\n\n<p>If you cannot find the organisation\u2019s <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> on any documents or online, <a href=\"/government/organisations/hm-revenue-customs/contact/self-assessment\">contact <abbr title=\"HM Revenue and Customs\">HMRC</abbr></a>.</p>\n\n<h3 id=\"if-you-have-a-limited-company\">If you have a limited company</h3>\n\n<p>You can <a rel=\"external\" href=\"https://www.tax.service.gov.uk/ask-for-copy-of-your-corporation-tax-utr\">request your Corporation Tax <abbr title=\"Unique Taxpayer Reference\">UTR</abbr> online</a>. <abbr title=\"HM Revenue and Customs\">HMRC</abbr> will send it to the business address that\u2019s registered with Companies House.</p>\n\n<h2 id=\"get-support-to-grow-your-business\">Get support to grow your business</h2>\n\n<p><a rel=\"external\" href=\"https://www.business.gov.uk\">Find local advice and free support for your business on business.gov.uk</a>.</p>\n\n",
+    "external_related_links": []
+  },
+  "document_type": "answer",
+  "first_published_at": "2016-06-10T08:37:55+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/find-utr-number",
+        "api_url": "https://www.gov.uk/api/content/find-utr-number",
+        "base_path": "/find-utr-number",
+        "content_id": "500da0c5-cad1-4f1f-a00b-88c257af682c",
+        "document_type": "answer",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2017-01-16T15:00:46Z",
+        "schema_name": "answer",
+        "title": "Find your UTR number",
+        "web_url": "https://www.gov.uk/find-utr-number",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/self-employment-detailed-information",
+        "api_url": "https://www.gov.uk/api/content/government/collections/self-employment-detailed-information",
+        "base_path": "/government/collections/self-employment-detailed-information",
+        "content_id": "e328a8b7-7f27-47e0-bdfd-e3d72dcdc85f",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/find-utr-number",
+              "api_url": "https://www.gov.uk/api/content/find-utr-number",
+              "base_path": "/find-utr-number",
+              "content_id": "500da0c5-cad1-4f1f-a00b-88c257af682c",
+              "document_type": "answer",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2017-01-16T15:00:46Z",
+              "schema_name": "answer",
+              "title": "Find your UTR number",
+              "web_url": "https://www.gov.uk/find-utr-number",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-02-12T00:00:00Z",
+        "schema_name": "document_collection",
+        "title": "Self-employment: detailed information",
+        "web_url": "https://www.gov.uk/government/collections/self-employment-detailed-information",
+        "withdrawn": false
+      }
+    ],
+    "mainstream_browse_pages": [
+      {
+        "api_path": "/api/content/browse/tax/self-assessment",
+        "api_url": "https://www.gov.uk/api/content/browse/tax/self-assessment",
+        "base_path": "/browse/tax/self-assessment",
+        "content_id": "fecdc8c8-4006-4f8e-95d5-fe40ca49c7a8",
+        "description": "Includes filing, deadlines, pay and tax records",
+        "document_type": "mainstream_browse_page",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-08-05T16:48:00Z",
+        "schema_name": "mainstream_browse_page",
+        "title": "Self Assessment",
+        "web_url": "https://www.gov.uk/browse/tax/self-assessment",
+        "withdrawn": false
+      }
+    ],
+    "ordered_related_items": [
+      {
+        "api_path": "/api/content/limited-company-formation",
+        "api_url": "https://www.gov.uk/api/content/limited-company-formation",
+        "base_path": "/limited-company-formation",
+        "content_id": "e302f576-db9c-4a7f-8693-52c9949fc670",
+        "document_type": "guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-02-03T14:30:48Z",
+        "schema_name": "guide",
+        "title": "Set up a private limited company",
+        "web_url": "https://www.gov.uk/limited-company-formation",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "parent": [
+      {
+        "api_path": "/api/content/browse/tax/self-assessment",
+        "api_url": "https://www.gov.uk/api/content/browse/tax/self-assessment",
+        "base_path": "/browse/tax/self-assessment",
+        "content_id": "fecdc8c8-4006-4f8e-95d5-fe40ca49c7a8",
+        "description": "Includes filing, deadlines, pay and tax records",
+        "document_type": "mainstream_browse_page",
+        "links": {
+          "parent": [
+            {
+              "api_path": "/api/content/browse/tax",
+              "api_url": "https://www.gov.uk/api/content/browse/tax",
+              "base_path": "/browse/tax",
+              "content_id": "71255733-af6c-4887-9991-9b288d8d431f",
+              "description": "Includes debt and Self Assessment",
+              "document_type": "mainstream_browse_page",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2021-04-27T12:24:51Z",
+              "schema_name": "mainstream_browse_page",
+              "title": "Money and tax",
+              "web_url": "https://www.gov.uk/browse/tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-08-05T16:48:00Z",
+        "schema_name": "mainstream_browse_page",
+        "title": "Self Assessment",
+        "web_url": "https://www.gov.uk/browse/tax/self-assessment",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "OT1056",
+        "api_path": "/api/content/government/organisations/government-digital-service",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/government-digital-service",
+        "base_path": "/government/organisations/government-digital-service",
+        "content_id": "af07d5a5-df63-4ddc-9383-6a666845ebe9",
+        "details": {
+          "acronym": "GDS",
+          "brand": "government-digital-service",
+          "default_news_image": null,
+          "logo": {
+            "crest": "gds",
+            "formatted_title": "Government<br/>Digital Service"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Government Digital Service",
+        "web_url": "https://www.gov.uk/government/organisations/government-digital-service",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/self-assessment",
+        "api_url": "https://www.gov.uk/api/content/money/self-assessment",
+        "base_path": "/money/self-assessment",
+        "content_id": "edb9b4a6-b804-4348-beee-81827c86bf0b",
+        "details": {
+          "internal_name": "Self Assessment [T] (level 2)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/personal-tax",
+              "api_url": "https://www.gov.uk/api/content/money/personal-tax",
+              "base_path": "/money/personal-tax",
+              "content_id": "a5c88a77-03ba-4100-bd33-7ee2ce602dc8",
+              "details": {
+                "internal_name": "Personal tax [T]",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:54Z",
+              "schema_name": "taxon",
+              "title": "Personal tax",
+              "web_url": "https://www.gov.uk/money/personal-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:55Z",
+        "schema_name": "taxon",
+        "title": "Self Assessment",
+        "web_url": "https://www.gov.uk/money/self-assessment",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/employment/self-employed",
+        "api_url": "https://www.gov.uk/api/content/employment/self-employed",
+        "base_path": "/employment/self-employed",
+        "content_id": "24e91c04-21cb-479a-8f23-df0eaab31788",
+        "description": "List of information about Self-employment.",
+        "details": {
+          "internal_name": "Self-employment [T]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/work",
+              "api_url": "https://www.gov.uk/api/content/work",
+              "base_path": "/work",
+              "content_id": "d0f1e5a3-c8f4-4780-8678-994f19104b21",
+              "description": "",
+              "details": {
+                "internal_name": "Work",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": true
+              },
+              "document_type": "taxon",
+              "links": {
+                "root_taxon": [
+                  {
+                    "api_path": "/api/content/",
+                    "api_url": "https://www.gov.uk/api/content/",
+                    "base_path": "/",
+                    "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                    "document_type": "homepage",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-02-18T13:00:23Z",
+                    "schema_name": "homepage",
+                    "title": "GOV.UK homepage",
+                    "web_url": "https://www.gov.uk/",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-16T20:33:40Z",
+              "schema_name": "taxon",
+              "title": "Work",
+              "web_url": "https://www.gov.uk/work",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-08-22T11:08:22Z",
+        "schema_name": "taxon",
+        "title": "Self-employment",
+        "web_url": "https://www.gov.uk/employment/self-employed",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2017-01-16T15:00:46+00:00",
+  "publishing_app": "publisher",
+  "publishing_request_id": "21-1795098452.397-10.13.22.19-2838",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "answer",
+  "title": "Find your UTR number",
+  "updated_at": "2026-11-19T14:27:32+00:00",
+  "withdrawn_notice": {}
+}

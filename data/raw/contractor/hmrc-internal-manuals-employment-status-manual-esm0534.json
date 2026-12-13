@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0534",
+  "content_id": "94a72d0e-0175-5bcd-bb56-867bc3fbafc6",
+  "description": "",
+  "details": {
+    "body": "\n<p>In any case where substitution is at issue, it is particularly important to bear in mind that the obligation to provide a substitute must be genuine. Always consider whether the obligation is genuine where other factors (for example, membership of the employer\u2019s pension scheme, payment of sick pay, etc) or a dispassionate consideration of the engager\u2019s requirements and the nature of the work simply do not fit with such an obligation.</p>\n\n<p>Similar considerations apply where there is a right, not an obligation, to send a substitute. However, the weight to be given to such a right will depend on the particular facts of eachcase.</p>\n\n<p>Where the worker may only suggest a substitute, there is of course no right to send a substitute. As Park J. said in his judgment in the case of Usetech Ltd v Young [2004] EWHC 2248 (Ch) \u2013</p>\n\n<blockquote>\n  <p>\u2018Of course if, in the events that happened he became unable to provide his services under the assumed direct contract between himself and ABB (for example because of illness), he might have drawn on his contacts to suggest to ABB a possible replacement for himself. Mr Hunter of ABB said that the company would have given some weight to Mr Hood\u2019s suggestion. That however is a far cry from the direct contract between Mr Hood and ABB containing an express provision which conferred on him an entitlement to substitute someone else for himself, subject only to the substitute having the required skills.\u2019</p>\n</blockquote>\n\n<p>This factor does not necessarily work the other way. Where a worker has to undertake the work personally that does not mean the worker must be an employee. There are many examples (for example, in the professional field) where self-employed individuals have to undertake the work they have agreed themselves. The lack of a right to provide a substitute may be a pointer to employment but it is certainly not conclusive on its own.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0534"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:28+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0534",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0534",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0534",
+        "content_id": "94a72d0e-0175-5bcd-bb56-867bc3fbafc6",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: the obligation/right to send  a substitute must be genuine",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0534",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "25287-1638808615.376-10.13.3.253-2699",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: the obligation/right to send  a substitute must be genuine",
+  "updated_at": "2026-09-30T10:13:42+01:00",
+  "withdrawn_notice": {}
+}

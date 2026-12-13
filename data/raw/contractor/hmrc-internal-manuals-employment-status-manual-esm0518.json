@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0518",
+  "content_id": "d5b0c18f-d6a6-51c9-9179-4cb365b8652d",
+  "description": "",
+  "details": {
+    "body": "<p>When reviewing the status of an individual you should always consider the right of the engager to exert control.  It is the right of control, not whether the engager chooses to exercise that right, which is important.  In many cases, particularly where the work in question involves the use of an individual with specialist skills or knowledge, there may be little evidence of the engager exercising control.  The key question is&nbsp;<span>whether there is a sufficient framework which\nallows the engager to exercise control over the worker? [Montgomery v Johnson\nUnderwood Ltd [2001] EWCA Civ 318 at para 19 and PGMOL [2024] UKSC 29 at para\n66].</span></p>\n<p><span>It is not necessary for an engager to have a\ncontractual right to retain control over, or intervene in, every aspect of the\nperformance of all aspects of an engagement for a sufficient framework of\ncontrol to be present. An employers right of intervention can be\nimplied rather than an express term in the contract.</span></p>\n<p>Whilst a high level of control is a strong pointer towards employment, it may not be conclusive on its own and should be considered in the light of all the relevant factors and the overall picture.  On the other hand, if there is no right of control whatsoever under a particular contract, it cannot be a contract of service for tax and NICs purposes.  It should be noted that the right of control may be explicitly set out in the contract or merely implied.</p>\n<p>It should also be noted that where a right of control exists, that right may not be exercised directly by the engager.  The right may have been delegated to a third party such as a customer\u2019s representative e.g. site foreman, project manager, office manager etc. HMRC had previously relied on the case of Global Plant Ltd v Secretary of State for Social Services [1971] 1 QB 739, as authority that where the engager had delegated control to his/her client/customer then this would not have been regarded as a negation of the engager\u2019s own right of control over the worker.</p>\n<p>In the case HMRC v Philip John Wright [2007] EWHC 526 (Ch), paragraph 20, the High Court did not believe the Global Plant case set down any principle in this respect and moreover the Judge believed the law had moved on, and, in referring to the case of Bunce v Postworth Limited [2005] IRLR 557, he did not regard the fact that the workers were told what to do by, for example, a site foreman, amounted to control by the engager.</p>\n<p>There is still likely to be evidence of residual control being exercised over the worker by the engager. For example, it is likely that the engager will give instructions to the worker in relation to liaising with and following instructions from the client or main contractor or their representatives in relation to carrying out the work You should establish what the workers are told, and or instructed to do in this respect and by whom. You need to establish what control is retained by the engager and who ultimately has control over the workers.  You should, under normal fact-finding/evidence gathering, obtain copies of any relevant documentation to establish if they contain any requirement for the worker(s) to follow instructions or guidance in relation to carrying out the job e.g. method statements, company handbooks/procedures, working practices, contractual documents.</p>\n<p><br /></p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0518"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:52+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0518",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0518",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0518",
+        "content_id": "d5b0c18f-d6a6-51c9-9179-4cb365b8652d",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: right of control",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0518",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21-1738850775.159-10.13.21.183-4300",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: right of control",
+  "updated_at": "2026-09-30T10:30:51+01:00",
+  "withdrawn_notice": {}
+}

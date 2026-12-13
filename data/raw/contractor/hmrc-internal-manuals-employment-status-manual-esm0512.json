@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0512",
+  "content_id": "05294cf0-3e2b-53fb-8506-c2dc6bb23906",
+  "description": "",
+  "details": {
+    "body": "<p>Where there are differences between what happens in practice and the written contractual terms you will need to establish the reasons to decide the effect on status. If they are because of an agreed variation or the term is a sham (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0510\">ESM0510</a>) what happens in practice will be important. If it is because the particular term has not been enforced, it is the contractual terms that will be important. Again, some examples illustrate the point.</p>\n\n<p>Example 1</p>\n\n<p>The written contractual term says that the engager will exercise control over how the worker carries out the work. In practice, the engager knows the worker can work without any supervision and he never needs - and does not - tell him how to do the work. Both parties agree however that the engager has the right to exercise this sort of control if he wants or needs to but the right has not been exercised. The contractual term is valid and governs the relationship but is ignored in practice.</p>\n\n<p>Example 2</p>\n\n<p>The written contract states the worker will be paid \u00a31,000 to plaster three houses - the work to be completed during February 2000. In practice, the worker undertakes other work for the engager during February 2000 and is paid \u00a3300 per week.</p>\n\n<p>The facts show that the original contract was not honoured because the houses were not ready for plastering. As an alternative the worker and engager agreed other work for a weekly wage. This is either an agreed variation to the contract or a new contract and it is what happens in practice that reflects the reality of the situation. But there is no suggestion that the contractual term was a \u2018sham\u2019.</p>\n\n<p>Example 3</p>\n\n<p>The written contract states that a welder will provide all the equipment needed at his own cost. In practice, whilst the welder supplies some hand tools, all the expensive and specialist welding equipment used is supplied by the engager at no cost to the worker.</p>\n\n<p>When questioned, the engager and worker agree that the intention had always been that the equipment would be supplied by the engager. They had signed the contract as they had been told it was a \u2018standard contract\u2019 that guaranteed self-employed status. The contractual term is a sham and what happened in practice represents the true agreement, which may or may not be a contract of service depending on the other factors in the case.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0512"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:39+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0512",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0512",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0512",
+        "content_id": "05294cf0-3e2b-53fb-8506-c2dc6bb23906",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-03-07T10:14:34Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: Contracts - establishing the reasons for differences",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0512",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-03-07T10:14:34+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "7503-1646648090.419-10.13.1.155-3215",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: Contracts - establishing the reasons for differences",
+  "updated_at": "2026-09-30T09:53:12+01:00",
+  "withdrawn_notice": {}
+}

@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0140",
+  "content_id": "04c39987-514c-520a-81ca-a4741e66712e",
+  "description": "",
+  "details": {
+    "body": "<h2 id=\"advice-and-submissions-to-the-ipd-technical-status-team\">Advice and Submissions to the IPD Technical Status Team</h2>\n\n<p>IPD Status Technical Team has responsibility for providing technical advice on status, Check Employment Status for Tax tool (CEST), agency legislation, IR35, and Managed Service Company (\u201cMSC\u201d) issues.</p>\n\n<p>It is important that before issuing formal assessments/ appealable decisions you send the following types of cases to the IPD Status Technical Team following your local referral process</p>\n\n<ul>\n  <li>any case where HMRC is contending for self-employment - preliminary fact finding should proceed as normal, see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0502\">ESM0502</a>.</li>\n  <li>where local processes have been exhausted and further advice is required</li>\n</ul>\n\n<p>Before you make a formal submission, you need to establish all the relevant facts about the issue. A fact is something that is known or proved to be true.</p>\n\n<p>(This content has been withheld because of exemptions in the Freedom of Information Act 2000)</p>\n\n<p>(This content has been withheld because of exemptions in the Freedom of Information Act 2000)</p>\n\n<ul>\n  <li>(This content has been withheld because of exemptions in the Freedom of Information Act 2000)</li>\n  <li>(This content has been withheld because of exemptions in the Freedom of Information Act 2000)</li>\n</ul>\n\n<p>(This content has been withheld because of exemptions in the Freedom of Information Act 2000)</p>\n\n<p>General enquiries</p>\n\n<p>For wider issues the IPD Technical Team pages offer further advice and contact information.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0100",
+        "section_id": "ESM0100"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0140"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2022-07-05T08:34:37+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0140",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0140",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0140",
+        "content_id": "04c39987-514c-520a-81ca-a4741e66712e",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-07-05T07:36:26Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "When and how to seek advice from IPD Technical (Status Team)",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0140",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-07-05T08:36:26+01:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "21344-1657006599.990-10.13.2.231-2328",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "When and how to seek advice from IPD Technical (Status Team)",
+  "updated_at": "2026-09-30T09:53:05+01:00",
+  "withdrawn_notice": {}
+}

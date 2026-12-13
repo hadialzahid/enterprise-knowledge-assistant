@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0531",
+  "content_id": "add6cfaa-fb16-5f40-b9eb-e8ca74422dba",
+  "description": "",
+  "details": {
+    "body": "\n<p>An employment exists where there is a contract of service. Past case law shows that, for there to be a contract of service, the worker must be required to carry out, at least some of, the work personally. For example, in a 1967 High Court decision - Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7030\">ESM7030</a>), MacKenna J said</p>\n\n<blockquote>\n  <p>\u2019The servant must be obliged to provide his own work and skill. Freedom to do a job either by one\u2019s own hands or by another\u2019s is inconsistent with a contract of service, though a limited or occasional power of delegation may not be.\u2019</p>\n</blockquote>\n\n<p>The first sentence of the above passage (that is, without the qualification in the second sentence) has been quoted with approval in later decisions in the Court of Appeal.</p>\n\n<p>If an individual undertakes to perform a task and is free to hire someone else to do it for him or her, or to get someone else to provide substantial help, it is most unlikely that that individual will be an employee. As Lord Fraser said in the Privy Council Appeal of Australian Mutual Provident Society v Chaplin and Another (1978) 18 Australian Law Reports 385</p>\n\n<blockquote>\n  <p>\u2019\u2026..power of unlimited delegation is almost conclusive against the contract being a contract of service.\u2019</p>\n</blockquote>\n\n<p>In the 2004 case of Usetech Ltd v Young [2004] EWHC 2248 (Ch) (see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm7270\">ESM7270</a>), Park J. reviewed most of the recent case law on the subject of personal service and substitution and summarised the position as follows:</p>\n\n<blockquote>\n  <p>\u2018As it seems to me the present state of the law is that whether a relationship is an employment or not requires an evaluation of all the circumstances. In the words of Hart J in Synaptek Ltd v Young, the context is one \u2018where the answer to be given depends on the relative weight to be given to a number of potentially conflicting indicia\u2019. The presence of a substitution clause is an indicium which points to self-employment, and if the clause is as far-reaching as the one in Tanton it may be determinative by itself.\u2019</p>\n</blockquote>\n\n<p>The range of possible substitution provisions is extensive and later sections cover the subject in more detail.</p>\n\n<p>However, there are two provisos</p>\n\n<ul>\n  <li>the obligation or right to provide a substitute must be genuine</li>\n  <li>the worker must engage and pay the substitute. Where a worker merely recommends another worker whom the engager takes on this is not what is meant by the original worker providing a substitute. It is no different from, say, an employed barman being unable to cover a shift suggesting someone else who may be able to cover.</li>\n</ul>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0531"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:21+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0531",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0531",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0531",
+        "content_id": "add6cfaa-fb16-5f40-b9eb-e8ca74422dba",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: the requirement for  personal service",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0531",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "4752-1638808597.300-10.13.3.253-3557",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: the requirement for  personal service",
+  "updated_at": "2026-09-30T10:16:12+01:00",
+  "withdrawn_notice": {}
+}

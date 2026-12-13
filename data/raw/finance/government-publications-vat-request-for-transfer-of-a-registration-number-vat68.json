@@ -1,0 +1,352 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+  "content_id": "602dd848-7631-11e4-a3cb-005056011aef",
+  "description": "You can ask HMRC to transfer the VAT registration of a company that's changing ownership by completing VAT registration and form VAT68.",
+  "details": {
+    "attachments": [
+      {
+        "accessible": false,
+        "alternative_format_contact_email": "different.format@hmrc.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "6a55f456c3d64d94cacab91b",
+            "filename": "VAT68.pdf"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "application/pdf",
+        "file_size": 144316,
+        "filename": "VAT68.pdf",
+        "hoc_paper_number": "",
+        "id": "9393166",
+        "isbn": "",
+        "locale": "en",
+        "number_of_pages": 4,
+        "title": "Request for transfer of a registration number (VAT68)",
+        "unique_reference": "VAT68",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/6a55f456c3d64d94cacab91b/VAT68.pdf"
+      }
+    ],
+    "body": "<div class=\"govspeak\"><p>You can request transfer of  a VAT registration number if you\u2019re:</p>\n\n<ul>\n  <li>taking over a company and wish to use the previous owner\u2019s VAT registration number</li>\n  <li>changing the status of your business (for example, from sole proprietor to limited company)</li>\n</ul>\n\n<p>You can ask HMRC to transfer the VAT registration of a company changing ownership by completing both:</p>\n\n<ul>\n  <li>an <a href=\"https://www.gov.uk/register-for-vat/how-register-for-vat\">application for VAT registration</a>\n</li>\n  <li>form VAT68</li>\n</ul>\n\n<h2 id=\"where-to-send-the-form\">Where to send the form</h2>\n\n<p>You can send completed VAT68 forms:</p>\n\n<ul>\n  <li>by email to\u00a0<a href=\"mailto:btc.changeoflegalentity@hmrc.gov.uk\">btc.changeoflegalentity@hmrc.gov.uk</a>,\u00a0using the VAT registration service (VRS)  number as the subject heading</li>\n  <li>to the postal address on the form</li>\n</ul>\n</div>",
+    "change_history": [
+      {
+        "note": "The VAT68 form has been updated.",
+        "public_timestamp": "2026-07-14T13:58:26Z"
+      },
+      {
+        "note": "The 'Where to send the form' section has been updated with a new email address.",
+        "public_timestamp": "2025-07-07T12:26:22Z"
+      },
+      {
+        "note": "Information added to confirm an application for  VAT registration should be completed. ",
+        "public_timestamp": "2025-05-15T11:31:24Z"
+      },
+      {
+        "note": "The VAT68 form has been updated with a new return address.",
+        "public_timestamp": "2021-06-22T12:52:13Z"
+      },
+      {
+        "note": "Added translation",
+        "public_timestamp": "2014-04-03T23:00:00Z"
+      }
+    ],
+    "document_type_label": "Form",
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "featured_attachments": [
+      "9393166"
+    ],
+    "first_public_at": "2014-04-04T00:00:00.000+01:00",
+    "political": false,
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "form",
+  "first_published_at": "2014-04-04T00:00:00+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/government/publications/vat-request-for-transfer-of-a-registration-number-vat68.cy",
+        "api_url": "https://www.gov.uk/api/content/government/publications/vat-request-for-transfer-of-a-registration-number-vat68.cy",
+        "base_path": "/government/publications/vat-request-for-transfer-of-a-registration-number-vat68.cy",
+        "content_id": "602dd848-7631-11e4-a3cb-005056011aef",
+        "document_type": "form",
+        "links": {},
+        "locale": "cy",
+        "public_updated_at": "2026-07-14T13:58:26Z",
+        "schema_name": "publication",
+        "title": "Gwneud cais am drosglwyddo rhif cofrestru TAW",
+        "web_url": "https://www.gov.uk/government/publications/vat-request-for-transfer-of-a-registration-number-vat68.cy",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+        "api_url": "https://www.gov.uk/api/content/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+        "base_path": "/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+        "content_id": "602dd848-7631-11e4-a3cb-005056011aef",
+        "document_type": "form",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-07-14T13:58:26Z",
+        "schema_name": "publication",
+        "title": "Request transfer of a VAT registration number",
+        "web_url": "https://www.gov.uk/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/vat-forms",
+        "api_url": "https://www.gov.uk/api/content/government/collections/vat-forms",
+        "base_path": "/government/collections/vat-forms",
+        "content_id": "601d1b5b-7631-11e4-a3cb-005056011aef",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+              "api_url": "https://www.gov.uk/api/content/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+              "base_path": "/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+              "content_id": "602dd848-7631-11e4-a3cb-005056011aef",
+              "document_type": "form",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2026-07-14T13:58:26Z",
+              "schema_name": "publication",
+              "title": "Request transfer of a VAT registration number",
+              "web_url": "https://www.gov.uk/government/publications/vat-request-for-transfer-of-a-registration-number-vat68",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2007-01-01T00:00:00Z",
+        "schema_name": "document_collection",
+        "title": "VAT forms",
+        "web_url": "https://www.gov.uk/government/collections/vat-forms",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "api_url": "https://www.gov.uk/api/content/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "base_path": "/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "content_id": "591c83aa-3b74-437d-a342-612bddd97572",
+        "details": {
+          "current": false,
+          "ended_on": "2015-05-08T00:00:00+00:00",
+          "started_on": "2010-05-12T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2010 to 2015 Conservative and Liberal Democrat coalition government",
+        "web_url": "https://www.gov.uk/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/vat",
+        "api_url": "https://www.gov.uk/api/content/money/vat",
+        "base_path": "/money/vat",
+        "content_id": "e04c9a5c-88e8-46e5-91d9-add405e098fb",
+        "details": {
+          "internal_name": "VAT [T] (level 3, money)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/business-tax",
+              "api_url": "https://www.gov.uk/api/content/money/business-tax",
+              "base_path": "/money/business-tax",
+              "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+              "details": {
+                "internal_name": "Business tax [T] (level 2, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:49Z",
+              "schema_name": "taxon",
+              "title": "Business tax",
+              "web_url": "https://www.gov.uk/money/business-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "VAT",
+        "web_url": "https://www.gov.uk/money/vat",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2026-07-14T14:58:26+01:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1784037506.518-10.13.20.148-2417",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "publication",
+  "title": "Request transfer of a VAT registration number",
+  "updated_at": "2026-12-02T11:14:50+00:00",
+  "withdrawn_notice": {}
+}

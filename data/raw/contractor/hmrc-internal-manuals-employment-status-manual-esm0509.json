@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0509",
+  "content_id": "55f164eb-6403-5529-bfb0-9742c0ac2f78",
+  "description": "",
+  "details": {
+    "body": "<p>Where there is doubt about the bona fides or comprehensiveness of a written contract then you need challenge its terms.</p>\n\n<p>It is important to recognise that demonstrating a contract is a sham can be extremely difficult. In such cases the onus is on you to prove sham. Where there is no reason to doubt the terms of a signed contract, you should decide status in the normal way (for draft or hypothetical contracts see <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0112\">ESM0112</a>). However, where there is doubt about whether the written contractual terms are genuine then</p>\n\n<ul>\n  <li>If the matter has arisen during an employer compliance review the full facts should be established to arrive at the correct status.</li>\n  <li>If you are asked by the engager or worker for advice on status and</li>\n</ul>\n\n<blockquote>\n  <ul>\n    <li>you have serious doubts about the bona fides or comprehensiveness of a written contract, the full facts should be established to arrive at the correct status</li>\n    <li>you have doubts but they are not major and, taken at face value, the written terms suggest the contract is a contract for services (self-employment), you may say so but should add the following sentence to your letter when giving advice</li>\n  </ul>\n</blockquote>\n\n<p>\u2018My view assumes the written terms reflect the true arrangements and, as part of its normal compliance activities, the Revenue reserves the right to check that the working arrangements are as set out in the contract.\u2019</p>\n\n<p><a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0510\">ESM0510</a> onwards gives guidance on what to look for when considering whether the terms of a contract are genuine.</p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0509"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:19:33+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0509",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0509",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0509",
+        "content_id": "55f164eb-6403-5529-bfb0-9742c0ac2f78",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2022-03-07T10:11:32Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: contracts - are the terms genuine?",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0509",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2022-03-07T10:11:32+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "7504-1646647905.819-10.13.2.245-2395",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: contracts - are the terms genuine?",
+  "updated_at": "2026-09-30T10:03:02+01:00",
+  "withdrawn_notice": {}
+}

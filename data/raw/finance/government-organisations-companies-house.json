@@ -1,0 +1,2386 @@
+{
+  "analytics_identifier": "EA26",
+  "base_path": "/government/organisations/companies-house",
+  "content_id": "c36bd301-d0c5-4492-86ad-ee7843b8383b",
+  "description": "We incorporate and dissolve limited companies. We register company information and make it available to the public. Companies House is an executive agency, sponsored by the Department for Business, Innovation, Science and Trade .",
+  "details": {
+    "acronym": "Companies House",
+    "alternative_format_contact_email": "enquiries@companieshouse.gov.uk",
+    "body": "<div class=\"govspeak\"><p>We incorporate and dissolve limited companies. We register company information and make it available to the public.</p>\n\n<p><abbr title=\"Companies House\">Companies House</abbr> is an executive agency, sponsored by the <a class=\"brand__color\" href=\"/government/organisations/department-for-business-innovation-science-and-trade\">Department for Business, Innovation, Science and Trade</a>.</p>\n</div>",
+    "brand": "department-for-business-trade",
+    "default_news_image": {
+      "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5a37db3840f0b649cfaf7c43/s960_Companies_House_Building.GOV_lighter.jpg",
+      "url": "https://assets.publishing.service.gov.uk/media/5a37db38e5274a7908e35305/s300_Companies_House_Building.GOV_lighter.jpg"
+    },
+    "foi_exempt": false,
+    "logo": {
+      "crest": "single-identity",
+      "formatted_title": "Companies House"
+    },
+    "ordered_corporate_information_pages": [
+      {
+        "href": "https://www.data.gov.uk/dataset/a4c8ea1b-4708-423b-84dc-e28b4cd868c6/organogram-of-staff-roles-salaries",
+        "title": "Our organisation chart"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/accessible-documents-policy",
+        "title": "Accessible documents policy"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/complaints-procedure",
+        "title": "Complaints procedure"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/equality-and-diversity",
+        "title": "Equality and diversity"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/media-enquiries",
+        "title": "Media enquiries"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/access-and-opening",
+        "title": "Office access and opening times"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/our-governance",
+        "title": "Our governance"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/research",
+        "title": "Research at Companies House"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/statistics",
+        "title": "Statistics at Companies House"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/procurement",
+        "title": "Procurement at Companies House"
+      },
+      {
+        "href": "/government/organisations/companies-house/about/recruitment",
+        "title": "Working for Companies House"
+      },
+      {
+        "href": "https://www.linkedin.com/company/companies-house/jobs/",
+        "title": "Jobs"
+      }
+    ],
+    "ordered_featured_documents": [
+      {
+        "document_type": "Detailed guide",
+        "href": "/guidance/verify-your-identity-for-companies-house",
+        "image": {
+          "alt_text": "",
+          "high_resolution_url": "https://assets.publishing.service.gov.uk/media/68777d862bad77c3dae4dc44/s712_IDV_news_story.png",
+          "medium_resolution_url": "https://assets.publishing.service.gov.uk/media/68777d86760bf6cedaf5bcce/s465_IDV_news_story.png",
+          "url": "https://assets.publishing.service.gov.uk/media/68777d862bad77c3dae4dc43/IDV_news_story.png"
+        },
+        "public_updated_at": "2026-12-07T13:29:35.000+00:00",
+        "summary": "<div class=\"govspeak\"><p>Use this service to verify your identity for Companies House.</p>\n</div>",
+        "title": "Verify your identity for Companies House"
+      },
+      {
+        "document_type": "Campaign",
+        "href": "https://changestoukcompanylaw.campaign.gov.uk/getting-help-with-identity-verification/",
+        "image": {
+          "alt_text": "",
+          "high_resolution_url": "https://assets.publishing.service.gov.uk/media/691ca19ae39a085bda43ef2f/s712_Verify_960_x_640.png",
+          "medium_resolution_url": "https://assets.publishing.service.gov.uk/media/691ca19ad140bbbaa59a29c3/s465_Verify_960_x_640.png",
+          "url": "https://assets.publishing.service.gov.uk/media/691ca19ad140bbbaa59a29c4/Verify_960_x_640.png"
+        },
+        "public_updated_at": null,
+        "summary": "<div class=\"govspeak\"><p>Tips to help you verify your identity.</p>\n</div>",
+        "title": "Getting help with identity verification"
+      },
+      {
+        "document_type": "Campaign",
+        "href": "https://changestoukcompanylaw.campaign.gov.uk/changes-to-accounts/",
+        "image": {
+          "alt_text": "",
+          "high_resolution_url": "https://assets.publishing.service.gov.uk/media/6afde78a60771543f4a44f31/s712_GOV.UK_news_story_-_960x640.png",
+          "medium_resolution_url": "https://assets.publishing.service.gov.uk/media/6afde78adf17de35d3a44f1a/s465_GOV.UK_news_story_-_960x640.png",
+          "url": "https://assets.publishing.service.gov.uk/media/6afde78bf24e0dfc46aa8048/GOV.UK_news_story_-_960x640.png"
+        },
+        "public_updated_at": null,
+        "summary": "<div class=\"govspeak\"><p>Changes to accounts filing will be introduced in April 2028.</p>\n</div>",
+        "title": "Changes to accounts"
+      },
+      {
+        "document_type": "Service",
+        "href": "https://find-and-update.company-information.service.gov.uk/efs-submission/start",
+        "image": {
+          "alt_text": "",
+          "high_resolution_url": "https://assets.publishing.service.gov.uk/media/62d9623de90e071e7f6f7216/s712_Upload.png",
+          "medium_resolution_url": "https://assets.publishing.service.gov.uk/media/62d9623d8fa8f50bfe0edd7f/s465_Upload.png",
+          "url": "https://assets.publishing.service.gov.uk/media/62d9623dd3bf7f28661f09ed/Upload.png"
+        },
+        "public_updated_at": null,
+        "summary": "<div class=\"govspeak\"><p>Use this service to file certain documents online instead of posting a paper form.</p>\n</div>",
+        "title": "Upload a document to Companies House"
+      },
+      {
+        "document_type": "Campaign",
+        "href": "https://changestoukcompanylaw.campaign.gov.uk/",
+        "image": {
+          "alt_text": "",
+          "high_resolution_url": "https://assets.publishing.service.gov.uk/media/66f29f6486ba7c46c40c6e82/s712_ecct.jpg",
+          "medium_resolution_url": "https://assets.publishing.service.gov.uk/media/66f29f647da73f171776408e/s465_ecct.jpg",
+          "url": "https://assets.publishing.service.gov.uk/media/66f29f6486ba7c46c40c6e84/ecct.jpg"
+        },
+        "public_updated_at": null,
+        "summary": "<div class=\"govspeak\"><p>Find out what\u2019s changing for you and your company, so you can take action at the right time.</p>\n</div>",
+        "title": "Changes to UK company law"
+      },
+      {
+        "document_type": "News story",
+        "href": "/government/news/companies-house-and-intellectual-property-office-ipo-join-forces-to-warn-about-unsolicited-payment-requests",
+        "image": {
+          "alt_text": "",
+          "high_resolution_url": "https://assets.publishing.service.gov.uk/media/6a1027e60026f30a6d421c88/s712_IPO-collab-newsstory.png",
+          "medium_resolution_url": "https://assets.publishing.service.gov.uk/media/6a1027e60a1a96d9418d27d1/s465_IPO-collab-newsstory.png",
+          "url": "https://assets.publishing.service.gov.uk/media/6a1027e69819be865f421c7b/IPO-collab-newsstory.png"
+        },
+        "public_updated_at": "2026-05-21T10:00:01.000+01:00",
+        "summary": "<div class=\"govspeak\"><p>Companies House and IPO warn businesses about unsolicited payment requests and how to identify them.</p>\n</div>",
+        "title": "Companies House and Intellectual Property Office (IPO) join forces to warn about unsolicited payment requests"
+      }
+    ],
+    "ordered_featured_links": [
+      {
+        "href": "https://www.gov.uk/get-information-about-a-company",
+        "title": "Find company information"
+      },
+      {
+        "href": "https://www.gov.uk/file-your-company-annual-accounts",
+        "title": "File your company accounts"
+      },
+      {
+        "href": "https://www.gov.uk/file-your-confirmation-statement-with-companies-house",
+        "title": "File your confirmation statement"
+      },
+      {
+        "href": "https://www.gov.uk/file-changes-to-a-company-with-companies-house",
+        "title": "Change your company details"
+      },
+      {
+        "href": "https://www.gov.uk/guidance/verify-your-identity-for-companies-house",
+        "title": "Verify your identity for Companies House"
+      },
+      {
+        "href": "https://www.gov.uk/set-up-limited-company",
+        "title": "Set up a company"
+      },
+      {
+        "href": "https://www.gov.uk/running-a-limited-company",
+        "title": "Running a company"
+      },
+      {
+        "href": "https://www.gov.uk/closing-a-limited-company",
+        "title": "Closing a company"
+      },
+      {
+        "href": "https://www.gov.uk/government/collections/companies-house-guidance-for-limited-companies-partnerships-and-other-company-types",
+        "title": "Guidance"
+      },
+      {
+        "href": "https://www.gov.uk/government/organisations/companies-house/about/about-our-services",
+        "title": "About our services"
+      }
+    ],
+    "ordered_promotional_features": [],
+    "organisation_featuring_priority": "service",
+    "organisation_govuk_status": {
+      "status": "live",
+      "updated_at": null,
+      "url": null
+    },
+    "organisation_political": false,
+    "organisation_type": "executive_agency",
+    "secondary_corporate_information_pages": "Read about the types of information we routinely publish in our <a class=\"govuk-link brand__color\" href=\"/government/organisations/companies-house/about/publication-scheme\">Publication scheme</a>. Find out about our commitment to <a class=\"govuk-link brand__color\" href=\"/government/organisations/companies-house/about/welsh-language-scheme\">publishing in Welsh</a>. Our <a class=\"govuk-link brand__color\" href=\"/government/organisations/companies-house/about/personal-information-charter\">Personal information charter</a> explains how we treat your personal information. Read our policy on <a class=\"govuk-link brand__color\" href=\"/government/organisations/companies-house/about/social-media-use\">Social media use</a>. Find out <a class=\"govuk-link brand__color\" href=\"/government/organisations/companies-house/about/about-our-services\">About our services</a>.",
+    "social_media_links": [
+      {
+        "href": "https://public.govdelivery.com/accounts/UKCH/subscriber/new",
+        "service_type": "email",
+        "title": "Email updates"
+      },
+      {
+        "href": "https://companieshouse.blog.gov.uk/",
+        "service_type": "blog",
+        "title": "Blog"
+      },
+      {
+        "href": "http://twitter.com/CompaniesHouse",
+        "service_type": "x",
+        "title": "X"
+      },
+      {
+        "href": "https://www.youtube.com/user/TheCompaniesHouse/featured",
+        "service_type": "youtube",
+        "title": "YouTube"
+      },
+      {
+        "href": "https://www.facebook.com/CompaniesHouse",
+        "service_type": "facebook",
+        "title": "Facebook"
+      },
+      {
+        "href": "http://www.linkedin.com/company/companies-house",
+        "service_type": "linkedin",
+        "title": "LinkedIn"
+      },
+      {
+        "href": "https://companieshouse.podbean.com/",
+        "service_type": "other",
+        "title": "Podbean"
+      }
+    ]
+  },
+  "document_type": "organisation",
+  "first_published_at": "2011-11-02T11:30:37+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "analytics_identifier": "EA26",
+        "api_path": "/api/content/government/organisations/companies-house.cy",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/companies-house.cy",
+        "base_path": "/government/organisations/companies-house.cy",
+        "content_id": "c36bd301-d0c5-4492-86ad-ee7843b8383b",
+        "document_type": "organisation",
+        "links": {},
+        "locale": "cy",
+        "public_updated_at": "2026-10-14T10:50:50Z",
+        "schema_name": "organisation",
+        "title": " T\u0177'r Cwmn\u00efau",
+        "web_url": "https://www.gov.uk/government/organisations/companies-house.cy",
+        "withdrawn": false
+      },
+      {
+        "analytics_identifier": "EA26",
+        "api_path": "/api/content/government/organisations/companies-house",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/companies-house",
+        "base_path": "/government/organisations/companies-house",
+        "content_id": "c36bd301-d0c5-4492-86ad-ee7843b8383b",
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-10-14T10:50:50Z",
+        "schema_name": "organisation",
+        "title": "Companies House",
+        "web_url": "https://www.gov.uk/government/organisations/companies-house",
+        "withdrawn": false
+      }
+    ],
+    "ordered_board_members": [
+      {
+        "api_path": "/api/content/government/people/andy-king",
+        "api_url": "https://www.gov.uk/api/content/government/people/andy-king",
+        "base_path": "/government/people/andy-king",
+        "content_id": "9250265e-d635-45cf-a130-675163318b35",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/68f74c752f0fc56403a3d144/s465_Andy-King-4-GOV.UK.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "282b5c1a-729f-47c1-8277-d76fae1842a4",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 3,
+                "started_on": "2026-02-05T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "b33b124f-e826-4074-834b-f14c9fade005",
+                    "details": {
+                      "body": "<p>The Companies (Audit, Investigations and Community Enterprise) Act 2004 established the regulator as an independent public office holder appointed by the Secretary of State for <a href=\"https://www.gov.uk/government/organisations/department-for-business-energy-and-industrial-strategy\">Business, Energy &amp; Industrial Strategy</a>.</p>\n\n<p>The appointment was subject to an open public recruitment process monitored by the Office of the Commissioner for Public Appointments.</p>\n\n<p>The regulator is an independent official and their powers are set out in the Act and the Community Interest Company Regulations 2005. The Act requires the regulator to discharge their functions in accordance with good regulatory practice.</p>\n\n<p>In particular, the regulator must have regard to the:</p>\n\n<ul>\n  <li>likely impact of their actions on those affected</li>\n  <li>results of consultation with stakeholders</li>\n  <li>efficient and economic use of their resources</li>\n</ul>\n\n<p>The government expects the regulator to be a \u2018light touch regulator\u2019 who will encourage the development of the <abbr title=\"community interest company\">CIC</abbr> brand and provide guidance and assistance on matters relating to <abbr title=\"community interest companies\">CICs</abbr>.</p>\n\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2023-02-14T16:36:40Z",
+                    "schema_name": "role",
+                    "title": "Regulator of Community Interest Companies ",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-02-06T10:09:30Z",
+              "schema_name": "role_appointment",
+              "title": "Andy King - Regulator of Community Interest Companies ",
+              "withdrawn": false
+            },
+            {
+              "content_id": "27e31bac-2e5b-4104-a513-7261b390fa4d",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2025-09-22T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "84614e78-c0f1-11e4-8223-005056011aef",
+                    "details": {
+                      "body": "<p>The Chief Executive and Registrar for England and Wales is responsible for:</p>\n\n<ul>\n  <li>incorporating and registering companies</li>\n  <li>taking action if a company fails to file the documents required under the Companies Act 2006, which may involve dissolving companies or penalising directors</li>\n  <li>making company data available to the public</li>\n  <li>the day to day running of Companies House</li>\n</ul>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2019-10-07T13:35:35Z",
+                    "schema_name": "role",
+                    "title": "Chief Executive, Registrar of Companies",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-10-21T09:03:48Z",
+              "schema_name": "role_appointment",
+              "title": "Andy King - Chief Executive, Registrar of Companies",
+              "withdrawn": false
+            },
+            {
+              "content_id": "65fa8636-033c-4c4d-b3d4-199449f33eac",
+              "details": {
+                "current": false,
+                "ended_on": "2023-12-01T00:00:00+00:00",
+                "person_appointment_order": 1,
+                "started_on": "2018-04-30T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "e947856c-3866-44f2-837d-b01341cdaec4",
+                    "details": {
+                      "body": "<p>Andy currently leads RPA\u2019s Land Management, Productivity and Grants directorate after successfully leading customer operations, stakeholder and reputation management, communications and guidance as well as the British Cattle Movement Service (BCMS), Rural Development Programme and Trader Operations.</p>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2020-05-18T14:24:45Z",
+                    "schema_name": "role",
+                    "title": "Operations Delivery Director",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2023-12-22T12:06:13Z",
+              "schema_name": "role_appointment",
+              "title": "Andy King - Operations Delivery Director",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-10-21T09:03:48Z",
+        "schema_name": "person",
+        "title": "Andy King",
+        "web_url": "https://www.gov.uk/government/people/andy-king",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/martin-swain",
+        "api_url": "https://www.gov.uk/api/content/government/people/martin-swain",
+        "base_path": "/government/people/martin-swain",
+        "content_id": "451dba81-d350-47af-a1ef-fb6395995960",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/5c35fa69e5274a6590040f21/s465_Martin_Swain_LandscapeGOVUK.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "f381a7b7-7faa-4963-afab-64712e24eaab",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2023-01-03T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "bd9e4506-ae6b-435e-912c-46809ea49abd",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:31:45Z",
+                    "schema_name": "role",
+                    "title": "Director of Intelligence and Law Enforcement Engagement",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2023-01-27T17:46:50Z",
+              "schema_name": "role_appointment",
+              "title": "Martin Swain - Director of Intelligence and Law Enforcement Engagement",
+              "withdrawn": false
+            },
+            {
+              "content_id": "412c4be5-ceca-47bd-b99a-ffdb00f49fe6",
+              "details": {
+                "current": false,
+                "ended_on": "2023-01-03T00:00:00+00:00",
+                "person_appointment_order": 1,
+                "started_on": "2019-01-07T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "637243e1-2c95-40a4-b207-b9039b2d79f6",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-01-29T17:15:54Z",
+                    "schema_name": "role",
+                    "title": "Director of Strategy, Policy and Communications",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2023-01-27T17:47:31Z",
+              "schema_name": "role_appointment",
+              "title": "Martin Swain - Director of Strategy, Policy, External Communications and Legal",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2023-01-27T17:46:50Z",
+        "schema_name": "person",
+        "title": "Martin Swain",
+        "web_url": "https://www.gov.uk/government/people/martin-swain",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/sarah-whitehead",
+        "api_url": "https://www.gov.uk/api/content/government/people/sarah-whitehead",
+        "base_path": "/government/people/sarah-whitehead",
+        "content_id": "e073bc61-9dce-4e4f-9b9e-2c383f512edc",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/64c3d00d7aea5b000d6a8e34/s465_Sarah_Whitehead-2.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "11885807-b60c-4767-890c-b7b9ae5fb3fa",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2023-07-17T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "637243e1-2c95-40a4-b207-b9039b2d79f6",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-01-29T17:15:54Z",
+                    "schema_name": "role",
+                    "title": "Director of Strategy, Policy and Communications",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-01-29T17:15:54Z",
+              "schema_name": "role_appointment",
+              "title": "Sarah Whitehead - Director of Strategy, Policy and Communications",
+              "withdrawn": false
+            },
+            {
+              "content_id": "d84a7d50-ee83-47be-8c6b-14ae218622d1",
+              "details": {
+                "current": false,
+                "ended_on": "2023-06-30T00:00:00+01:00",
+                "person_appointment_order": 1,
+                "started_on": "2022-09-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "718cdc7d-2ced-4246-a957-0057bc74c007",
+                    "details": {
+                      "body": "<p>This role is responsible for the <abbr title=\"Intellectual Property Office\">IPO</abbr>\u2019s international activities, supporting the UK\u2019s trade ambitions, developing IP skills in business, research institutions, education and wider government, and ensuring effective interaction between the IP system and other regulatory frameworks.</p>\n\n<p>This includes responsibility for the\u00a0<abbr title=\"Intellectual Property Office\">IPO</abbr>\u2019s relationships with multilateral institutions such as\u00a0<abbr title=\"World Intellectual Property Office\">WIPO</abbr>, and the office\u2019s bilateral relationships and cooperation with key global markets.\u00a0 The UK\u2019s IP attach\u00e9 network is a key part of this work, providing support and raising awareness for UK businesses who are exporting or are looking to export.</p>\n\n<p>The Directorate also leads on IP enforcement issues. This includes establishing a national centre of excellence for IP intelligence, working in partnership with law enforcement agencies and taking a central coordination role to tackle IP crime in the UK and internationally.</p>\n\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2025-03-07T07:31:07Z",
+                    "schema_name": "role",
+                    "title": "Director of Enforcement, Business and International Directorate",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2023-07-17T12:07:57Z",
+              "schema_name": "role_appointment",
+              "title": "Sarah Whitehead - Acting Director of Business and International Policy",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2023-08-23T15:42:23Z",
+        "schema_name": "person",
+        "title": "Sarah Whitehead",
+        "web_url": "https://www.gov.uk/government/people/sarah-whitehead",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/rohan-gye",
+        "api_url": "https://www.gov.uk/api/content/government/people/rohan-gye",
+        "base_path": "/government/people/rohan-gye",
+        "content_id": "f0d06416-cd76-47f7-b156-bd77474e6117",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/66ba27e6a3c2a28abb50e04a/s465_Rohan_Gye.jpeg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "aca4015f-85e5-4493-97b3-6eeee753b9b8",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2023-07-03T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "84754f24-c0f1-11e4-8223-005056011aef",
+                    "details": {
+                      "body": "<p>The Director of Digital and Technology leads the Digital and Technology directorate.\u00a0</p>\n\n<p>The role includes:\u00a0</p>\n\n<ul>\n  <li>developing and carrying out the digital and technology strategy</li>\n  <li>collaborating across the organisation to create and deliver digital services</li>\n  <li>identifying commercial opportunities for the directorate that deliver the most value for taxpayer money</li>\n  <li>managing strategic commercial relationships and delivery arrangements</li>\n</ul>\n\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2024-04-17T12:07:41Z",
+                    "schema_name": "role",
+                    "title": "Director of Digital and Technology",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-08-13T11:51:03Z",
+              "schema_name": "role_appointment",
+              "title": "Rohan Gye - Director of Digital and Technology",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-08-13T11:51:03Z",
+        "schema_name": "person",
+        "title": "Rohan Gye",
+        "web_url": "https://www.gov.uk/government/people/rohan-gye",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/john-hewson",
+        "api_url": "https://www.gov.uk/api/content/government/people/john-hewson",
+        "base_path": "/government/people/john-hewson",
+        "content_id": "78290f5c-6d84-42ea-8afa-b28d8909dddb",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/6a550e289e9c95844ae64e2e/s465_John.png"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "2a402740-faad-48bf-a7a4-947d5ff1f9c6",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2025-11-03T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "787efd48-a2a9-49a0-b9af-ce0b50f304e3",
+                    "details": {
+                      "body": "<p>The Director of Services works across all parts of the organisation to bring together customer insight, feedback, skill and capability to identify and deliver new and improved end to end services to our users.</p>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:38:42Z",
+                    "schema_name": "role",
+                    "title": "Director of Services",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-11-14T11:33:32Z",
+              "schema_name": "role_appointment",
+              "title": "John Hewson - Director of Services",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-11-14T11:30:26Z",
+        "schema_name": "person",
+        "title": "John Hewson",
+        "web_url": "https://www.gov.uk/government/people/john-hewson",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/charlie-boundy",
+        "api_url": "https://www.gov.uk/api/content/government/people/charlie-boundy",
+        "base_path": "/government/people/charlie-boundy",
+        "content_id": "95e027f4-87e5-4f1c-8ee4-fe9dbddcc6c6",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/66ba2ac9ce1fd0da7b593653/s465_Charlie_Boundy.jpeg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "72664d31-2a8b-4c37-b1ce-4a36cff4b402",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2023-07-17T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "960dfaf7-71a2-4ae2-81a7-334d21f30ea8",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:42:52Z",
+                    "schema_name": "role",
+                    "title": "Chief Data Officer",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-08-12T15:31:21Z",
+              "schema_name": "role_appointment",
+              "title": "Charlie Boundy - Chief Data Officer",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-08-12T15:31:21Z",
+        "schema_name": "person",
+        "title": "Charlie Boundy",
+        "web_url": "https://www.gov.uk/government/people/charlie-boundy",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/donna-hill",
+        "api_url": "https://www.gov.uk/api/content/government/people/donna-hill",
+        "base_path": "/government/people/donna-hill",
+        "content_id": "e4f85d0b-6c6b-434f-a908-d3b7f9699c6a",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/68a6f6299e1cebdd2c96a08f/s465_Donna-Hill5.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "5c18791a-8737-42ef-9894-777141acbc2e",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2025-04-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "84614ff4-c0f1-11e4-8223-005056011aef",
+                    "details": {
+                      "body": "<p>The Director of People and Places oversees the departments responsible for:</p>\n\n<ul>\n  <li>creating an employee experience and  brand that attracts and retains critical skills</li>\n  <li>human resources (HR) operations</li>\n  <li>internal communications and engagement\norganisational development and design including learning and development and continuous improvement</li>\n  <li>estates strategy</li>\n</ul>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2025-05-01T14:31:10Z",
+                    "schema_name": "role",
+                    "title": "Director of People and Places",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-08-21T10:34:17Z",
+              "schema_name": "role_appointment",
+              "title": "Donna Hill - Director of People and Places",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-05-01T14:27:36Z",
+        "schema_name": "person",
+        "title": "Donna Hill",
+        "web_url": "https://www.gov.uk/government/people/donna-hill",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/jill-callan",
+        "api_url": "https://www.gov.uk/api/content/government/people/jill-callan",
+        "base_path": "/government/people/jill-callan",
+        "content_id": "acb23e25-3be0-4faf-bb4e-c71d7e499635",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/64d0b9887a57080013144819/s465_Jill_Callan_2.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "42ae5ec8-0f00-4340-bea2-ebb279ef3b1b",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2021-02-08T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "84614f75-c0f1-11e4-8223-005056011aef",
+                    "details": {
+                      "body": "<p>The Director of Customer Delivery oversees the departments that are responsible for:</p>\n\n<ul>\n  <li>maintaining an accurate register of company data</li>\n  <li>providing customer support through the contact centre and second line support teams</li>\n  <li>the operation of compliance, register integrity and enforcement functions</li>\n</ul>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2023-07-17T11:59:56Z",
+                    "schema_name": "role",
+                    "title": "Director of Customer Delivery",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2023-08-07T09:29:44Z",
+              "schema_name": "role_appointment",
+              "title": "Jill Callan - Director of Customer Delivery",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2023-08-07T09:29:44Z",
+        "schema_name": "person",
+        "title": "Jill Callan",
+        "web_url": "https://www.gov.uk/government/people/jill-callan",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/clare-finn",
+        "api_url": "https://www.gov.uk/api/content/government/people/clare-finn",
+        "base_path": "/government/people/clare-finn",
+        "content_id": "068d0fe0-dcba-4101-bb81-9433eb476f92",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/69bd6daced813d0d8b690c51/s465_Clare_Finn-GOV.UK_1.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "bb7bd45f-d5c2-4a0f-b75e-aec173728d98",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2026-03-01T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "38f74734-b103-47bd-a206-c2d73ca8312f",
+                    "details": {
+                      "body": "<p>The Director of Finance and Commercial is responsible for all aspects of the agency\u2019s financial strategy, management and reporting, procurement and supplier relationship management and risk management and assurance and governance in all these areas.</p>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2021-04-20T13:59:56Z",
+                    "schema_name": "role",
+                    "title": "Director of Finance and Commercial",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-03-20T15:57:45Z",
+              "schema_name": "role_appointment",
+              "title": "Clare Finn - Director of Finance and Commercial",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-03-20T15:57:45Z",
+        "schema_name": "person",
+        "title": "Clare Finn",
+        "web_url": "https://www.gov.uk/government/people/clare-finn",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/luisa-fulci",
+        "api_url": "https://www.gov.uk/api/content/government/people/luisa-fulci",
+        "base_path": "/government/people/luisa-fulci",
+        "content_id": "4ba5c37f-8485-4149-9f10-db75e5e47ea5",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/68402208cb73e8b12647b3c4/s465_Luisa-FulciGOV.UK.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "c30f1d34-34e4-420e-8c7d-5f94a9b9c321",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2025-05-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "be5d4ee3-1afd-4f19-949e-dddbeac860dc",
+                    "details": {
+                      "body": "<p>The Director of Transformation and Business Change oversees the Transformation Delivery, Digital and Technology and Data directorates. They report to the chief executive.\u00a0</p>\n\n<p>The role includes:\u00a0</p>\n\n<ul>\n  <li>giving strategic oversight for transformation and change</li>\n  <li>collaborating with people across the organisation to embed changes effectively and make sure Companies House is delivering the outcomes expected of us</li>\n</ul>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:48:39Z",
+                    "schema_name": "role",
+                    "title": "Director of Transformation and Business Change",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-06-04T10:37:59Z",
+              "schema_name": "role_appointment",
+              "title": "Luisa Fulci - Director of Transformation and Business Change",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-06-04T10:36:26Z",
+        "schema_name": "person",
+        "title": "Luisa Fulci",
+        "web_url": "https://www.gov.uk/government/people/luisa-fulci",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/stuart-drake",
+        "api_url": "https://www.gov.uk/api/content/government/people/stuart-drake",
+        "base_path": "/government/people/stuart-drake",
+        "content_id": "47aebe22-ac1b-47f8-b665-ffce202e726f",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/68ece0d1f159f887526bbd4b/s465_StuartDrake-1-GOV.UK.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "3aa94561-221f-4c45-aed9-896317067bb3",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2025-08-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "aed613fe-eacc-470c-83d7-2f25f1386d20",
+                    "details": {
+                      "body": "<p>Provide strategic leadership across directorates to drive the successful delivery of transformation programmes and business change initiatives.</p>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:51:39Z",
+                    "schema_name": "role",
+                    "title": "Director of Portfolio, Change and Implementation",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-10-13T11:23:25Z",
+              "schema_name": "role_appointment",
+              "title": "Stuart Drake - Director of Portfolio, Change and Implementation",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-10-13T11:20:12Z",
+        "schema_name": "person",
+        "title": "Stuart Drake",
+        "web_url": "https://www.gov.uk/government/people/stuart-drake",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/ros-rivaz",
+        "api_url": "https://www.gov.uk/api/content/government/people/ros-rivaz",
+        "base_path": "/government/people/ros-rivaz",
+        "content_id": "55c91642-d488-4056-aae4-972d6c476fa2",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/69d8ddf6daa863aa5db66595/s465_Dr_Ros_Rivaz-2.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "880f4480-07a9-448e-83cc-38b08466710f",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2026-03-01T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "09c7f627-88d2-4152-b4dd-c228cb7828d5",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2019-10-07T13:36:33Z",
+                    "schema_name": "role",
+                    "title": "Chair of Main Board and Remuneration Committee",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-04-10T11:24:37Z",
+              "schema_name": "role_appointment",
+              "title": "Dr Ros Rivaz - Chair of Main Board and Remuneration Committee",
+              "withdrawn": false
+            },
+            {
+              "content_id": "00c48414-2f2b-4d92-baea-b681ef1c80e0",
+              "details": {
+                "current": false,
+                "ended_on": "2023-08-31T00:00:00+01:00",
+                "person_appointment_order": 1,
+                "started_on": "2020-09-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "e6aea3f0-f133-4edb-a9a4-29dab48fd743",
+                    "details": {
+                      "body": "<p>The Chair of the NDA is responsible for leading the organisation and making sure that it fulfills all of its goals.</p>\n\n<p>The Board:</p>\n\n<ul>\n  <li>monitors the NDA\u2019s performance and directs its business effectively, including playing an active role in stakeholder relations</li>\n  <li>receives frequent updates on the NDA\u2019s financial position, forecasts and sensitivities</li>\n  <li>ensures that a balanced assessment of performance is reported to the <a href=\"https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero\">Department for Energy Security and Net Zero</a> and regularly debates the main (corporate strategic) risks facing the NDA</li>\n</ul>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-04-17T07:07:41Z",
+                    "schema_name": "role",
+                    "title": "Chair",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2023-09-01T06:45:39Z",
+              "schema_name": "role_appointment",
+              "title": "Dr Ros Rivaz - Chair",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2023-09-01T07:15:03Z",
+        "schema_name": "person",
+        "title": "Dr Ros Rivaz",
+        "web_url": "https://www.gov.uk/government/people/ros-rivaz",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/tim-burt",
+        "api_url": "https://www.gov.uk/api/content/government/people/tim-burt",
+        "base_path": "/government/people/tim-burt",
+        "content_id": "624785a3-1c1c-4d0c-bc43-7c3b0ac1b70c",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/66ba2d14ab418ab055593639/s465_Tim_Burt.jpeg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "6d6cce88-b9ef-4928-8ea4-b8ad31bcc352",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2022-01-07T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "a808ce0f-256e-4eed-b317-5294e7ad6b19",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-02-19T14:03:01Z",
+                    "schema_name": "role",
+                    "title": "Member of Main Board and Audit and Risk Assurance Committee",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-02-19T14:03:01Z",
+              "schema_name": "role_appointment",
+              "title": "Tim Burt - Member of Main Board and Audit and Risk Assurance Committee",
+              "withdrawn": false
+            },
+            {
+              "content_id": "b7d61b2a-b315-48e8-b926-49d9325e351e",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2022-01-07T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "1daf2512-2b21-450a-bb7b-7f8ab1dd6937",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:52:24Z",
+                    "schema_name": "role",
+                    "title": "Non-executive Director",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-08-12T15:42:22Z",
+              "schema_name": "role_appointment",
+              "title": "Tim Burt - Non-executive Director",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-08-12T15:42:22Z",
+        "schema_name": "person",
+        "title": "Tim Burt",
+        "web_url": "https://www.gov.uk/government/people/tim-burt",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/emir-feisal",
+        "api_url": "https://www.gov.uk/api/content/government/people/emir-feisal",
+        "base_path": "/government/people/emir-feisal",
+        "content_id": "fa6220b2-13e5-4664-910e-737f2e153858",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/66ba2b95a3c2a28abb50e050/s465_Emir_Feisal.jpeg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "24be6b7c-69bb-4a58-998b-36246216e01f",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 4,
+                "started_on": "2023-10-02T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "2c473656-3e43-4f2a-873b-73c030b70fb0",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2023-08-15T15:10:03Z",
+                    "schema_name": "role",
+                    "title": "Non-executive Director, Planning Inspectorate",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-04-09T12:32:24Z",
+              "schema_name": "role_appointment",
+              "title": "Emir Feisal - Non-executive Director, Planning Inspectorate",
+              "withdrawn": false
+            },
+            {
+              "content_id": "88357458-4f9b-4449-893b-0b941c96564f",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 3,
+                "started_on": "2022-01-07T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "ddc0adcf-bc12-4c48-bb9f-efe1c5ba539d",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:53:45Z",
+                    "schema_name": "role",
+                    "title": "Chair of Audit and Risk Assurance Committee",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-04-09T12:32:24Z",
+              "schema_name": "role_appointment",
+              "title": "Emir Feisal - Chair of Audit and Risk Assurance Committee",
+              "withdrawn": false
+            },
+            {
+              "content_id": "86835843-cd97-482f-a3e2-a449c98707da",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2022-01-07T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "c8e40c04-d0d1-4ae3-ae16-c6d7af7b22e1",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2019-10-07T13:42:55Z",
+                    "schema_name": "role",
+                    "title": "Non-executive Director",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-04-09T12:32:24Z",
+              "schema_name": "role_appointment",
+              "title": "Emir Feisal - Non-executive Director",
+              "withdrawn": false
+            },
+            {
+              "content_id": "c9ff8b75-1463-4c41-9d9b-a3667e09b65c",
+              "details": {
+                "current": false,
+                "ended_on": "2024-01-31T00:00:00+00:00",
+                "person_appointment_order": 1,
+                "started_on": "2020-08-04T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "f8092d6c-78e0-4b46-ac21-e66ab5678f04",
+                    "details": {
+                      "body": "<p>The non-executive director is appointed from the public, private or voluntary sector, and is responsible for providing advice and bringing an external perspective.</p>\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2020-08-10T12:35:27Z",
+                    "schema_name": "role",
+                    "title": "Non-Executive Director, DVSA",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2024-03-08T09:56:28Z",
+              "schema_name": "role_appointment",
+              "title": "Emir Feisal - Non-Executive Director, DVSA",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-04-09T12:32:24Z",
+        "schema_name": "person",
+        "title": "Emir Feisal",
+        "web_url": "https://www.gov.uk/government/people/emir-feisal",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/carol-shutkever",
+        "api_url": "https://www.gov.uk/api/content/government/people/carol-shutkever",
+        "base_path": "/government/people/carol-shutkever",
+        "content_id": "e6a2b98b-3911-4f72-bf7b-efa83dfcd664",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/6785333ac6428e013188170f/s465_Carol_Shutkever.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "9078c06b-791c-41e1-a651-942fa6b2e329",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2022-01-17T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "97a09070-f98f-4c64-a2b5-e8fea104b4f6",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:55:33Z",
+                    "schema_name": "role",
+                    "title": "Member of Main Board and Remuneration Committee",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-01-13T15:37:30Z",
+              "schema_name": "role_appointment",
+              "title": "Carol Shutkever - Member of Main Board and Remuneration Committee",
+              "withdrawn": false
+            },
+            {
+              "content_id": "aa969ff9-b3f7-4108-925f-4c75587370d7",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2022-01-17T00:00:00+00:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "c589349c-74c6-493a-819f-e7c1cbdbceef",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:57:50Z",
+                    "schema_name": "role",
+                    "title": "Non-executive Director",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-01-13T15:37:30Z",
+              "schema_name": "role_appointment",
+              "title": "Carol Shutkever - Non-executive Director",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2024-05-13T11:05:48Z",
+        "schema_name": "person",
+        "title": "Carol Shutkever",
+        "web_url": "https://www.gov.uk/government/people/carol-shutkever",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/chris-loake",
+        "api_url": "https://www.gov.uk/api/content/government/people/chris-loake",
+        "base_path": "/government/people/chris-loake",
+        "content_id": "5a25a633-4cd1-4c0d-be08-22f208751640",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/68a6f54a3a052c9c504c8d17/s465_Chris_Loake4.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "d73a806a-e388-4f5f-a78a-c17a60e2d33e",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2025-05-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "968763a5-0de5-4c55-a07f-8a64ffb0d8da",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:58:41Z",
+                    "schema_name": "role",
+                    "title": "Member of Main Board",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-02-19T14:11:06Z",
+              "schema_name": "role_appointment",
+              "title": "Chris Loake - Member of Main Board",
+              "withdrawn": false
+            },
+            {
+              "content_id": "21c16ae6-0dc7-4d34-9af3-b5306b8c2b0c",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2025-07-28T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "5740d556-6b63-419f-a930-d469a3fbc797",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T10:58:08Z",
+                    "schema_name": "role",
+                    "title": "Non-executive Director",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-08-21T10:30:33Z",
+              "schema_name": "role_appointment",
+              "title": "Chris Loake - Non-executive Director",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-08-06T11:24:19Z",
+        "schema_name": "person",
+        "title": "Chris Loake",
+        "web_url": "https://www.gov.uk/government/people/chris-loake",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/jessica-rusu",
+        "api_url": "https://www.gov.uk/api/content/government/people/jessica-rusu",
+        "base_path": "/government/people/jessica-rusu",
+        "content_id": "84f623ab-93e2-4977-9b0d-77b6cbf9e454",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/68a6f5d2960e2d135b4c8d1b/s465_Jessica_Rusu4.jpg"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "06c32a26-5fee-4240-97c6-171d84b20772",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2025-05-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "018bc09e-13ed-49fb-82d0-e760f4712cd5",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T11:08:28Z",
+                    "schema_name": "role",
+                    "title": "Member of Main Board and Audit and Risk Assurance Committee",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-02-19T14:11:24Z",
+              "schema_name": "role_appointment",
+              "title": "Jessica Rusu - Member of Main Board and Audit and Risk Assurance Committee",
+              "withdrawn": false
+            },
+            {
+              "content_id": "3ba0bf52-d446-4f80-8aa3-cd1fe7a299b8",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2025-07-28T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "c2dc1cfd-e11f-4713-9826-03f9b26f3a7e",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-06-02T11:10:04Z",
+                    "schema_name": "role",
+                    "title": "Non-executive Director",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2025-08-21T10:32:31Z",
+              "schema_name": "role_appointment",
+              "title": "Jessica Rusu - Non-executive Director",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2025-08-06T11:17:23Z",
+        "schema_name": "person",
+        "title": "Jessica Rusu",
+        "web_url": "https://www.gov.uk/government/people/jessica-rusu",
+        "withdrawn": false
+      },
+      {
+        "api_path": "/api/content/government/people/linda-timson",
+        "api_url": "https://www.gov.uk/api/content/government/people/linda-timson",
+        "base_path": "/government/people/linda-timson",
+        "content_id": "21f011ed-b599-4ab1-ad33-7877c4fe43a6",
+        "details": {
+          "image": {
+            "url": "https://assets.publishing.service.gov.uk/media/6a550e59a6586e258d371e19/s465_Linda.png"
+          },
+          "privy_counsellor": false
+        },
+        "document_type": "person",
+        "links": {
+          "role_appointments": [
+            {
+              "content_id": "d3494ade-7b53-4055-8ffd-a2d673040cd1",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 2,
+                "started_on": "2026-07-13T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "55a5ad08-11bc-49e6-b75e-df4241f0466a",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-07-13T16:15:33Z",
+                    "schema_name": "role",
+                    "title": "Member of Main Board",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-07-13T16:15:59Z",
+              "schema_name": "role_appointment",
+              "title": "Linda Timson - Member of Main Board",
+              "withdrawn": false
+            },
+            {
+              "content_id": "bdb41ebb-8ab4-45f4-93ae-a2f8a82ff4d7",
+              "details": {
+                "current": true,
+                "ended_on": null,
+                "person_appointment_order": 1,
+                "started_on": "2026-05-01T00:00:00+01:00"
+              },
+              "document_type": "role_appointment",
+              "links": {
+                "role": [
+                  {
+                    "content_id": "839abd2d-1e59-4b25-b26b-b0f81b256c32",
+                    "details": {
+                      "body": "\n",
+                      "role_payment_type": null
+                    },
+                    "document_type": "board_member_role",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-11-27T10:53:39Z",
+                    "schema_name": "role",
+                    "title": "Sponsor department representative",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "public_updated_at": "2026-06-11T12:12:27Z",
+              "schema_name": "role_appointment",
+              "title": "Linda Timson - Non-executive board member",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-11-27T10:55:51Z",
+        "schema_name": "person",
+        "title": "Linda Timson",
+        "web_url": "https://www.gov.uk/government/people/linda-timson",
+        "withdrawn": false
+      }
+    ],
+    "ordered_contacts": [
+      {
+        "content_id": "c114a5a0-0437-404a-9e93-d9249f0c6fa5",
+        "details": {
+          "contact_form_links": [
+            {
+              "link": "https://www.gov.uk/find-contact-details-companies-house"
+            }
+          ],
+          "description": "How to contact Companies House if you need help with filing or finding information about a company.",
+          "email_addresses": null,
+          "phone_numbers": null,
+          "post_addresses": [],
+          "title": "Companies House enquiries"
+        },
+        "document_type": "contact",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-11-14T14:46:27Z",
+        "schema_name": "contact",
+        "title": "Companies House enquiries",
+        "withdrawn": false
+      },
+      {
+        "content_id": "a390d8c5-7c65-4f8d-905e-f114441998a6",
+        "details": {
+          "contact_form_links": null,
+          "description": "DX 33050 Cardiff",
+          "email_addresses": null,
+          "phone_numbers": null,
+          "post_addresses": [
+            {
+              "iso2_country_code": "gb",
+              "locality": "Cardiff",
+              "postal_code": "CF14 3UZ",
+              "street_address": "Crown Way",
+              "title": "Companies House",
+              "world_location": "United Kingdom"
+            }
+          ],
+          "title": "Companies House main office"
+        },
+        "document_type": "contact",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-01-09T13:32:13Z",
+        "schema_name": "contact",
+        "title": "Companies House main office",
+        "withdrawn": false
+      },
+      {
+        "content_id": "c4f764aa-2964-4db7-be81-1410428a064d",
+        "details": {
+          "contact_form_links": [
+            {
+              "link": "https://www.gov.uk/guidance/accessibility-support-for-companies-house-users"
+            }
+          ],
+          "description": "British Sign Language (BSL) users can also call Companies House through our video relay service (Monday to Friday, 8:30am to 6pm).\r\n\r\nhttps://companieshouse.signvideo.net/",
+          "email_addresses": null,
+          "phone_numbers": [
+            {
+              "number": "18001 then 0300 373 0995",
+              "title": "Textphone and Relay UK (Monday to Friday, 8:30am to 6pm)"
+            }
+          ],
+          "post_addresses": [],
+          "title": "Accessibility support"
+        },
+        "document_type": "contact",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2023-04-28T17:31:23Z",
+        "schema_name": "contact",
+        "title": "Accessibility support",
+        "withdrawn": false
+      },
+      {
+        "content_id": "5baebcd2-11dd-42a2-a27a-465dcd8832a6",
+        "details": {
+          "contact_form_links": [
+            {
+              "link": "https://www.gov.uk/guidance/companies-house-welsh-service"
+            }
+          ],
+          "description": null,
+          "email_addresses": null,
+          "phone_numbers": null,
+          "post_addresses": [],
+          "title": "Welsh services"
+        },
+        "document_type": "contact",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-10-20T12:58:55Z",
+        "schema_name": "contact",
+        "title": "Welsh services",
+        "withdrawn": false
+      },
+      {
+        "content_id": "42a758eb-f465-478e-91b6-3174aaccc920",
+        "details": {
+          "contact_form_links": [
+            {
+              "link": "https://www.gov.uk/government/organisations/companies-house/about/media-enquiries"
+            }
+          ],
+          "description": "Only contact our press office if you\u2019re a journalist with a media enquiry or interview request.\r\n\r\nVisit our media room for links to images and frequently asked questions: https://brand.companieshouse.gov.uk/mediaroom",
+          "email_addresses": [
+            {
+              "email": "press@companieshouse.gov.uk"
+            }
+          ],
+          "phone_numbers": [
+            {
+              "number": "0303 1234 500 (ask for press office)",
+              "title": "Press enquiries (UK)"
+            }
+          ],
+          "post_addresses": [],
+          "title": "Media enquiries"
+        },
+        "document_type": "contact",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-01-15T14:09:54Z",
+        "schema_name": "contact",
+        "title": "Media enquiries",
+        "withdrawn": false
+      }
+    ],
+    "ordered_foi_contacts": [
+      {
+        "content_id": "ad915fe2-e454-4a87-a71e-0f680d5ada99",
+        "details": {
+          "contact_form_links": null,
+          "description": null,
+          "email_addresses": [
+            {
+              "email": "informationrights@companieshouse.gov.uk"
+            }
+          ],
+          "phone_numbers": null,
+          "post_addresses": [],
+          "title": "Freedom of Information requests"
+        },
+        "document_type": "contact",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2023-05-02T10:32:53Z",
+        "schema_name": "contact",
+        "title": "Freedom of Information requests",
+        "withdrawn": false
+      }
+    ],
+    "ordered_parent_organisations": [
+      {
+        "analytics_identifier": "D1480",
+        "api_path": "/api/content/government/organisations/department-for-business-innovation-science-and-trade",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/department-for-business-innovation-science-and-trade",
+        "base_path": "/government/organisations/department-for-business-innovation-science-and-trade",
+        "content_id": "d62ba2be-4ae5-4a9c-ac19-7c1dd197deea",
+        "details": {
+          "acronym": "BIST",
+          "brand": "department-for-business-innovation-science-trade",
+          "default_news_image": null,
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Department for<br/>Business, Innovation,<br/>Science and Trade"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Department for Business, Innovation, Science and Trade",
+        "web_url": "https://www.gov.uk/government/organisations/department-for-business-innovation-science-and-trade",
+        "withdrawn": false
+      }
+    ],
+    "ordered_roles": [
+      {
+        "content_id": "84614e78-c0f1-11e4-8223-005056011aef",
+        "details": {
+          "body": "<p>The Chief Executive and Registrar for England and Wales is responsible for:</p>\n\n<ul>\n  <li>incorporating and registering companies</li>\n  <li>taking action if a company fails to file the documents required under the Companies Act 2006, which may involve dissolving companies or penalising directors</li>\n  <li>making company data available to the public</li>\n  <li>the day to day running of Companies House</li>\n</ul>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-10-07T13:35:35Z",
+        "schema_name": "role",
+        "title": "Chief Executive, Registrar of Companies",
+        "withdrawn": false
+      },
+      {
+        "content_id": "84614f75-c0f1-11e4-8223-005056011aef",
+        "details": {
+          "body": "<p>The Director of Customer Delivery oversees the departments that are responsible for:</p>\n\n<ul>\n  <li>maintaining an accurate register of company data</li>\n  <li>providing customer support through the contact centre and second line support teams</li>\n  <li>the operation of compliance, register integrity and enforcement functions</li>\n</ul>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2023-07-17T11:59:56Z",
+        "schema_name": "role",
+        "title": "Director of Customer Delivery",
+        "withdrawn": false
+      },
+      {
+        "content_id": "84614ff4-c0f1-11e4-8223-005056011aef",
+        "details": {
+          "body": "<p>The Director of People and Places oversees the departments responsible for:</p>\n\n<ul>\n  <li>creating an employee experience and  brand that attracts and retains critical skills</li>\n  <li>human resources (HR) operations</li>\n  <li>internal communications and engagement\norganisational development and design including learning and development and continuous improvement</li>\n  <li>estates strategy</li>\n</ul>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-05-01T14:31:10Z",
+        "schema_name": "role",
+        "title": "Director of People and Places",
+        "withdrawn": false
+      },
+      {
+        "content_id": "84754f24-c0f1-11e4-8223-005056011aef",
+        "details": {
+          "body": "<p>The Director of Digital and Technology leads the Digital and Technology directorate.\u00a0</p>\n\n<p>The role includes:\u00a0</p>\n\n<ul>\n  <li>developing and carrying out the digital and technology strategy</li>\n  <li>collaborating across the organisation to create and deliver digital services</li>\n  <li>identifying commercial opportunities for the directorate that deliver the most value for taxpayer money</li>\n  <li>managing strategic commercial relationships and delivery arrangements</li>\n</ul>\n\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2024-04-17T12:07:41Z",
+        "schema_name": "role",
+        "title": "Director of Digital and Technology",
+        "withdrawn": false
+      },
+      {
+        "content_id": "09c7f627-88d2-4152-b4dd-c228cb7828d5",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-10-07T13:36:33Z",
+        "schema_name": "role",
+        "title": "Chair of Main Board and Remuneration Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "72edcbd0-1b98-48cd-9870-b26dc3af5b9a",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-10-07T13:42:25Z",
+        "schema_name": "role",
+        "title": "Member of Main Board, Audit Committee and Remuneration Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "c88659f4-009f-44e2-a416-24d862cda4f3",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2017-06-27T08:53:19Z",
+        "schema_name": "role",
+        "title": "Member of Main Board and Remuneration Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "fd271fbe-b445-4689-be51-3aa871db3aca",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-10-07T13:43:40Z",
+        "schema_name": "role",
+        "title": "Member of Main Board and Audit Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "70800e74-326a-4423-9347-2eb08fa4e86a",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-02-10T12:45:09Z",
+        "schema_name": "role",
+        "title": "Member of main board and Audit and Risk Assurance Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "637243e1-2c95-40a4-b207-b9039b2d79f6",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-01-29T17:15:54Z",
+        "schema_name": "role",
+        "title": "Director of Strategy, Policy and Communications",
+        "withdrawn": false
+      },
+      {
+        "content_id": "a808ce0f-256e-4eed-b317-5294e7ad6b19",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-02-19T14:03:01Z",
+        "schema_name": "role",
+        "title": "Member of Main Board and Audit and Risk Assurance Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "38f74734-b103-47bd-a206-c2d73ca8312f",
+        "details": {
+          "body": "<p>The Director of Finance and Commercial is responsible for all aspects of the agency\u2019s financial strategy, management and reporting, procurement and supplier relationship management and risk management and assurance and governance in all these areas.</p>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2021-04-20T13:59:56Z",
+        "schema_name": "role",
+        "title": "Director of Finance and Commercial",
+        "withdrawn": false
+      },
+      {
+        "content_id": "c8e40c04-d0d1-4ae3-ae16-c6d7af7b22e1",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-10-07T13:42:55Z",
+        "schema_name": "role",
+        "title": "Non-executive Director",
+        "withdrawn": false
+      },
+      {
+        "content_id": "c8f9bf9f-192d-40f1-b16b-7756b7d12144",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2019-10-07T13:43:19Z",
+        "schema_name": "role",
+        "title": "Non-executive Director",
+        "withdrawn": false
+      },
+      {
+        "content_id": "2b99ebb7-9cf1-4480-af79-5716c98feadf",
+        "details": {
+          "body": "<p>The Director of Transformation Delivery is the senior responsible owner for the Companies House Transformation Programme, and is responsible for the successful delivery of the programme. They\u2019re also responsible for Companies House\u2019s:</p>\n\n<ul>\n  <li>portfolio of programmes and projects</li>\n  <li>service teams including the service owners for Filing, Get Company Information and Intelligence and Enforcement</li>\n</ul>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2023-06-01T12:09:36Z",
+        "schema_name": "role",
+        "title": "Director of Transformation Delivery (interim)",
+        "withdrawn": false
+      },
+      {
+        "content_id": "c589349c-74c6-493a-819f-e7c1cbdbceef",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:57:50Z",
+        "schema_name": "role",
+        "title": "Non-executive Director",
+        "withdrawn": false
+      },
+      {
+        "content_id": "1daf2512-2b21-450a-bb7b-7f8ab1dd6937",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:52:24Z",
+        "schema_name": "role",
+        "title": "Non-executive Director",
+        "withdrawn": false
+      },
+      {
+        "content_id": "ddc0adcf-bc12-4c48-bb9f-efe1c5ba539d",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:53:45Z",
+        "schema_name": "role",
+        "title": "Chair of Audit and Risk Assurance Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "97a09070-f98f-4c64-a2b5-e8fea104b4f6",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:55:33Z",
+        "schema_name": "role",
+        "title": "Member of Main Board and Remuneration Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "bd9e4506-ae6b-435e-912c-46809ea49abd",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:31:45Z",
+        "schema_name": "role",
+        "title": "Director of Intelligence and Law Enforcement Engagement",
+        "withdrawn": false
+      },
+      {
+        "content_id": "960dfaf7-71a2-4ae2-81a7-334d21f30ea8",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:42:52Z",
+        "schema_name": "role",
+        "title": "Chief Data Officer",
+        "withdrawn": false
+      },
+      {
+        "content_id": "be5d4ee3-1afd-4f19-949e-dddbeac860dc",
+        "details": {
+          "body": "<p>The Director of Transformation and Business Change oversees the Transformation Delivery, Digital and Technology and Data directorates. They report to the chief executive.\u00a0</p>\n\n<p>The role includes:\u00a0</p>\n\n<ul>\n  <li>giving strategic oversight for transformation and change</li>\n  <li>collaborating with people across the organisation to embed changes effectively and make sure Companies House is delivering the outcomes expected of us</li>\n</ul>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:48:39Z",
+        "schema_name": "role",
+        "title": "Director of Transformation and Business Change",
+        "withdrawn": false
+      },
+      {
+        "content_id": "5740d556-6b63-419f-a930-d469a3fbc797",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:58:08Z",
+        "schema_name": "role",
+        "title": "Non-executive Director",
+        "withdrawn": false
+      },
+      {
+        "content_id": "c2dc1cfd-e11f-4713-9826-03f9b26f3a7e",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T11:10:04Z",
+        "schema_name": "role",
+        "title": "Non-executive Director",
+        "withdrawn": false
+      },
+      {
+        "content_id": "aed613fe-eacc-470c-83d7-2f25f1386d20",
+        "details": {
+          "body": "<p>Provide strategic leadership across directorates to drive the successful delivery of transformation programmes and business change initiatives.</p>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:51:39Z",
+        "schema_name": "role",
+        "title": "Director of Portfolio, Change and Implementation",
+        "withdrawn": false
+      },
+      {
+        "content_id": "787efd48-a2a9-49a0-b9af-ce0b50f304e3",
+        "details": {
+          "body": "<p>The Director of Services works across all parts of the organisation to bring together customer insight, feedback, skill and capability to identify and deliver new and improved end to end services to our users.</p>\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:38:42Z",
+        "schema_name": "role",
+        "title": "Director of Services",
+        "withdrawn": false
+      },
+      {
+        "content_id": "968763a5-0de5-4c55-a07f-8a64ffb0d8da",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T10:58:41Z",
+        "schema_name": "role",
+        "title": "Member of Main Board",
+        "withdrawn": false
+      },
+      {
+        "content_id": "018bc09e-13ed-49fb-82d0-e760f4712cd5",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-06-02T11:08:28Z",
+        "schema_name": "role",
+        "title": "Member of Main Board and Audit and Risk Assurance Committee",
+        "withdrawn": false
+      },
+      {
+        "content_id": "55a5ad08-11bc-49e6-b75e-df4241f0466a",
+        "details": {
+          "body": "\n",
+          "role_payment_type": null
+        },
+        "document_type": "board_member_role",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-07-13T16:15:33Z",
+        "schema_name": "role",
+        "title": "Member of Main Board",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "EA26",
+        "api_path": "/api/content/government/organisations/companies-house",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/companies-house",
+        "base_path": "/government/organisations/companies-house",
+        "content_id": "c36bd301-d0c5-4492-86ad-ee7843b8383b",
+        "details": {
+          "acronym": "Companies House",
+          "brand": "department-for-business-trade",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5a37db3840f0b649cfaf7c43/s960_Companies_House_Building.GOV_lighter.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5a37db38e5274a7908e35305/s300_Companies_House_Building.GOV_lighter.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Companies House"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Companies House",
+        "web_url": "https://www.gov.uk/government/organisations/companies-house",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "EA26",
+        "api_path": "/api/content/government/organisations/companies-house",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/companies-house",
+        "base_path": "/government/organisations/companies-house",
+        "content_id": "c36bd301-d0c5-4492-86ad-ee7843b8383b",
+        "details": {
+          "acronym": "Companies House",
+          "brand": "department-for-business-trade",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5a37db3840f0b649cfaf7c43/s960_Companies_House_Building.GOV_lighter.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5a37db38e5274a7908e35305/s300_Companies_House_Building.GOV_lighter.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Companies House"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Companies House",
+        "web_url": "https://www.gov.uk/government/organisations/companies-house",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2026-10-14T11:50:50+01:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1796918538.661-10.13.21.136-2363",
+  "publishing_scheduled_at": null,
+  "rendering_app": "collections",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "organisation",
+  "title": "Companies House",
+  "updated_at": "2026-12-10T16:02:20+00:00",
+  "withdrawn_notice": {}
+}

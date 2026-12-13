@@ -1,0 +1,118 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0522",
+  "content_id": "d700011b-8ddc-51c2-97ed-d78c4e757914",
+  "description": "",
+  "details": {
+    "body": "<p>One element of control is the right to control where the worker carries out the work.</p>\n\n<p>A requirement within a contract for a worker to work at a specified place is more characteristic of a contract of employment, than one of self-employment. However, you should be careful about making a judgement concerning status where the nature of the work dictates where it should be carried out. The ability of theatrical producers to transfer a variety comedian to any of their theatres was a factor in the case of Stagecraft Ltd v Minister of National Insurance (SC288/52) where it was found that there was a contract of employment. Where a worker is required to work on the engager\u2019s premises it is also more likely that there will be a right of control over other aspects, especially where the work is integrated into the daily routine of an office or factory. You should fully establish details regarding any other aspects of control under normal evidence gathering/fact-finding.</p>\n\n<p>Where a worker can carry out work wherever he wishes, the contract is more likely to be a contract for services (self-employment). However, you should be careful about making a judgement concerning status where the nature of the work dictates where it should be carried out. In such cases, this factor is not likely to be of any significance in determining status.</p>\n\n<p>You should bear in mind that control over the \u201cwhere\u201d work is carried out is a pointer in determining the overall degree of control being exercised over the worker.</p>\n\n<p>Working practices are becoming more and more flexible and many employees now work from home. You should not accept that a worker is self-employed just because he or she does not work at the engager\u2019s premises. This is particularly true where the engager covers any expenses that the worker incurs as a result of working out of the office.</p>\n\n<p>See example <a href=\"https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0523\">ESM0523</a></p>\n",
+    "breadcrumbs": [
+      {
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0500",
+        "section_id": "ESM0500"
+      }
+    ],
+    "child_section_groups": [],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM0522"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:20:01+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm0522",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm0522",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm0522",
+        "content_id": "d700011b-8ddc-51c2-97ed-d78c4e757914",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2016-01-18T15:36:58Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Guide to determining status: control over where work is done",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0522",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2016-01-18T15:36:58+00:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "27759-1638808545.274-10.13.1.43-2735",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Guide to determining status: control over where work is done",
+  "updated_at": "2026-09-30T10:31:02+01:00",
+  "withdrawn_notice": {}
+}

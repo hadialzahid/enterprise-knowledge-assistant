@@ -1,0 +1,315 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+  "content_id": "19f1274a-35e5-42c3-be64-302f90e301fc",
+  "description": "Use this form after a business has cancelled its VAT registration to tell HMRC about VAT you need to reclaim. You can also use this form where you are reclaiming VAT and have VAT due on goods sold to satisfy a debt.",
+  "details": {
+    "attachments": [],
+    "body": "<div class=\"govspeak\"><p>Use this form when a business has cancelled its <abbr title=\"Value Added Tax\">VAT</abbr> registration to:</p>\n\n<ul>\n  <li>reclaim <abbr title=\"Value Added Tax\">VAT</abbr>\n</li>\n  <li>tell <abbr title=\"HM Revenue and Customs\">HMRC</abbr> <abbr title=\"Value Added Tax\">VAT</abbr> is due on goods sold to satisfy a debt</li>\n</ul>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>If you only need to report on <abbr title=\"Value Added Tax\">VAT</abbr> that is due, <a href=\"https://www.gov.uk/guidance/tell-hmrc-about-vat-due-on-goods-sold-to-pay-off-a-debt\">tell <abbr title=\"HM Revenue and Customs\">HMRC</abbr> about <abbr title=\"Value Added Tax\">VAT</abbr> due on goods to satisfy a debt</a>.</p>\n</div>\n\n<p>If you\u2019re reclaiming <abbr title=\"Value Added Tax\">VAT</abbr> and reporting on <abbr title=\"Value Added Tax\">VAT</abbr> that is due, the amount will be offset against the amount you\u2019re reclaiming.</p>\n\n<h2 id=\"when-to-reclaim-vat\">When to reclaim <abbr title=\"Value Added Tax\">VAT</abbr>\n</h2>\n\n<p>You can reclaim <abbr title=\"Value Added Tax\">VAT</abbr> when:</p>\n\n<ul>\n  <li>goods or services that were supplied when the business was <abbr title=\"Value Added Tax\">VAT</abbr> registered, but the <abbr title=\"Value Added Tax\">VAT</abbr> for those goods or services was not included in a previous <abbr title=\"Value Added Tax\">VAT</abbr> return</li>\n  <li>services have been supplied after the <abbr title=\"Value Added Tax\">VAT</abbr> registration was cancelled if they are taxable activities \u2014 for example accountancy fees for work done, or relating to when the business was <abbr title=\"Value Added Tax\">VAT</abbr> registered</li>\n  <li>bad debts from goods or services supplied when the business was <abbr title=\"Value Added Tax\">VAT</abbr> registered \u2014 you must claim within 4 years and 6 months, at the end of the accounting period when the business was entitled for <abbr title=\"Value Added Tax\">VAT</abbr>\n</li>\n</ul>\n\n<div role=\"note\" aria-label=\"Information\" class=\"application-notice info-notice\">\n  <p>The amount you claim may be subject to checks before any payment is made.</p>\n</div>\n\n<h2 id=\"when-vat-is-due\">When <abbr title=\"Value Added Tax\">VAT</abbr> is due</h2>\n\n<p><abbr title=\"Value Added Tax\">VAT</abbr> is due to be paid on goods to satisfy a debt when:</p>\n\n<ul>\n  <li>goods were sold when the business was <abbr title=\"Value Added Tax\">VAT</abbr> registered</li>\n  <li>a credit note shows that <abbr title=\"Value Added Tax\">VAT</abbr> is due for services that were supplied after  the <abbr title=\"Value Added Tax\">VAT</abbr> registration was cancelled</li>\n</ul>\n\n<h2 id=\"before-you-start\">Before you start</h2>\n\n<p>You\u2019ll need the following business information:</p>\n\n<ul>\n  <li>company name</li>\n  <li>\n<abbr title=\"Value Added Tax\">VAT</abbr> registration number or if part of a <abbr title=\"Value Added Tax\">VAT</abbr> group, the <abbr title=\"Value Added Tax\">VAT</abbr> group registration number</li>\n  <li>date the business cancelled their <abbr title=\"Value Added Tax\">VAT</abbr> registration</li>\n</ul>\n\n<p>You\u2019ll need the following information about each set of goods, services or bad debts:</p>\n\n<ul>\n  <li>a description of the goods, services, or bad debt</li>\n  <li>if reclaiming <abbr title=\"Value Added Tax\">VAT</abbr>, the name of the supplier or the debtor</li>\n  <li>the date the invoice was issued</li>\n  <li>the invoice showing the <abbr title=\"Value Added Tax\">VAT</abbr> amount that you\u2019re reclaiming or that is due to be paid \u2014 you may be asked  for original invoices to verify your claim</li>\n</ul>\n\n<h2 id=\"how-to-tell-hmrc\">How to tell <abbr title=\"HM Revenue and Customs\">HMRC</abbr>\n</h2>\n\n<p>Sign in with your Government Gateway user ID and password.\u00a0</p>\n\n<p>If you do not have a user ID, you can create one when you first try to sign in.</p>\n\n<p>If you\u2019re an insolvency practitioner, sign in using your email address.</p>\n\n<p><a class=\"gem-c-button govuk-button govuk-button--start\" role=\"button\" data-module=\"govuk-button\" data-ga4-attributes='{\"event_name\":\"navigation\",\"type\":\"start button\"}' draggable=\"false\" href=\"http://tax.service.gov.uk/submissions/new-form/tell-hmrc-about-vat-you-need-to-pay-or-reclaim-after-cancelling-your-VAT-registration\"><span> Start now </span><svg class=\"govuk-button__start-icon govuk-!-display-none-print\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.5\" height=\"19\" viewbox=\"0 0 33 40\" focusable=\"false\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M0 0h13l20 20-20 20H0l20-20z\"></path></svg></a></p>\n\n<h2 id=\"other-ways-to-reclaim\">Other ways to reclaim</h2>\n\n<h3 id=\"for-insolvent-traders-to-reclaim-for-input-tax-after-deregistration\">For insolvent traders to reclaim for input tax after deregistration</h3>\n\n<ol class=\"steps\">\n  <li>\n    <p>Get all of your information together before you start. You will fill this form in online and you cannot save your progress.</p>\n  </li>\n  <li>\n    <p>Fill in <a rel=\"external\" href=\"https://www.tax.service.gov.uk/print-and-post/form/VAT_iForms/1.0/VAT426/vat426.xdp\">form VAT426</a>.</p>\n  </li>\n  <li>\n    <p>Print and post it to <abbr title=\"HM Revenue and Customs\">HMRC</abbr>, using the postal address shown on the form.</p>\n  </li>\n</ol>\n\n<p>If you need help completing this form for reclaiming <abbr title=\"Value Added Tax\">VAT</abbr> or telling <abbr title=\"HM Revenue and Customs\">HMRC</abbr> about <abbr title=\"Value Added Tax\">VAT</abbr> due, contact details for the VAT426 team are in the form.</p>\n\n<h3 id=\"to-reclaim-for-input-tax-relief-from-vat-on-cancellation-of-registration\">To reclaim for input tax relief from <abbr title=\"Value Added Tax\">VAT</abbr> on cancellation of registration</h3>\n\n<ol class=\"steps\">\n  <li>\n    <p>Get all of your information together before you start. You will fill this form in online and you cannot save your progress.</p>\n  </li>\n  <li>\n    <p>Fill in <a rel=\"external\" href=\"https://www.tax.service.gov.uk/print-and-post/form/Vat_iForms/1.0/VAT427/vat427.xdp\">form VAT427</a>.</p>\n  </li>\n  <li>\n    <p>Print and post it to <abbr title=\"HM Revenue and Customs\">HMRC</abbr>, using the postal address shown on the form.</p>\n  </li>\n</ol>\n\n<p>If you need help completing this form for reclaiming <abbr title=\"Value Added Tax\">VAT</abbr> or telling <abbr title=\"HM Revenue and Customs\">HMRC</abbr> about <abbr title=\"Value Added Tax\">VAT</abbr> due, contact the VAT427 team on: 03000 583936.</p>\n\n<h2 id=\"what-happens-next\">What happens next</h2>\n\n<p>If you\u2019re due a repayment, <abbr title=\"HM Revenue and Customs\">HMRC</abbr> aims to process this within 30 working days.</p>\n\n<p>You must <a href=\"https://www.gov.uk/guidance/pay-vat-to-hmrc-after-cancelling-your-vat-registration\">pay the\u00a0<abbr title=\"Value Added Tax\">VAT</abbr>\u00a0due within 21 days of the sale</a>.</p>\n\n<h3 id=\"claim-for-input-tax-after-deregistration\">Claim for input tax after deregistration</h3>\n\n<p>If you need to repay input tax, you can contact the <abbr title=\"HM Revenue and Customs\">HMRC</abbr> VAT426 team on:</p>\n<div class=\"contact\">\n<p>Telephone: 0300 3229209</p>\n</div>\n\n</div>",
+    "change_history": [
+      {
+        "note": "Details about how to get help completing forms VAT426 and VAT427 have been added.",
+        "public_timestamp": "2026-02-23T12:32:03Z"
+      },
+      {
+        "note": "Added translation",
+        "public_timestamp": "2025-09-17T23:00:00Z"
+      }
+    ],
+    "emphasised_organisations": [
+      "6667cce2-e809-4e21-ae09-cb0bdc1ddda3"
+    ],
+    "first_public_at": "2025-09-18T00:00:00.000+01:00",
+    "headers": [
+      {
+        "id": "when-to-reclaim-vat",
+        "level": 2,
+        "text": "When to reclaim VAT"
+      },
+      {
+        "id": "when-vat-is-due",
+        "level": 2,
+        "text": "When VAT is due"
+      },
+      {
+        "id": "before-you-start",
+        "level": 2,
+        "text": "Before you start"
+      },
+      {
+        "id": "how-to-tell-hmrc",
+        "level": 2,
+        "text": "How to tell HMRC"
+      },
+      {
+        "headers": [
+          {
+            "id": "for-insolvent-traders-to-reclaim-for-input-tax-after-deregistration",
+            "level": 3,
+            "text": "For insolvent traders to reclaim for input tax after deregistration"
+          },
+          {
+            "id": "to-reclaim-for-input-tax-relief-from-vat-on-cancellation-of-registration",
+            "level": 3,
+            "text": "To reclaim for input tax relief from VAT on cancellation of registration"
+          }
+        ],
+        "id": "other-ways-to-reclaim",
+        "level": 2,
+        "text": "Other ways to reclaim"
+      },
+      {
+        "headers": [
+          {
+            "id": "claim-for-input-tax-after-deregistration",
+            "level": 3,
+            "text": "Claim for input tax after deregistration"
+          }
+        ],
+        "id": "what-happens-next",
+        "level": 2,
+        "text": "What happens next"
+      }
+    ],
+    "political": false,
+    "related_mainstream_content": [],
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "detailed_guide",
+  "first_published_at": "2025-09-18T00:00:00+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+        "api_url": "https://www.gov.uk/api/content/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+        "base_path": "/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+        "content_id": "19f1274a-35e5-42c3-be64-302f90e301fc",
+        "document_type": "detailed_guide",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2026-02-23T12:32:03Z",
+        "schema_name": "detailed_guide",
+        "title": "Reclaim or tell HMRC VAT is due when VAT registration is cancelled",
+        "web_url": "https://www.gov.uk/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/vat-forms",
+        "api_url": "https://www.gov.uk/api/content/government/collections/vat-forms",
+        "base_path": "/government/collections/vat-forms",
+        "content_id": "601d1b5b-7631-11e4-a3cb-005056011aef",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+              "api_url": "https://www.gov.uk/api/content/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+              "base_path": "/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+              "content_id": "19f1274a-35e5-42c3-be64-302f90e301fc",
+              "document_type": "detailed_guide",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2026-02-23T12:32:03Z",
+              "schema_name": "detailed_guide",
+              "title": "Reclaim or tell HMRC VAT is due when VAT registration is cancelled",
+              "web_url": "https://www.gov.uk/guidance/reclaim-or-tell-hmrc-vat-is-due-when-vat-registration-is-cancelled",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2007-01-01T00:00:00Z",
+        "schema_name": "document_collection",
+        "title": "VAT forms",
+        "web_url": "https://www.gov.uk/government/collections/vat-forms",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2024-starmer-labour-government",
+        "api_url": "https://www.gov.uk/api/content/government/2024-starmer-labour-government",
+        "base_path": "/government/2024-starmer-labour-government",
+        "content_id": "9dbff654-cdeb-4ebe-9a12-cd4cc20a033e",
+        "details": {
+          "current": false,
+          "ended_on": "2026-07-20T00:00:00+00:00",
+          "started_on": "2024-07-05T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2024 to 2026 Starmer Labour government",
+        "web_url": "https://www.gov.uk/government/2024-starmer-labour-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/money/vat",
+        "api_url": "https://www.gov.uk/api/content/money/vat",
+        "base_path": "/money/vat",
+        "content_id": "e04c9a5c-88e8-46e5-91d9-add405e098fb",
+        "details": {
+          "internal_name": "VAT [T] (level 3, money)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/money/business-tax",
+              "api_url": "https://www.gov.uk/api/content/money/business-tax",
+              "base_path": "/money/business-tax",
+              "content_id": "28262ae3-599c-4259-ae30-3c83a5ec02a1",
+              "details": {
+                "internal_name": "Business tax [T] (level 2, money)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/money",
+                    "api_url": "https://www.gov.uk/api/content/money",
+                    "base_path": "/money",
+                    "content_id": "6acc9db4-780e-4a46-92b4-1812e3c2c48a",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Money",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:35:25Z",
+                    "schema_name": "taxon",
+                    "title": "Money",
+                    "web_url": "https://www.gov.uk/money",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-05T16:19:49Z",
+              "schema_name": "taxon",
+              "title": "Business tax",
+              "web_url": "https://www.gov.uk/money/business-tax",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-09-05T16:19:52Z",
+        "schema_name": "taxon",
+        "title": "VAT",
+        "web_url": "https://www.gov.uk/money/vat",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2026-02-23T12:32:03+00:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "20-1771849923.589-10.13.21.58-2749",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "detailed_guide",
+  "title": "Reclaim or tell HMRC VAT is due when VAT registration is cancelled",
+  "updated_at": "2026-12-02T11:14:48+00:00",
+  "withdrawn_notice": {}
+}

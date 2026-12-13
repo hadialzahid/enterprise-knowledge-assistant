@@ -1,0 +1,520 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4000",
+  "content_id": "d5d28ccb-c71b-5009-8bdd-0f232d4a042b",
+  "description": "",
+  "details": {
+    "body": "<p>This part of the Employment Status Manual contains guidance on particular occupations. The NICs legislation in Northern Ireland is similar to that which applies in the rest of the UK and, for ease of reference, only the latter legislation is used in headings in this section. In headings, Social Security (Categorisation of Earners) Regulations 1978 has been shortened to SS (Categorisation of Earners) Regulations 1978.</p>\n",
+    "breadcrumbs": [],
+    "child_section_groups": [
+      {
+        "child_sections": [
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4001",
+            "description": "",
+            "section_id": "ESM4001",
+            "title": "Agricultural workers: harvest workers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4002",
+            "description": "",
+            "section_id": "ESM4002",
+            "title": "Agricultural workers: contract milkers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4010",
+            "description": "",
+            "section_id": "ESM4010",
+            "title": "Barristers\u2019 clerks"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4015",
+            "description": "",
+            "section_id": "ESM4015",
+            "title": "Careworkers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4016",
+            "description": "",
+            "section_id": "ESM4016",
+            "title": "Careworkers: payments under Court of Protection Order or trust fund"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4018",
+            "description": "",
+            "section_id": "ESM4018",
+            "title": "Cleaners"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4020",
+            "description": "",
+            "section_id": "ESM4020",
+            "title": "Computer staff supplied by agencies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4022",
+            "description": "",
+            "section_id": "ESM4022",
+            "title": "Consultants and other professionals"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4025",
+            "description": "",
+            "section_id": "ESM4025",
+            "title": "Demonstrators and merchandisers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4030",
+            "description": "",
+            "section_id": "ESM4030",
+            "title": "Dentists"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4031",
+            "description": "",
+            "section_id": "ESM4031",
+            "title": "Dental Hygienists and therapists"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4040",
+            "description": "",
+            "section_id": "ESM4040",
+            "title": "Directors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4050",
+            "description": "",
+            "section_id": "ESM4050",
+            "title": "Divers and diving supervisors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4060",
+            "description": "",
+            "section_id": "ESM4060",
+            "title": "Doctors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4061",
+            "description": "",
+            "section_id": "ESM4061",
+            "title": "Doctors - Agency doctors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4062",
+            "description": "",
+            "section_id": "ESM4062",
+            "title": "Doctors - locums"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4210",
+            "description": "",
+            "section_id": "ESM4210",
+            "title": "Drivers - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4211",
+            "description": "",
+            "section_id": "ESM4211",
+            "title": "drivers - leasing agreements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4212",
+            "description": "",
+            "section_id": "ESM4212",
+            "title": "drivers - short-term engagements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4080",
+            "description": "",
+            "section_id": "ESM4080",
+            "title": "Election agents"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4085",
+            "description": "",
+            "section_id": "ESM4085",
+            "title": "Electoral Registration Officers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4086",
+            "description": "",
+            "section_id": "ESM4086",
+            "title": "Scotland and Northern Ireland"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4100",
+            "description": "",
+            "section_id": "ESM4100",
+            "title": "Entertainment Industry: contents"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4150",
+            "description": "",
+            "section_id": "ESM4150",
+            "title": "Examiners - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4151",
+            "description": "",
+            "section_id": "ESM4151",
+            "title": "Examiners - status"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4152",
+            "description": "",
+            "section_id": "ESM4152",
+            "title": "Examiners - status disputed"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4153",
+            "description": "",
+            "section_id": "ESM4153",
+            "title": "Examiners - expenses"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4155",
+            "description": "",
+            "section_id": "ESM4155",
+            "title": "Family employment - by spouse"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4156",
+            "description": "",
+            "section_id": "ESM4156",
+            "title": "Family employment - other than by spouse"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4160",
+            "description": "",
+            "section_id": "ESM4160",
+            "title": "Fellowships"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4170",
+            "description": "",
+            "section_id": "ESM4170",
+            "title": "Guardians Ad Litem and Reporting Officers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4180",
+            "description": "",
+            "section_id": "ESM4180",
+            "title": "Journalists"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4181",
+            "description": "",
+            "section_id": "ESM4181",
+            "title": "Casual journalists"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4182",
+            "description": "",
+            "section_id": "ESM4182",
+            "title": "Casual journalists - advice to employers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4183",
+            "description": "",
+            "section_id": "ESM4183",
+            "title": "Casual journalists - employer guidance"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4200",
+            "description": "",
+            "section_id": "ESM4200",
+            "title": "Local Veterinary Inspectors"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4220",
+            "description": "",
+            "section_id": "ESM4220",
+            "title": "Market research interviewers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4230",
+            "description": "",
+            "section_id": "ESM4230",
+            "title": "Milk roundsmen - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4231",
+            "description": "",
+            "section_id": "ESM4231",
+            "title": "Milk roundsmen - franchise agreements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4240",
+            "description": "",
+            "section_id": "ESM4240",
+            "title": "Nominee directors - ESC A37"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4241",
+            "description": "",
+            "section_id": "ESM4241",
+            "title": "Nominee directors - coding and assessability to tax"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4250",
+            "description": "",
+            "section_id": "ESM4250",
+            "title": "Nursing staff who are employees"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4251",
+            "description": "",
+            "section_id": "ESM4251",
+            "title": "Nursing staff engaged through agencies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4252",
+            "description": "",
+            "section_id": "ESM4252",
+            "title": "Nursing staff - advice to nursing agencies"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4260",
+            "description": "",
+            "section_id": "ESM4260",
+            "title": "Parish and Community Council Clerks in England and Wales"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4270",
+            "description": "",
+            "section_id": "ESM4270",
+            "title": "Pharmacists (locum)"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4280",
+            "description": "",
+            "section_id": "ESM4280",
+            "title": "Recorders, Circuit Judges, Deputy High Court Judges and Deputy Circuit Judges"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4290",
+            "description": "",
+            "section_id": "ESM4290",
+            "title": "Returning Officers etc"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4295",
+            "description": "",
+            "section_id": "ESM4295",
+            "title": "School Governing Body - Clerk"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4300",
+            "description": "",
+            "section_id": "ESM4300",
+            "title": "School Inspectors - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4301",
+            "description": "",
+            "section_id": "ESM4301",
+            "title": "School Inspectors - status"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4320",
+            "description": "",
+            "section_id": "ESM4320",
+            "title": "Subcontractors in the construction industry - background to changes in 1995-96 - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4321",
+            "description": "",
+            "section_id": "ESM4321",
+            "title": "Background to changes in 1995-96 - agency workers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4323",
+            "description": "",
+            "section_id": "ESM4323",
+            "title": "Status - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4324",
+            "description": "",
+            "section_id": "ESM4324",
+            "title": "Status - long-term engagements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4325",
+            "description": "",
+            "section_id": "ESM4325",
+            "title": "Status - short-term engagements"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4326",
+            "description": "",
+            "section_id": "ESM4326",
+            "title": "Status - making a decision and defending it"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4400",
+            "description": "",
+            "section_id": "ESM4400",
+            "title": "Sub-postmasters/sub-postmistresses - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4401",
+            "description": "",
+            "section_id": "ESM4401",
+            "title": "sub-postmasters/sub-postmistresses - statutory basis of assessment to be adopted in cases of dispute"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4500",
+            "description": "",
+            "section_id": "ESM4500",
+            "title": "Teachers, lecturers and tutors - general"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4501",
+            "description": "",
+            "section_id": "ESM4501",
+            "title": "Full-time lecturers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4502",
+            "description": "",
+            "section_id": "ESM4502",
+            "title": "Part-time and visiting/occasional lecturers"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4503",
+            "description": "",
+            "section_id": "ESM4503",
+            "title": "Teachers, lecturers and tutors - NICs"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4504",
+            "description": "",
+            "section_id": "ESM4504",
+            "title": "Committee of Vice Chancellors and Principals (CVCP) guidance"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4520",
+            "description": "",
+            "section_id": "ESM4520",
+            "title": "Trustees under a will, settlement etc."
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4530",
+            "description": "",
+            "section_id": "ESM4530",
+            "title": "Voluntary organisations - workers for voluntary organisations"
+          },
+          {
+            "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4531",
+            "description": "",
+            "section_id": "ESM4531",
+            "title": "Voluntary organisations - employees"
+          }
+        ]
+      }
+    ],
+    "manual": {
+      "base_path": "/hmrc-internal-manuals/employment-status-manual"
+    },
+    "section_id": "ESM4000"
+  },
+  "document_type": "hmrc_manual_section",
+  "first_published_at": "2016-03-09T20:31:19+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/hmrc-internal-manuals/employment-status-manual/esm4000",
+        "api_url": "https://www.gov.uk/api/content/hmrc-internal-manuals/employment-status-manual/esm4000",
+        "base_path": "/hmrc-internal-manuals/employment-status-manual/esm4000",
+        "content_id": "d5d28ccb-c71b-5009-8bdd-0f232d4a042b",
+        "document_type": "hmrc_manual_section",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2021-10-15T06:15:34Z",
+        "schema_name": "hmrc_manual_section",
+        "title": "Particular occupations: contents",
+        "web_url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm4000",
+        "withdrawn": false
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D25",
+        "api_path": "/api/content/government/organisations/hm-revenue-customs",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/hm-revenue-customs",
+        "base_path": "/government/organisations/hm-revenue-customs",
+        "content_id": "6667cce2-e809-4e21-ae09-cb0bdc1ddda3",
+        "details": {
+          "acronym": "HMRC",
+          "brand": "hm-revenue-customs",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5efdb7ace90e075c58556288/s960_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5efdb7ac3a6f4023cb365a65/s300_HMRC_sign__media_library_-_alternative__GOVUK_960.jpg"
+          },
+          "logo": {
+            "crest": "hmrc",
+            "formatted_title": "HM Revenue<br/>&amp; Customs"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "HM Revenue & Customs",
+        "web_url": "https://www.gov.uk/government/organisations/hm-revenue-customs",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2021-10-15T07:15:34+01:00",
+  "publishing_app": "hmrc-manuals-api",
+  "publishing_request_id": "8861-1638809429.494-10.13.3.253-6902",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "hmrc_manual_section",
+  "title": "Particular occupations: contents",
+  "updated_at": "2026-09-30T10:30:52+01:00",
+  "withdrawn_notice": {}
+}
